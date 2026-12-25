@@ -1,0 +1,1095 @@
+{
+ "preregistration": "research/preregistration_netrad_v1.md",
+ "n": 837,
+ "tasks": {
+  "T1": {
+   "N1": {
+    "L1": {
+     "auroc_per_fold": {
+      "P01": 0.8666666666666667,
+      "P02": 0.5808333333333333,
+      "P03": 0.3883333333333333,
+      "P04": 0.7482758620689656
+     },
+     "auroc_mean": 0.6460272988505747,
+     "auroc_min": 0.3883333333333333,
+     "auroc_max": 0.8666666666666667,
+     "inner_cv_auroc_mean": 0.5727502080732417,
+     "thresholds": {
+      "P01": -1.1783840080805466,
+      "P02": -4.509560649929677,
+      "P03": -3.252509057726953,
+      "P04": -1.6144122058169648
+     },
+     "test_sensitivity_per_fold": {
+      "P01": 0.45,
+      "P02": 1.0,
+      "P03": 1.0,
+      "P04": 1.0
+     },
+     "test_sensitivity_pooled": 0.8625,
+     "false_alarm_by_benign_group": {
+      "CL1": 0.75,
+      "CL2": 0.7948717948717948,
+      "CL3": 0.75
+     },
+     "detection_by_rifle_group": {
+      "CL4": 0.775,
+      "CL5": 0.85,
+      "CL6": 0.875,
+      "CL7": 0.95
+     },
+     "n_pos": 160,
+     "n_neg": 119
+    },
+    "C_noise": {
+     "auroc_per_fold": {
+      "P01": 0.465,
+      "P02": 0.5741666666666667,
+      "P03": 0.47,
+      "P04": 0.6896551724137931
+     },
+     "auroc_mean": 0.549705459770115,
+     "auroc_min": 0.465,
+     "auroc_max": 0.6896551724137931,
+     "inner_cv_auroc_mean": 0.49693976279650437,
+     "thresholds": {
+      "P01": -2.3011078757444268,
+      "P02": -0.8189182680446144,
+      "P03": -0.687606919907954,
+      "P04": -3.9023271767190186
+     },
+     "test_sensitivity_per_fold": {
+      "P01": 1.0,
+      "P02": 1.0,
+      "P03": 0.0,
+      "P04": 1.0
+     },
+     "test_sensitivity_pooled": 0.75,
+     "false_alarm_by_benign_group": {
+      "CL1": 0.75,
+      "CL2": 0.7435897435897436,
+      "CL3": 0.75
+     },
+     "detection_by_rifle_group": {
+      "CL4": 0.75,
+      "CL5": 0.75,
+      "CL6": 0.75,
+      "CL7": 0.75
+     },
+     "n_pos": 160,
+     "n_neg": 119
+    },
+    "L2": {
+     "auroc_per_fold": {
+      "P01": 0.8408333333333333,
+      "P02": 0.6075,
+      "P03": 0.3016666666666667,
+      "P04": 0.8112068965517242
+     },
+     "auroc_mean": 0.6403017241379311,
+     "auroc_min": 0.3016666666666667,
+     "auroc_max": 0.8408333333333333,
+     "inner_cv_auroc_mean": 0.5677535892634207,
+     "thresholds": {
+      "P01": -0.4552634815375016,
+      "P02": -0.5911352475484213,
+      "P03": -0.4474704369902611,
+      "P04": 0.10186365703120814
+     },
+     "test_sensitivity_per_fold": {
+      "P01": 1.0,
+      "P02": 0.875,
+      "P03": 0.975,
+      "P04": 1.0
+     },
+     "test_sensitivity_pooled": 0.9625,
+     "false_alarm_by_benign_group": {
+      "CL1": 0.8,
+      "CL2": 0.9487179487179487,
+      "CL3": 0.95
+     },
+     "detection_by_rifle_group": {
+      "CL4": 0.875,
+      "CL5": 1.0,
+      "CL6": 0.975,
+      "CL7": 1.0
+     },
+     "n_pos": 160,
+     "n_neg": 119
+    },
+    "chosen": "L1"
+   },
+   "N2": {
+    "L1": {
+     "auroc_per_fold": {
+      "P01": 0.46,
+      "P02": 0.7425,
+      "P03": 0.8483333333333334,
+      "P04": 0.825
+     },
+     "auroc_mean": 0.7189583333333334,
+     "auroc_min": 0.46,
+     "auroc_max": 0.8483333333333334,
+     "inner_cv_auroc_mean": 0.6124542238868081,
+     "thresholds": {
+      "P01": -2.3197921125409438,
+      "P02": -4.776588682422934,
+      "P03": -1.0786980771500905,
+      "P04": -2.273343947914304
+     },
+     "test_sensitivity_per_fold": {
+      "P01": 1.0,
+      "P02": 0.9,
+      "P03": 0.675,
+      "P04": 1.0
+     },
+     "test_sensitivity_pooled": 0.89375,
+     "false_alarm_by_benign_group": {
+      "CL1": 0.7,
+      "CL2": 0.8205128205128205,
+      "CL3": 0.725
+     },
+     "detection_by_rifle_group": {
+      "CL4": 0.7,
+      "CL5": 0.975,
+      "CL6": 0.975,
+      "CL7": 0.925
+     },
+     "n_pos": 160,
+     "n_neg": 119
+    },
+    "C_noise": {
+     "auroc_per_fold": {
+      "P01": 0.45416666666666666,
+      "P02": 0.76,
+      "P03": 0.6391666666666667,
+      "P04": 0.7577586206896552
+     },
+     "auroc_mean": 0.6527729885057472,
+     "auroc_min": 0.45416666666666666,
+     "auroc_max": 0.76,
+     "inner_cv_auroc_mean": 0.6144330004161465,
+     "thresholds": {
+      "P01": -2.8448336199438753,
+      "P02": -1.7183332236422528,
+      "P03": -1.191056744424391,
+      "P04": -2.244188346229531
+     },
+     "test_sensitivity_per_fold": {
+      "P01": 1.0,
+      "P02": 0.975,
+      "P03": 0.525,
+      "P04": 1.0
+     },
+     "test_sensitivity_pooled": 0.875,
+     "false_alarm_by_benign_group": {
+      "CL1": 0.75,
+      "CL2": 0.9487179487179487,
+      "CL3": 0.85
+     },
+     "detection_by_rifle_group": {
+      "CL4": 0.725,
+      "CL5": 0.925,
+      "CL6": 0.85,
+      "CL7": 1.0
+     },
+     "n_pos": 160,
+     "n_neg": 119
+    },
+    "L2": {
+     "auroc_per_fold": {
+      "P01": 0.4975,
+      "P02": 0.6475,
+      "P03": 0.43,
+      "P04": 0.781896551724138
+     },
+     "auroc_mean": 0.5892241379310345,
+     "auroc_min": 0.43,
+     "auroc_max": 0.781896551724138,
+     "inner_cv_auroc_mean": 0.6126984498543487,
+     "thresholds": {
+      "P01": -2.062486004829407,
+      "P02": -0.9935820341110234,
+      "P03": -1.4951973120371504,
+      "P04": 0.12982269724210102
+     },
+     "test_sensitivity_per_fold": {
+      "P01": 1.0,
+      "P02": 0.975,
+      "P03": 1.0,
+      "P04": 0.65
+     },
+     "test_sensitivity_pooled": 0.90625,
+     "false_alarm_by_benign_group": {
+      "CL1": 0.95,
+      "CL2": 0.8205128205128205,
+      "CL3": 0.65
+     },
+     "detection_by_rifle_group": {
+      "CL4": 0.825,
+      "CL5": 1.0,
+      "CL6": 0.8,
+      "CL7": 1.0
+     },
+     "n_pos": 160,
+     "n_neg": 119
+    },
+    "chosen": "L2"
+   },
+   "N3": {
+    "L1": {
+     "auroc_per_fold": {
+      "P01": 0.5391666666666667,
+      "P02": 0.8058333333333333,
+      "P03": 0.725,
+      "P04": 0.6396551724137931
+     },
+     "auroc_mean": 0.6774137931034483,
+     "auroc_min": 0.5391666666666667,
+     "auroc_max": 0.8058333333333333,
+     "inner_cv_auroc_mean": 0.6015457240948814,
+     "thresholds": {
+      "P01": -2.1157783122215212,
+      "P02": -4.729182164674317,
+      "P03": -1.7007656774389663,
+      "P04": -9.363303229607496
+     },
+     "test_sensitivity_per_fold": {
+      "P01": 1.0,
+      "P02": 1.0,
+      "P03": 0.9,
+      "P04": 1.0
+     },
+     "test_sensitivity_pooled": 0.975,
+     "false_alarm_by_benign_group": {
+      "CL1": 0.8,
+      "CL2": 0.8461538461538461,
+      "CL3": 1.0
+     },
+     "detection_by_rifle_group": {
+      "CL4": 0.95,
+      "CL5": 0.95,
+      "CL6": 1.0,
+      "CL7": 1.0
+     },
+     "n_pos": 160,
+     "n_neg": 119
+    },
+    "C_noise": {
+     "auroc_per_fold": {
+      "P01": 0.6025,
+      "P02": 0.75,
+      "P03": 0.5816666666666667,
+      "P04": 0.7310344827586207
+     },
+     "auroc_mean": 0.6663002873563219,
+     "auroc_min": 0.5816666666666667,
+     "auroc_max": 0.75,
+     "inner_cv_auroc_mean": 0.591579796088223,
+     "thresholds": {
+      "P01": -1.1623306963792894,
+      "P02": -1.064552905196882,
+      "P03": -0.740628509364533,
+      "P04": -2.2809771421958414
+     },
+     "test_sensitivity_per_fold": {
+      "P01": 1.0,
+      "P02": 1.0,
+      "P03": 0.225,
+      "P04": 1.0
+     },
+     "test_sensitivity_pooled": 0.80625,
+     "false_alarm_by_benign_group": {
+      "CL1": 0.7,
+      "CL2": 0.7692307692307693,
+      "CL3": 0.925
+     },
+     "detection_by_rifle_group": {
+      "CL4": 0.75,
+      "CL5": 0.8,
+      "CL6": 0.775,
+      "CL7": 0.9
+     },
+     "n_pos": 160,
+     "n_neg": 119
+    },
+    "L2": {
+     "auroc_per_fold": {
+      "P01": 0.54,
+      "P02": 0.7141666666666666,
+      "P03": 0.8041666666666667,
+      "P04": 0.5560344827586207
+     },
+     "auroc_mean": 0.6535919540229885,
+     "auroc_min": 0.54,
+     "auroc_max": 0.8041666666666667,
+     "inner_cv_auroc_mean": 0.5721595401581356,
+     "thresholds": {
+      "P01": -4.390344389279684,
+      "P02": -5.042386563618978,
+      "P03": -1.1123732780416808,
+      "P04": 0.7228090365727742
+     },
+     "test_sensitivity_per_fold": {
+      "P01": 1.0,
+      "P02": 1.0,
+      "P03": 0.95,
+      "P04": 0.025
+     },
+     "test_sensitivity_pooled": 0.74375,
+     "false_alarm_by_benign_group": {
+      "CL1": 0.5,
+      "CL2": 0.5384615384615384,
+      "CL3": 0.7
+     },
+     "detection_by_rifle_group": {
+      "CL4": 0.7,
+      "CL5": 0.75,
+      "CL6": 0.75,
+      "CL7": 0.775
+     },
+     "n_pos": 160,
+     "n_neg": 119
+    },
+    "chosen": "L1"
+   },
+   "fusion_mean_logit_unverified_pairing": {
+    "L1": {
+     "auroc_per_fold": {
+      "P01": 0.81,
+      "P02": 0.745,
+      "P03": 0.82,
+      "P04": 0.84625
+     },
+     "auroc_mean": 0.8053125,
+     "n": 270
+    },
+    "L2": {
+     "auroc_per_fold": {
+      "P01": 0.5016666666666667,
+      "P02": 0.72,
+      "P03": 0.5958333333333333,
+      "P04": 0.85125
+     },
+     "auroc_mean": 0.6671874999999999,
+     "n": 270
+    }
+   }
+  },
+  "T2": {
+   "N1": {
+    "L1": {
+     "auroc_per_fold": {
+      "P01": 0.915,
+      "P02": 0.7,
+      "P03": 1.0,
+      "P04": 0.88
+     },
+     "auroc_mean": 0.87375,
+     "auroc_min": 0.7,
+     "auroc_max": 1.0,
+     "inner_cv_auroc_mean": 0.7116666666666667,
+     "thresholds": {
+      "P01": -3.7167216041650977,
+      "P02": -13.145783844653531,
+      "P03": -3.2358452601386682,
+      "P04": -3.9768485711026678
+     },
+     "test_sensitivity_per_fold": {
+      "P01": 0.85,
+      "P02": 1.0,
+      "P03": 0.1,
+      "P04": 1.0
+     },
+     "test_sensitivity_pooled": 0.7375,
+     "false_alarm_by_benign_group": {
+      "CL1": 0.525
+     },
+     "detection_by_rifle_group": {
+      "CL4": 0.725,
+      "CL5": 0.75
+     },
+     "n_pos": 80,
+     "n_neg": 40
+    },
+    "C_noise": {
+     "auroc_per_fold": {
+      "P01": 0.805,
+      "P02": 0.715,
+      "P03": 0.965,
+      "P04": 0.87
+     },
+     "auroc_mean": 0.83875,
+     "auroc_min": 0.715,
+     "auroc_max": 0.965,
+     "inner_cv_auroc_mean": 0.7106944444444445,
+     "thresholds": {
+      "P01": -4.496261731644247,
+      "P02": -1.0735697138408455,
+      "P03": -0.2874073590065383,
+      "P04": -6.155767626349373
+     },
+     "test_sensitivity_per_fold": {
+      "P01": 1.0,
+      "P02": 1.0,
+      "P03": 0.0,
+      "P04": 1.0
+     },
+     "test_sensitivity_pooled": 0.75,
+     "false_alarm_by_benign_group": {
+      "CL1": 0.75
+     },
+     "detection_by_rifle_group": {
+      "CL4": 0.75,
+      "CL5": 0.75
+     },
+     "n_pos": 80,
+     "n_neg": 40
+    },
+    "chosen": "L1"
+   },
+   "N2": {
+    "L1": {
+     "auroc_per_fold": {
+      "P01": 0.605,
+      "P02": 0.525,
+      "P03": 0.89,
+      "P04": 0.995
+     },
+     "auroc_mean": 0.75375,
+     "auroc_min": 0.525,
+     "auroc_max": 0.995,
+     "inner_cv_auroc_mean": 0.6205555555555555,
+     "thresholds": {
+      "P01": -20.72326583594641,
+      "P02": -6.276963203641649,
+      "P03": -2.406126253287965,
+      "P04": -7.557254796436346
+     },
+     "test_sensitivity_per_fold": {
+      "P01": 1.0,
+      "P02": 0.8,
+      "P03": 0.9,
+      "P04": 1.0
+     },
+     "test_sensitivity_pooled": 0.925,
+     "false_alarm_by_benign_group": {
+      "CL1": 0.85
+     },
+     "detection_by_rifle_group": {
+      "CL4": 0.85,
+      "CL5": 1.0
+     },
+     "n_pos": 80,
+     "n_neg": 40
+    },
+    "C_noise": {
+     "auroc_per_fold": {
+      "P01": 0.735,
+      "P02": 0.605,
+      "P03": 0.995,
+      "P04": 0.995
+     },
+     "auroc_mean": 0.8325,
+     "auroc_min": 0.605,
+     "auroc_max": 0.995,
+     "inner_cv_auroc_mean": 0.6808333333333333,
+     "thresholds": {
+      "P01": -2.868738131329659,
+      "P02": -1.8057544286570328,
+      "P03": -0.307592953716412,
+      "P04": -3.3707117488553524
+     },
+     "test_sensitivity_per_fold": {
+      "P01": 1.0,
+      "P02": 1.0,
+      "P03": 0.05,
+      "P04": 1.0
+     },
+     "test_sensitivity_pooled": 0.7625,
+     "false_alarm_by_benign_group": {
+      "CL1": 0.75
+     },
+     "detection_by_rifle_group": {
+      "CL4": 0.75,
+      "CL5": 0.775
+     },
+     "n_pos": 80,
+     "n_neg": 40
+    },
+    "chosen": "L1"
+   },
+   "N3": {
+    "L1": {
+     "auroc_per_fold": {
+      "P01": 0.71,
+      "P02": 0.965,
+      "P03": 0.83,
+      "P04": 0.62
+     },
+     "auroc_mean": 0.78125,
+     "auroc_min": 0.62,
+     "auroc_max": 0.965,
+     "inner_cv_auroc_mean": 0.6795833333333332,
+     "thresholds": {
+      "P01": -11.072524243153037,
+      "P02": -13.056250571599579,
+      "P03": -0.1283716107990883,
+      "P04": -4.370134560717975
+     },
+     "test_sensitivity_per_fold": {
+      "P01": 1.0,
+      "P02": 1.0,
+      "P03": 0.1,
+      "P04": 1.0
+     },
+     "test_sensitivity_pooled": 0.775,
+     "false_alarm_by_benign_group": {
+      "CL1": 0.75
+     },
+     "detection_by_rifle_group": {
+      "CL4": 0.8,
+      "CL5": 0.75
+     },
+     "n_pos": 80,
+     "n_neg": 40
+    },
+    "C_noise": {
+     "auroc_per_fold": {
+      "P01": 1.0,
+      "P02": 0.9,
+      "P03": 1.0,
+      "P04": 0.81
+     },
+     "auroc_mean": 0.9275,
+     "auroc_min": 0.81,
+     "auroc_max": 1.0,
+     "inner_cv_auroc_mean": 0.8240277777777778,
+     "thresholds": {
+      "P01": -2.103064926618866,
+      "P02": -1.8355595550362194,
+      "P03": 0.6073551525961742,
+      "P04": -1.5311836155472422
+     },
+     "test_sensitivity_per_fold": {
+      "P01": 1.0,
+      "P02": 1.0,
+      "P03": 0.15,
+      "P04": 1.0
+     },
+     "test_sensitivity_pooled": 0.7875,
+     "false_alarm_by_benign_group": {
+      "CL1": 0.55
+     },
+     "detection_by_rifle_group": {
+      "CL4": 0.75,
+      "CL5": 0.825
+     },
+     "n_pos": 80,
+     "n_neg": 40
+    },
+    "chosen": "L1"
+   },
+   "fusion_mean_logit_unverified_pairing": {
+    "L1": {
+     "auroc_per_fold": {
+      "P01": 0.88,
+      "P02": 0.69,
+      "P03": 0.99,
+      "P04": 0.945
+     },
+     "auroc_mean": 0.8762499999999999,
+     "n": 120
+    }
+   }
+  },
+  "T3a": {
+   "N1": {
+    "L1": {
+     "auroc_per_fold": {
+      "P01": 0.8275,
+      "P02": 0.41,
+      "P03": 0.54,
+      "P04": 0.4236842105263158
+     },
+     "auroc_mean": 0.550296052631579,
+     "auroc_min": 0.41,
+     "auroc_max": 0.8275,
+     "inner_cv_auroc_mean": 0.5115042372881357,
+     "thresholds": {
+      "P01": -3.5851636491322423,
+      "P02": -4.67067465493449,
+      "P03": -4.353590110533427,
+      "P04": -2.7892083652200172
+     },
+     "test_sensitivity_per_fold": {
+      "P01": 0.4,
+      "P02": 0.95,
+      "P03": 1.0,
+      "P04": 1.0
+     },
+     "test_sensitivity_pooled": 0.8375,
+     "false_alarm_by_benign_group": {
+      "CL2": 0.8205128205128205,
+      "CL3": 0.75
+     },
+     "detection_by_rifle_group": {
+      "CL4": 0.8,
+      "CL5": 0.875
+     },
+     "n_pos": 80,
+     "n_neg": 79
+    },
+    "C_noise": {
+     "auroc_per_fold": {
+      "P01": 0.41,
+      "P02": 0.415,
+      "P03": 0.1275,
+      "P04": 0.6526315789473685
+     },
+     "auroc_mean": 0.4012828947368421,
+     "auroc_min": 0.1275,
+     "auroc_max": 0.6526315789473685,
+     "inner_cv_auroc_mean": 0.42964218455743874,
+     "thresholds": {
+      "P01": -1.7569949003669332,
+      "P02": -0.6208147636513395,
+      "P03": -0.8109342627839693,
+      "P04": -2.84386696127927
+     },
+     "test_sensitivity_per_fold": {
+      "P01": 1.0,
+      "P02": 1.0,
+      "P03": 0.25,
+      "P04": 1.0
+     },
+     "test_sensitivity_pooled": 0.8125,
+     "false_alarm_by_benign_group": {
+      "CL2": 1.0,
+      "CL3": 0.825
+     },
+     "detection_by_rifle_group": {
+      "CL4": 0.825,
+      "CL5": 0.8
+     },
+     "n_pos": 80,
+     "n_neg": 79
+    },
+    "chosen": "L1"
+   },
+   "N2": {
+    "L1": {
+     "auroc_per_fold": {
+      "P01": 0.7275,
+      "P02": 0.8675,
+      "P03": 0.8475,
+      "P04": 0.8631578947368421
+     },
+     "auroc_mean": 0.8264144736842106,
+     "auroc_min": 0.7275,
+     "auroc_max": 0.8675,
+     "inner_cv_auroc_mean": 0.6741949152542372,
+     "thresholds": {
+      "P01": -5.242893977750523,
+      "P02": -5.656296236148399,
+      "P03": -1.0225753185696123,
+      "P04": -3.242698998604536
+     },
+     "test_sensitivity_per_fold": {
+      "P01": 1.0,
+      "P02": 1.0,
+      "P03": 0.65,
+      "P04": 1.0
+     },
+     "test_sensitivity_pooled": 0.9125,
+     "false_alarm_by_benign_group": {
+      "CL2": 0.8205128205128205,
+      "CL3": 0.7
+     },
+     "detection_by_rifle_group": {
+      "CL4": 0.875,
+      "CL5": 0.95
+     },
+     "n_pos": 80,
+     "n_neg": 79
+    },
+    "C_noise": {
+     "auroc_per_fold": {
+      "P01": 0.63,
+      "P02": 0.7475,
+      "P03": 0.39,
+      "P04": 0.7657894736842106
+     },
+     "auroc_mean": 0.6333223684210527,
+     "auroc_min": 0.39,
+     "auroc_max": 0.7657894736842106,
+     "inner_cv_auroc_mean": 0.608933615819209,
+     "thresholds": {
+      "P01": -5.212672169514165,
+      "P02": -2.0313482824700198,
+      "P03": -1.0874351848934252,
+      "P04": -2.307101745545918
+     },
+     "test_sensitivity_per_fold": {
+      "P01": 1.0,
+      "P02": 0.7,
+      "P03": 0.3,
+      "P04": 1.0
+     },
+     "test_sensitivity_pooled": 0.75,
+     "false_alarm_by_benign_group": {
+      "CL2": 0.8717948717948718,
+      "CL3": 0.525
+     },
+     "detection_by_rifle_group": {
+      "CL4": 0.625,
+      "CL5": 0.875
+     },
+     "n_pos": 80,
+     "n_neg": 79
+    },
+    "chosen": "L1"
+   },
+   "N3": {
+    "L1": {
+     "auroc_per_fold": {
+      "P01": 0.6275,
+      "P02": 0.6625,
+      "P03": 0.6975,
+      "P04": 0.7578947368421053
+     },
+     "auroc_mean": 0.6863486842105263,
+     "auroc_min": 0.6275,
+     "auroc_max": 0.7578947368421053,
+     "inner_cv_auroc_mean": 0.562412900188324,
+     "thresholds": {
+      "P01": -0.9853124185546298,
+      "P02": -0.4976266494564632,
+      "P03": -2.7432446095081624,
+      "P04": -7.010352694535734
+     },
+     "test_sensitivity_per_fold": {
+      "P01": 1.0,
+      "P02": 1.0,
+      "P03": 1.0,
+      "P04": 1.0
+     },
+     "test_sensitivity_pooled": 1.0,
+     "false_alarm_by_benign_group": {
+      "CL2": 0.9487179487179487,
+      "CL3": 1.0
+     },
+     "detection_by_rifle_group": {
+      "CL4": 1.0,
+      "CL5": 1.0
+     },
+     "n_pos": 80,
+     "n_neg": 79
+    },
+    "C_noise": {
+     "auroc_per_fold": {
+      "P01": 0.395,
+      "P02": 0.5625,
+      "P03": 0.3325,
+      "P04": 0.5763157894736842
+     },
+     "auroc_mean": 0.4665789473684211,
+     "auroc_min": 0.3325,
+     "auroc_max": 0.5763157894736842,
+     "inner_cv_auroc_mean": 0.46693738229755183,
+     "thresholds": {
+      "P01": -2.020780866246345,
+      "P02": -0.8508326622948417,
+      "P03": -0.38135035459373046,
+      "P04": -1.3883523857580427
+     },
+     "test_sensitivity_per_fold": {
+      "P01": 1.0,
+      "P02": 1.0,
+      "P03": 0.1,
+      "P04": 1.0
+     },
+     "test_sensitivity_pooled": 0.775,
+     "false_alarm_by_benign_group": {
+      "CL2": 0.7692307692307693,
+      "CL3": 0.9
+     },
+     "detection_by_rifle_group": {
+      "CL4": 0.75,
+      "CL5": 0.8
+     },
+     "n_pos": 80,
+     "n_neg": 79
+    },
+    "chosen": "L1"
+   },
+   "fusion_mean_logit_unverified_pairing": {
+    "L1": {
+     "auroc_per_fold": {
+      "P01": 0.93,
+      "P02": 0.775,
+      "P03": 0.7475,
+      "P04": 0.965
+     },
+     "auroc_mean": 0.854375,
+     "n": 150
+    }
+   }
+  },
+  "T3b": {
+   "N1": {
+    "L1": {
+     "auroc_per_fold": {
+      "P01": 0.82,
+      "P02": 0.865,
+      "P03": 0.8475,
+      "P04": 0.6421052631578947
+     },
+     "auroc_mean": 0.7936513157894738,
+     "auroc_min": 0.6421052631578947,
+     "auroc_max": 0.865,
+     "inner_cv_auroc_mean": 0.5876706685499059,
+     "thresholds": {
+      "P01": -0.9640353699543686,
+      "P02": -2.94804526250476,
+      "P03": -2.180816413929608,
+      "P04": -0.45505623889206936
+     },
+     "test_sensitivity_per_fold": {
+      "P01": 0.6,
+      "P02": 1.0,
+      "P03": 1.0,
+      "P04": 0.95
+     },
+     "test_sensitivity_pooled": 0.8875,
+     "false_alarm_by_benign_group": {
+      "CL2": 0.7692307692307693,
+      "CL3": 0.725
+     },
+     "detection_by_rifle_group": {
+      "CL6": 0.85,
+      "CL7": 0.925
+     },
+     "n_pos": 80,
+     "n_neg": 79
+    },
+    "C_noise": {
+     "auroc_per_fold": {
+      "P01": 0.2475,
+      "P02": 0.805,
+      "P03": 0.5225,
+      "P04": 0.5657894736842105
+     },
+     "auroc_mean": 0.5351973684210526,
+     "auroc_min": 0.2475,
+     "auroc_max": 0.805,
+     "inner_cv_auroc_mean": 0.47831685499058385,
+     "thresholds": {
+      "P01": -2.194340354562912,
+      "P02": -0.2600162940226826,
+      "P03": -1.3648317903203002,
+      "P04": -3.086851717425551
+     },
+     "test_sensitivity_per_fold": {
+      "P01": 1.0,
+      "P02": 1.0,
+      "P03": 0.15,
+      "P04": 1.0
+     },
+     "test_sensitivity_pooled": 0.7875,
+     "false_alarm_by_benign_group": {
+      "CL2": 0.7692307692307693,
+      "CL3": 0.8
+     },
+     "detection_by_rifle_group": {
+      "CL6": 0.825,
+      "CL7": 0.75
+     },
+     "n_pos": 80,
+     "n_neg": 79
+    },
+    "chosen": "L1"
+   },
+   "N2": {
+    "L1": {
+     "auroc_per_fold": {
+      "P01": 0.5075,
+      "P02": 0.76,
+      "P03": 0.9075,
+      "P04": 0.8026315789473685
+     },
+     "auroc_mean": 0.7444078947368421,
+     "auroc_min": 0.5075,
+     "auroc_max": 0.9075,
+     "inner_cv_auroc_mean": 0.6435781544256121,
+     "thresholds": {
+      "P01": -2.2366303022101857,
+      "P02": -5.401081218577536,
+      "P03": -1.9292573565901143,
+      "P04": -2.062970984150483
+     },
+     "test_sensitivity_per_fold": {
+      "P01": 0.85,
+      "P02": 1.0,
+      "P03": 0.7,
+      "P04": 0.95
+     },
+     "test_sensitivity_pooled": 0.875,
+     "false_alarm_by_benign_group": {
+      "CL2": 0.8205128205128205,
+      "CL3": 0.725
+     },
+     "detection_by_rifle_group": {
+      "CL6": 0.75,
+      "CL7": 1.0
+     },
+     "n_pos": 80,
+     "n_neg": 79
+    },
+    "C_noise": {
+     "auroc_per_fold": {
+      "P01": 0.485,
+      "P02": 0.915,
+      "P03": 0.71,
+      "P04": 0.6263157894736842
+     },
+     "auroc_mean": 0.684078947368421,
+     "auroc_min": 0.485,
+     "auroc_max": 0.915,
+     "inner_cv_auroc_mean": 0.6141890301318268,
+     "thresholds": {
+      "P01": -3.2639161866447974,
+      "P02": -1.5339654283516067,
+      "P03": -2.4721171674434976,
+      "P04": -1.5631386146575947
+     },
+     "test_sensitivity_per_fold": {
+      "P01": 1.0,
+      "P02": 1.0,
+      "P03": 1.0,
+      "P04": 0.95
+     },
+     "test_sensitivity_pooled": 0.9875,
+     "false_alarm_by_benign_group": {
+      "CL2": 0.9743589743589743,
+      "CL3": 0.875
+     },
+     "detection_by_rifle_group": {
+      "CL6": 0.975,
+      "CL7": 1.0
+     },
+     "n_pos": 80,
+     "n_neg": 79
+    },
+    "chosen": "L1"
+   },
+   "N3": {
+    "L1": {
+     "auroc_per_fold": {
+      "P01": 0.6925,
+      "P02": 0.77,
+      "P03": 0.7575,
+      "P04": 0.32894736842105265
+     },
+     "auroc_mean": 0.6372368421052631,
+     "auroc_min": 0.32894736842105265,
+     "auroc_max": 0.77,
+     "inner_cv_auroc_mean": 0.5622987288135594,
+     "thresholds": {
+      "P01": -2.5817589760878388,
+      "P02": -6.154118877678721,
+      "P03": -2.622797111819412,
+      "P04": -0.24795289136849363
+     },
+     "test_sensitivity_per_fold": {
+      "P01": 0.95,
+      "P02": 1.0,
+      "P03": 1.0,
+      "P04": 0.3
+     },
+     "test_sensitivity_pooled": 0.8125,
+     "false_alarm_by_benign_group": {
+      "CL2": 0.8717948717948718,
+      "CL3": 0.65
+     },
+     "detection_by_rifle_group": {
+      "CL6": 0.85,
+      "CL7": 0.775
+     },
+     "n_pos": 80,
+     "n_neg": 79
+    },
+    "C_noise": {
+     "auroc_per_fold": {
+      "P01": 0.335,
+      "P02": 0.66,
+      "P03": 0.2525,
+      "P04": 0.5815789473684211
+     },
+     "auroc_mean": 0.45726973684210526,
+     "auroc_min": 0.2525,
+     "auroc_max": 0.66,
+     "inner_cv_auroc_mean": 0.4671398305084746,
+     "thresholds": {
+      "P01": -1.0988717604163918,
+      "P02": -1.0463849319153289,
+      "P03": -1.4605129039340612,
+      "P04": -2.853096082769833
+     },
+     "test_sensitivity_per_fold": {
+      "P01": 1.0,
+      "P02": 1.0,
+      "P03": 0.6,
+      "P04": 1.0
+     },
+     "test_sensitivity_pooled": 0.9,
+     "false_alarm_by_benign_group": {
+      "CL2": 1.0,
+      "CL3": 0.975
+     },
+     "detection_by_rifle_group": {
+      "CL6": 0.875,
+      "CL7": 0.925
+     },
+     "n_pos": 80,
+     "n_neg": 79
+    },
+    "chosen": "L1"
+   },
+   "fusion_mean_logit_unverified_pairing": {
+    "L1": {
+     "auroc_per_fold": {
+      "P01": 0.7125,
+      "P02": 0.8725,
+      "P03": 0.9875,
+      "P04": 0.7
+     },
+     "auroc_mean": 0.818125,
+     "n": 150
+    }
+   }
+  }
+ },
+ "controls": {
+  "C_perm_T1_N1_L1": {
+   "auroc_mean": 0.5207614942528735
+  },
+  "C_rand_T1_N1_L1": {
+   "auroc_mean_random_split": 0.7709689860111781,
+   "inflation_over_person_split": 0.12494168716060339
+  }
+ },
+ "decision": {
+  "T1_N1_learner": "L1",
+  "T1_N1_auroc_mean": 0.6460272988505747,
+  "T1_band": "not supported",
+  "T1_usable_operating_point": false,
+  "C_noise_T1_N1": 0.549705459770115,
+  "C_noise_flag": false,
+  "T2_N1": 0.87375,
+  "T3a_N1": 0.550296052631579,
+  "T3b_N1": 0.7936513157894738,
+  "rifle_specific": false
+ }
+}

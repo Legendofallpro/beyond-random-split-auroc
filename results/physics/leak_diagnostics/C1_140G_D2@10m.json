@@ -1,0 +1,39 @@
+{
+ "run": "C1_140G_D2@10m",
+ "status": "POST_HOC_DIAGNOSTIC",
+ "base_dilation_px": 3,
+ "a_anomaly": {
+  "x1": {
+   "logreg": 0.6615333333333333,
+   "cnn": 0.6464666666666666,
+   "mean_mask_fraction": 0.2011921875
+  },
+  "x2": {
+   "logreg": 0.6016,
+   "cnn": 0.5797,
+   "mean_mask_fraction": 0.3325125
+  },
+  "x3": {
+   "logreg": 0.5482,
+   "cnn": 0.5117,
+   "mean_mask_fraction": 0.4784375
+  }
+ },
+ "b_weapon_vs_benign": {
+  "x1": {
+   "logreg": 0.5713666666666667,
+   "cnn": 0.5351666666666667,
+   "mean_mask_fraction": 0.2011921875
+  },
+  "x2": {
+   "logreg": 0.54,
+   "cnn": 0.5257,
+   "mean_mask_fraction": 0.3325125
+  },
+  "x3": {
+   "logreg": 0.518,
+   "cnn": 0.5130333333333333,
+   "mean_mask_fraction": 0.4784375
+  }
+ }
+}

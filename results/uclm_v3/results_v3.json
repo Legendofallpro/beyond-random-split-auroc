@@ -1,0 +1,552 @@
+{
+ "preregistration": "research/preregistration_uclm_v3.md",
+ "resolution": [
+  192,
+  256
+ ],
+ "patch_size": 64,
+ "stride_test": 12,
+ "seeds": [
+  2026,
+  2027,
+  2028
+ ],
+ "epochs": 15,
+ "models": {
+  "D_box_centered": {
+   "R1_munoz_random": {
+    "n_test": 431,
+    "n_test_pos": 207,
+    "n_test_neg": 224,
+    "n_test_person_present": 391,
+    "auroc": 0.9780667701863354,
+    "auroc_95ci_recording_bootstrap": null,
+    "person_present_auroc": 0.97440138626339,
+    "band": "promising",
+    "val_auroc": 0.9915785350567959,
+    "thr_val_sens90": 0.9853119730949402,
+    "test_sens_at_val90": 0.8599033816425121,
+    "test_fpr_at_val90": 0.013392857142857142,
+    "test_fpr_person_present_at_val90": 0.016304347826086956,
+    "usable_operating_point": true,
+    "thr_val_fpr5": 0.9346216320991516,
+    "test_sens_at_val_fpr5": 0.9565217391304348,
+    "test_fpr_at_val_fpr5": 0.05357142857142857,
+    "bbox_loc_hit_rate": 0.9887640449438202,
+    "n_alarmed_gun_frames": 178,
+    "D3_sens": 0.014492753623188406,
+    "D3c_sens": 0.8164251207729468,
+    "D4_sens": 0.20772946859903382,
+    "D3_drop_pp": 84.54106280193237,
+    "D3c_drop_pp": 4.34782608695653,
+    "D3_minus_D3c_drop_pp": 80.19323671497584,
+    "D3_auroc": 0.5233781918564527,
+    "D3_person_present_auroc": 0.4519271161520689,
+    "genuine_localized_signal": true,
+    "seeds": [
+     {
+      "seed": 2026,
+      "best_epoch": 11,
+      "val_auroc_stride16": 0.9880532706619664
+     },
+     {
+      "seed": 2027,
+      "best_epoch": 12,
+      "val_auroc_stride16": 0.9882491186839013
+     },
+     {
+      "seed": 2028,
+      "best_epoch": 14,
+      "val_auroc_stride16": 0.9857030943987466
+     }
+    ],
+    "seconds": 189.6
+   },
+   "R2_recording_disjoint": {
+    "n_test": 905,
+    "n_test_pos": 402,
+    "n_test_neg": 503,
+    "n_test_person_present": 843,
+    "auroc": 0.9699514356646193,
+    "auroc_95ci_recording_bootstrap": [
+     0.8910505406445021,
+     0.9999751464488819
+    ],
+    "person_present_auroc": 0.9657269209508016,
+    "band": "promising",
+    "val_auroc": 0.9979020979020979,
+    "thr_val_sens90": 0.967433363199234,
+    "test_sens_at_val90": 0.5174129353233831,
+    "test_fpr_at_val90": 0.0,
+    "test_fpr_person_present_at_val90": 0.0,
+    "usable_operating_point": false,
+    "thr_val_fpr5": 0.9178573489189148,
+    "test_sens_at_val_fpr5": 0.8258706467661692,
+    "test_fpr_at_val_fpr5": 0.003976143141153081,
+    "bbox_loc_hit_rate": 0.9375,
+    "n_alarmed_gun_frames": 208,
+    "D3_sens": 0.017412935323383085,
+    "D3c_sens": 0.5049751243781094,
+    "D4_sens": 0.22139303482587064,
+    "D3_drop_pp": 50.0,
+    "D3c_drop_pp": 1.243781094527363,
+    "D3_minus_D3c_drop_pp": 48.756218905472636,
+    "D3_auroc": 0.5334658714380385,
+    "D3_person_present_auroc": 0.46797193172459695,
+    "genuine_localized_signal": true,
+    "seeds": [
+     {
+      "seed": 2026,
+      "best_epoch": 1,
+      "val_auroc_stride16": 0.9951290089221124
+     },
+     {
+      "seed": 2027,
+      "best_epoch": 1,
+      "val_auroc_stride16": 0.9941805321115665
+     },
+     {
+      "seed": 2028,
+      "best_epoch": 1,
+      "val_auroc_stride16": 0.9862872759424484
+     }
+    ],
+    "seconds": 1167.0
+   },
+   "R3_family_holdout": {
+    "folds": {
+     "M_NC": {
+      "n_test": 1459,
+      "n_test_pos": 333,
+      "n_test_neg": 1126,
+      "n_test_person_present": 677,
+      "auroc": 0.6855274457405897,
+      "auroc_95ci_recording_bootstrap": [
+       0.5198251188466602,
+       0.8143216452380446
+      ],
+      "person_present_auroc": 0.616436203645506,
+      "band": "not supported",
+      "val_auroc": 0.9119411275755687,
+      "thr_val_sens90": 0.23207658529281608,
+      "test_sens_at_val90": 0.8348348348348348,
+      "test_fpr_at_val90": 0.6127886323268206,
+      "test_fpr_person_present_at_val90": 0.747093023255814,
+      "usable_operating_point": false,
+      "thr_val_fpr5": 0.9705155491828918,
+      "test_sens_at_val_fpr5": 0.25825825825825827,
+      "test_fpr_at_val_fpr5": 0.028419182948490232,
+      "bbox_loc_hit_rate": 0.6223021582733813,
+      "n_alarmed_gun_frames": 278,
+      "D3_sens": 0.6276276276276276,
+      "D3c_sens": 0.8288288288288288,
+      "D4_sens": 0.44144144144144143,
+      "D3_drop_pp": 20.72072072072072,
+      "D3c_drop_pp": 0.6006006006005982,
+      "D3_minus_D3c_drop_pp": 20.120120120120124,
+      "D3_auroc": 0.4743357922754015,
+      "D3_person_present_auroc": 0.3625253160136881,
+      "genuine_localized_signal": false,
+      "seeds": [
+       {
+        "seed": 2026,
+        "best_epoch": 12,
+        "val_auroc_stride16": 0.9076771527677872
+       },
+       {
+        "seed": 2027,
+        "best_epoch": 13,
+        "val_auroc_stride16": 0.9094764542272095
+       },
+       {
+        "seed": 2028,
+        "best_epoch": 11,
+        "val_auroc_stride16": 0.9409996962867053
+       }
+      ],
+      "seconds": 1526.5
+     },
+     "NM_C": {
+      "n_test": 2603,
+      "n_test_pos": 1318,
+      "n_test_neg": 1285,
+      "n_test_person_present": 2603,
+      "auroc": 0.7975257287601188,
+      "auroc_95ci_recording_bootstrap": [
+       0.6251221893116571,
+       0.9438288334550494
+      ],
+      "person_present_auroc": 0.7975257287601188,
+      "band": "uncertain",
+      "val_auroc": 0.9860999333164708,
+      "thr_val_sens90": 0.9607901573181152,
+      "test_sens_at_val90": 0.40288315629742033,
+      "test_fpr_at_val90": 0.09182879377431907,
+      "test_fpr_person_present_at_val90": 0.09182879377431907,
+      "usable_operating_point": false,
+      "thr_val_fpr5": 0.920191764831543,
+      "test_sens_at_val_fpr5": 0.6206373292867982,
+      "test_fpr_at_val_fpr5": 0.1688715953307393,
+      "bbox_loc_hit_rate": 0.9058380414312618,
+      "n_alarmed_gun_frames": 531,
+      "D3_sens": 0.0,
+      "D3c_sens": 0.33763277693474963,
+      "D4_sens": 0.424886191198786,
+      "D3_drop_pp": 40.28831562974203,
+      "D3c_drop_pp": 6.525037936267069,
+      "D3_minus_D3c_drop_pp": 33.76327769347496,
+      "D3_auroc": 0.2652515602581437,
+      "D3_person_present_auroc": 0.2652515602581437,
+      "genuine_localized_signal": true,
+      "seeds": [
+       {
+        "seed": 2026,
+        "best_epoch": 7,
+        "val_auroc_stride16": 0.9911740133520354
+       },
+       {
+        "seed": 2027,
+        "best_epoch": 14,
+        "val_auroc_stride16": 0.9815489740700714
+       },
+       {
+        "seed": 2028,
+        "best_epoch": 4,
+        "val_auroc_stride16": 0.9843906888331916
+       }
+      ],
+      "seconds": 1353.1
+     },
+     "NM_NC": {
+      "n_test": 2983,
+      "n_test_pos": 1745,
+      "n_test_neg": 1238,
+      "n_test_person_present": 2983,
+      "auroc": 0.21195522864774036,
+      "auroc_95ci_recording_bootstrap": [
+       0.07481130201135862,
+       0.4060550146104225
+      ],
+      "person_present_auroc": 0.21195522864774036,
+      "band": "not supported",
+      "val_auroc": 0.9442982577625129,
+      "thr_val_sens90": 0.9777442216873169,
+      "test_sens_at_val90": 0.2343839541547278,
+      "test_fpr_at_val90": 0.6470113085621971,
+      "test_fpr_person_present_at_val90": 0.6470113085621971,
+      "usable_operating_point": false,
+      "thr_val_fpr5": 0.9976444840431213,
+      "test_sens_at_val_fpr5": 0.028080229226361032,
+      "test_fpr_at_val_fpr5": 0.308562197092084,
+      "bbox_loc_hit_rate": 0.34474327628361856,
+      "n_alarmed_gun_frames": 409,
+      "D3_sens": 0.40859598853868195,
+      "D3c_sens": 0.27679083094555873,
+      "D4_sens": 0.42750716332378225,
+      "D3_drop_pp": -17.421203438395416,
+      "D3c_drop_pp": -4.240687679083094,
+      "D3_minus_D3c_drop_pp": -13.180515759312321,
+      "D3_auroc": 0.3318398748327786,
+      "D3_person_present_auroc": 0.3318398748327786,
+      "genuine_localized_signal": false,
+      "seeds": [
+       {
+        "seed": 2026,
+        "best_epoch": 13,
+        "val_auroc_stride16": 0.938180345123674
+       },
+       {
+        "seed": 2027,
+        "best_epoch": 9,
+        "val_auroc_stride16": 0.9456416364291056
+       },
+       {
+        "seed": 2028,
+        "best_epoch": 4,
+        "val_auroc_stride16": 0.9617517934797662
+       }
+      ],
+      "seconds": 1202.9
+     }
+    },
+    "mean_auroc": 0.565002801049483,
+    "mean_person_present_auroc": 0.5419723870177884,
+    "mean_loc_hit_rate": 0.6242944919960872,
+    "mean_D3_minus_D3c_drop_pp": 13.567627351427587
+   },
+   "inflation": {
+    "R1_minus_R2_auroc": 0.008115334521716089,
+    "R1_minus_R3_mean_auroc": 0.4130639691368524,
+    "R1_minus_R3_mean_person_auroc": 0.43242899924560163
+   }
+  },
+  "D_box_raw": {
+   "R1_munoz_random": {
+    "n_test": 431,
+    "n_test_pos": 207,
+    "n_test_neg": 224,
+    "n_test_person_present": 391,
+    "auroc": 0.9874266735679779,
+    "auroc_95ci_recording_bootstrap": null,
+    "person_present_auroc": 0.9856385213190506,
+    "band": "promising",
+    "val_auroc": 0.9956913435174305,
+    "thr_val_sens90": 0.9793379664421081,
+    "test_sens_at_val90": 0.893719806763285,
+    "test_fpr_at_val90": 0.013392857142857142,
+    "test_fpr_person_present_at_val90": 0.016304347826086956,
+    "usable_operating_point": true,
+    "thr_val_fpr5": 0.9704878926277161,
+    "test_sens_at_val_fpr5": 0.9323671497584541,
+    "test_fpr_at_val_fpr5": 0.03125,
+    "bbox_loc_hit_rate": 0.9783783783783784,
+    "n_alarmed_gun_frames": 185,
+    "D3_sens": 0.033816425120772944,
+    "D3c_sens": 0.893719806763285,
+    "D4_sens": 0.5990338164251208,
+    "D3_drop_pp": 85.9903381642512,
+    "D3c_drop_pp": 0.0,
+    "D3_minus_D3c_drop_pp": 85.9903381642512,
+    "D3_auroc": 0.6451647688060732,
+    "D3_person_present_auroc": 0.6038384793110692,
+    "genuine_localized_signal": true,
+    "seeds": [
+     {
+      "seed": 2026,
+      "best_epoch": 13,
+      "val_auroc_stride16": 0.9858989424206815
+     },
+     {
+      "seed": 2027,
+      "best_epoch": 14,
+      "val_auroc_stride16": 0.9937328632980806
+     },
+     {
+      "seed": 2028,
+      "best_epoch": 14,
+      "val_auroc_stride16": 0.9915785350567959
+     }
+    ],
+    "seconds": 174.7
+   },
+   "R2_recording_disjoint": {
+    "n_test": 905,
+    "n_test_pos": 402,
+    "n_test_neg": 503,
+    "n_test_person_present": 843,
+    "auroc": 1.0,
+    "auroc_95ci_recording_bootstrap": [
+     1.0,
+     1.0
+    ],
+    "person_present_auroc": 1.0,
+    "band": "promising",
+    "val_auroc": 0.9989510489510489,
+    "thr_val_sens90": 0.9989652395248413,
+    "test_sens_at_val90": 0.5597014925373134,
+    "test_fpr_at_val90": 0.0,
+    "test_fpr_person_present_at_val90": 0.0,
+    "usable_operating_point": false,
+    "thr_val_fpr5": 0.8782100677490234,
+    "test_sens_at_val_fpr5": 1.0,
+    "test_fpr_at_val_fpr5": 0.0,
+    "bbox_loc_hit_rate": 0.8222222222222222,
+    "n_alarmed_gun_frames": 225,
+    "D3_sens": 0.022388059701492536,
+    "D3c_sens": 0.4701492537313433,
+    "D4_sens": 0.44776119402985076,
+    "D3_drop_pp": 53.73134328358209,
+    "D3c_drop_pp": 8.955223880597007,
+    "D3_minus_D3c_drop_pp": 44.77611940298509,
+    "D3_auroc": 0.7381482250773963,
+    "D3_person_present_auroc": 0.71593844834783,
+    "genuine_localized_signal": true,
+    "seeds": [
+     {
+      "seed": 2026,
+      "best_epoch": 13,
+      "val_auroc_stride16": 0.9977051683948236
+     },
+     {
+      "seed": 2027,
+      "best_epoch": 12,
+      "val_auroc_stride16": 0.9979784583232859
+     },
+     {
+      "seed": 2028,
+      "best_epoch": 7,
+      "val_auroc_stride16": 0.9993730407523511
+     }
+    ],
+    "seconds": 1070.3
+   },
+   "R3_family_holdout": {
+    "folds": {
+     "M_NC": {
+      "n_test": 1459,
+      "n_test_pos": 333,
+      "n_test_neg": 1126,
+      "n_test_person_present": 677,
+      "auroc": 0.8103227561486886,
+      "auroc_95ci_recording_bootstrap": [
+       0.6894093171236855,
+       0.9161297204078623
+      ],
+      "person_present_auroc": 0.7118077379705287,
+      "band": "uncertain",
+      "val_auroc": 0.959048658066785,
+      "thr_val_sens90": 0.4899882525205612,
+      "test_sens_at_val90": 0.7507507507507507,
+      "test_fpr_at_val90": 0.2113676731793961,
+      "test_fpr_person_present_at_val90": 0.39244186046511625,
+      "usable_operating_point": false,
+      "thr_val_fpr5": 0.8076503872871399,
+      "test_sens_at_val_fpr5": 0.6126126126126126,
+      "test_fpr_at_val_fpr5": 0.0719360568383659,
+      "bbox_loc_hit_rate": 0.776,
+      "n_alarmed_gun_frames": 250,
+      "D3_sens": 0.2732732732732733,
+      "D3c_sens": 0.7417417417417418,
+      "D4_sens": 0.5825825825825826,
+      "D3_drop_pp": 47.747747747747745,
+      "D3c_drop_pp": 0.9009009009008917,
+      "D3_minus_D3c_drop_pp": 46.84684684684685,
+      "D3_auroc": 0.5190901380954667,
+      "D3_person_present_auroc": 0.3575755988546686,
+      "genuine_localized_signal": true,
+      "seeds": [
+       {
+        "seed": 2026,
+        "best_epoch": 5,
+        "val_auroc_stride16": 0.8791580747774101
+       },
+       {
+        "seed": 2027,
+        "best_epoch": 13,
+        "val_auroc_stride16": 0.9639220575776467
+       },
+       {
+        "seed": 2028,
+        "best_epoch": 3,
+        "val_auroc_stride16": 0.9639580236256974
+       }
+      ],
+      "seconds": 1384.5
+     },
+     "NM_C": {
+      "n_test": 2603,
+      "n_test_pos": 1318,
+      "n_test_neg": 1285,
+      "n_test_person_present": 2603,
+      "auroc": 0.8223998157803062,
+      "auroc_95ci_recording_bootstrap": [
+       0.6292029219590465,
+       0.9586371581696925
+      ],
+      "person_present_auroc": 0.8223998157803062,
+      "band": "uncertain",
+      "val_auroc": 0.9735603639234442,
+      "thr_val_sens90": 0.9986169338226318,
+      "test_sens_at_val90": 0.2291350531107739,
+      "test_fpr_at_val90": 0.0,
+      "test_fpr_person_present_at_val90": 0.0,
+      "usable_operating_point": false,
+      "thr_val_fpr5": 0.9932217597961426,
+      "test_sens_at_val_fpr5": 0.4393019726858877,
+      "test_fpr_at_val_fpr5": 0.01634241245136187,
+      "bbox_loc_hit_rate": 0.8708609271523179,
+      "n_alarmed_gun_frames": 302,
+      "D3_sens": 0.0,
+      "D3c_sens": 0.2116843702579666,
+      "D4_sens": 0.38619119878603947,
+      "D3_drop_pp": 22.91350531107739,
+      "D3c_drop_pp": 1.745068285280729,
+      "D3_minus_D3c_drop_pp": 21.16843702579666,
+      "D3_auroc": 0.3058849925898809,
+      "D3_person_present_auroc": 0.3058849925898809,
+      "genuine_localized_signal": false,
+      "seeds": [
+       {
+        "seed": 2026,
+        "best_epoch": 15,
+        "val_auroc_stride16": 0.9740988142595446
+       },
+       {
+        "seed": 2027,
+        "best_epoch": 13,
+        "val_auroc_stride16": 0.9693044984555481
+       },
+       {
+        "seed": 2028,
+        "best_epoch": 10,
+        "val_auroc_stride16": 0.9673384840611036
+       }
+      ],
+      "seconds": 1130.7
+     },
+     "NM_NC": {
+      "n_test": 2983,
+      "n_test_pos": 1745,
+      "n_test_neg": 1238,
+      "n_test_person_present": 2983,
+      "auroc": 0.29950817243821487,
+      "auroc_95ci_recording_bootstrap": [
+       0.1289124145554244,
+       0.498076819738318
+      ],
+      "person_present_auroc": 0.29950817243821487,
+      "band": "not supported",
+      "val_auroc": 0.9618591252804476,
+      "thr_val_sens90": 0.9714841544628143,
+      "test_sens_at_val90": 0.22636103151862463,
+      "test_fpr_at_val90": 0.5500807754442649,
+      "test_fpr_person_present_at_val90": 0.5500807754442649,
+      "usable_operating_point": false,
+      "thr_val_fpr5": 0.9883238673210144,
+      "test_sens_at_val_fpr5": 0.12263610315186246,
+      "test_fpr_at_val_fpr5": 0.4369951534733441,
+      "bbox_loc_hit_rate": 0.8835443037974684,
+      "n_alarmed_gun_frames": 395,
+      "D3_sens": 0.19598853868194843,
+      "D3c_sens": 0.34097421203438394,
+      "D4_sens": 0.873352435530086,
+      "D3_drop_pp": 3.03724928366762,
+      "D3c_drop_pp": -11.46131805157593,
+      "D3_minus_D3c_drop_pp": 14.49856733524355,
+      "D3_auroc": 0.35640787664733303,
+      "D3_person_present_auroc": 0.35640787664733303,
+      "genuine_localized_signal": false,
+      "seeds": [
+       {
+        "seed": 2026,
+        "best_epoch": 11,
+        "val_auroc_stride16": 0.9562709470127136
+       },
+       {
+        "seed": 2027,
+        "best_epoch": 1,
+        "val_auroc_stride16": 0.956935711713708
+       },
+       {
+        "seed": 2028,
+        "best_epoch": 8,
+        "val_auroc_stride16": 0.9659308090740382
+       }
+      ],
+      "seconds": 1078.1
+     }
+    },
+    "mean_auroc": 0.6440769147890699,
+    "mean_person_present_auroc": 0.61123857539635,
+    "mean_loc_hit_rate": 0.8434684103165955,
+    "mean_D3_minus_D3c_drop_pp": 27.504617069295687
+   },
+   "inflation": {
+    "R1_minus_R2_auroc": -0.012573326432022136,
+    "R1_minus_R3_mean_auroc": 0.34334975877890794,
+    "R1_minus_R3_mean_person_auroc": 0.37439994592270065
+   }
+  }
+ },
+ "wall_seconds": 10287.1
+}

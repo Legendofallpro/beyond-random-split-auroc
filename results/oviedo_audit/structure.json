@@ -1,0 +1,2915 @@
+{
+  "meta": {
+    "script": "tools/oviedo_audit_structure.py",
+    "generated_utc": "2026-10-18T06:47:20Z",
+    "data_root": "data/oviedo_mmw/Dataset1-5_HR_MMW_CV_Data",
+    "python": "3.13.7",
+    "numpy": "2.3.3",
+    "pillow": "12.0.0",
+    "workers": 8,
+    "hash_seconds": 107.2,
+    "runtime_seconds": 116.9,
+    "classes": [
+      "Ceramic_Knife",
+      "Flour",
+      "Gun",
+      "Metal_Knife",
+      "NoObject",
+      "Synthetic_Bomb"
+    ],
+    "expected_size_WxH": [
+      81,
+      162
+    ]
+  },
+  "q1_filename_parsing": {
+    "total_files": 1500000,
+    "parsed": 1500000,
+    "unparsed": 0,
+    "unparsed_reasons": {},
+    "unparsed_examples": [],
+    "per_dataset_split": {
+      "DataSetHandHeld1/Train": {
+        "files": 240000,
+        "parsed": 240000
+      },
+      "DataSetHandHeld1/Test": {
+        "files": 60000,
+        "parsed": 60000
+      },
+      "DataSetHandHeld2/Train": {
+        "files": 240000,
+        "parsed": 240000
+      },
+      "DataSetHandHeld2/Test": {
+        "files": 60000,
+        "parsed": 60000
+      },
+      "DataSetHandHeld3/Train": {
+        "files": 240000,
+        "parsed": 240000
+      },
+      "DataSetHandHeld3/Test": {
+        "files": 60000,
+        "parsed": 60000
+      },
+      "DataSetHandHeld4/Train": {
+        "files": 240000,
+        "parsed": 240000
+      },
+      "DataSetHandHeld4/Test": {
+        "files": 60000,
+        "parsed": 60000
+      },
+      "DataSetHandHeld5/Train": {
+        "files": 240000,
+        "parsed": 240000
+      },
+      "DataSetHandHeld5/Test": {
+        "files": 60000,
+        "parsed": 60000
+      }
+    },
+    "class_counts_all_files": {
+      "Ceramic_Knife": 250000,
+      "Flour": 250000,
+      "Gun": 250000,
+      "Metal_Knife": 250000,
+      "NoObject": 250000,
+      "Synthetic_Bomb": 250000
+    },
+    "case_ranges": {
+      "DataSetHandHeld1/Train": {
+        "min": 51,
+        "max": 250,
+        "distinct": 200
+      },
+      "DataSetHandHeld1/Test": {
+        "min": 1,
+        "max": 50,
+        "distinct": 50
+      },
+      "DataSetHandHeld2/Train": {
+        "min": 1,
+        "max": 250,
+        "distinct": 200
+      },
+      "DataSetHandHeld2/Test": {
+        "min": 51,
+        "max": 100,
+        "distinct": 50
+      },
+      "DataSetHandHeld3/Train": {
+        "min": 1,
+        "max": 250,
+        "distinct": 200
+      },
+      "DataSetHandHeld3/Test": {
+        "min": 101,
+        "max": 150,
+        "distinct": 50
+      },
+      "DataSetHandHeld4/Train": {
+        "min": 1,
+        "max": 250,
+        "distinct": 200
+      },
+      "DataSetHandHeld4/Test": {
+        "min": 151,
+        "max": 200,
+        "distinct": 50
+      },
+      "DataSetHandHeld5/Train": {
+        "min": 1,
+        "max": 200,
+        "distinct": 200
+      },
+      "DataSetHandHeld5/Test": {
+        "min": 201,
+        "max": 250,
+        "distinct": 50
+      }
+    }
+  },
+  "q2_case_agreement": {
+    "total_violations": 0,
+    "per_dataset": {
+      "DataSetHandHeld1": {
+        "Train_Cases_len": 200,
+        "Test_Cases_len": 50,
+        "Train_Test_overlap": 0,
+        "Train_Test_union_is_1_to_250": true,
+        "Train": {
+          "files_checked": 240000,
+          "violations_case_not_in_own_split_npy": 0,
+          "files_whose_case_is_in_other_split_npy": 0,
+          "distinct_cases_in_files": 200,
+          "distinct_cases_equal_npy_set": true
+        },
+        "Test": {
+          "files_checked": 60000,
+          "violations_case_not_in_own_split_npy": 0,
+          "files_whose_case_is_in_other_split_npy": 0,
+          "distinct_cases_in_files": 50,
+          "distinct_cases_equal_npy_set": true
+        }
+      },
+      "DataSetHandHeld2": {
+        "Train_Cases_len": 200,
+        "Test_Cases_len": 50,
+        "Train_Test_overlap": 0,
+        "Train_Test_union_is_1_to_250": true,
+        "Train": {
+          "files_checked": 240000,
+          "violations_case_not_in_own_split_npy": 0,
+          "files_whose_case_is_in_other_split_npy": 0,
+          "distinct_cases_in_files": 200,
+          "distinct_cases_equal_npy_set": true
+        },
+        "Test": {
+          "files_checked": 60000,
+          "violations_case_not_in_own_split_npy": 0,
+          "files_whose_case_is_in_other_split_npy": 0,
+          "distinct_cases_in_files": 50,
+          "distinct_cases_equal_npy_set": true
+        }
+      },
+      "DataSetHandHeld3": {
+        "Train_Cases_len": 200,
+        "Test_Cases_len": 50,
+        "Train_Test_overlap": 0,
+        "Train_Test_union_is_1_to_250": true,
+        "Train": {
+          "files_checked": 240000,
+          "violations_case_not_in_own_split_npy": 0,
+          "files_whose_case_is_in_other_split_npy": 0,
+          "distinct_cases_in_files": 200,
+          "distinct_cases_equal_npy_set": true
+        },
+        "Test": {
+          "files_checked": 60000,
+          "violations_case_not_in_own_split_npy": 0,
+          "files_whose_case_is_in_other_split_npy": 0,
+          "distinct_cases_in_files": 50,
+          "distinct_cases_equal_npy_set": true
+        }
+      },
+      "DataSetHandHeld4": {
+        "Train_Cases_len": 200,
+        "Test_Cases_len": 50,
+        "Train_Test_overlap": 0,
+        "Train_Test_union_is_1_to_250": true,
+        "Train": {
+          "files_checked": 240000,
+          "violations_case_not_in_own_split_npy": 0,
+          "files_whose_case_is_in_other_split_npy": 0,
+          "distinct_cases_in_files": 200,
+          "distinct_cases_equal_npy_set": true
+        },
+        "Test": {
+          "files_checked": 60000,
+          "violations_case_not_in_own_split_npy": 0,
+          "files_whose_case_is_in_other_split_npy": 0,
+          "distinct_cases_in_files": 50,
+          "distinct_cases_equal_npy_set": true
+        }
+      },
+      "DataSetHandHeld5": {
+        "Train_Cases_len": 200,
+        "Test_Cases_len": 50,
+        "Train_Test_overlap": 0,
+        "Train_Test_union_is_1_to_250": true,
+        "Train": {
+          "files_checked": 240000,
+          "violations_case_not_in_own_split_npy": 0,
+          "files_whose_case_is_in_other_split_npy": 0,
+          "distinct_cases_in_files": 200,
+          "distinct_cases_equal_npy_set": true
+        },
+        "Test": {
+          "files_checked": 60000,
+          "violations_case_not_in_own_split_npy": 0,
+          "files_whose_case_is_in_other_split_npy": 0,
+          "distinct_cases_in_files": 50,
+          "distinct_cases_equal_npy_set": true
+        }
+      }
+    }
+  },
+  "q3_counts_and_index": {
+    "images_per_cell": {
+      "n_cells": 7500,
+      "min": 200,
+      "median": 200.0,
+      "max": 200,
+      "count_value_histogram": {
+        "200": 7500
+      }
+    },
+    "cells_with_exactly_200_unique_indices_forming_block": 7500,
+    "duplicate_(cell,index)_pairs": 0,
+    "index_formula_tested": "index in [200*((case-1) mod 50)+1, 200*((case-1) mod 50)+200]",
+    "index_formula_violations": 0,
+    "per_case_observed_index_range_pooled": {
+      "1": [
+        1,
+        200
+      ],
+      "2": [
+        201,
+        400
+      ],
+      "3": [
+        401,
+        600
+      ],
+      "4": [
+        601,
+        800
+      ],
+      "5": [
+        801,
+        1000
+      ],
+      "6": [
+        1001,
+        1200
+      ],
+      "7": [
+        1201,
+        1400
+      ],
+      "8": [
+        1401,
+        1600
+      ],
+      "9": [
+        1601,
+        1800
+      ],
+      "10": [
+        1801,
+        2000
+      ],
+      "11": [
+        2001,
+        2200
+      ],
+      "12": [
+        2201,
+        2400
+      ],
+      "13": [
+        2401,
+        2600
+      ],
+      "14": [
+        2601,
+        2800
+      ],
+      "15": [
+        2801,
+        3000
+      ],
+      "16": [
+        3001,
+        3200
+      ],
+      "17": [
+        3201,
+        3400
+      ],
+      "18": [
+        3401,
+        3600
+      ],
+      "19": [
+        3601,
+        3800
+      ],
+      "20": [
+        3801,
+        4000
+      ],
+      "21": [
+        4001,
+        4200
+      ],
+      "22": [
+        4201,
+        4400
+      ],
+      "23": [
+        4401,
+        4600
+      ],
+      "24": [
+        4601,
+        4800
+      ],
+      "25": [
+        4801,
+        5000
+      ],
+      "26": [
+        5001,
+        5200
+      ],
+      "27": [
+        5201,
+        5400
+      ],
+      "28": [
+        5401,
+        5600
+      ],
+      "29": [
+        5601,
+        5800
+      ],
+      "30": [
+        5801,
+        6000
+      ],
+      "31": [
+        6001,
+        6200
+      ],
+      "32": [
+        6201,
+        6400
+      ],
+      "33": [
+        6401,
+        6600
+      ],
+      "34": [
+        6601,
+        6800
+      ],
+      "35": [
+        6801,
+        7000
+      ],
+      "36": [
+        7001,
+        7200
+      ],
+      "37": [
+        7201,
+        7400
+      ],
+      "38": [
+        7401,
+        7600
+      ],
+      "39": [
+        7601,
+        7800
+      ],
+      "40": [
+        7801,
+        8000
+      ],
+      "41": [
+        8001,
+        8200
+      ],
+      "42": [
+        8201,
+        8400
+      ],
+      "43": [
+        8401,
+        8600
+      ],
+      "44": [
+        8601,
+        8800
+      ],
+      "45": [
+        8801,
+        9000
+      ],
+      "46": [
+        9001,
+        9200
+      ],
+      "47": [
+        9201,
+        9400
+      ],
+      "48": [
+        9401,
+        9600
+      ],
+      "49": [
+        9601,
+        9800
+      ],
+      "50": [
+        9801,
+        10000
+      ],
+      "51": [
+        1,
+        200
+      ],
+      "52": [
+        201,
+        400
+      ],
+      "53": [
+        401,
+        600
+      ],
+      "54": [
+        601,
+        800
+      ],
+      "55": [
+        801,
+        1000
+      ],
+      "56": [
+        1001,
+        1200
+      ],
+      "57": [
+        1201,
+        1400
+      ],
+      "58": [
+        1401,
+        1600
+      ],
+      "59": [
+        1601,
+        1800
+      ],
+      "60": [
+        1801,
+        2000
+      ],
+      "61": [
+        2001,
+        2200
+      ],
+      "62": [
+        2201,
+        2400
+      ],
+      "63": [
+        2401,
+        2600
+      ],
+      "64": [
+        2601,
+        2800
+      ],
+      "65": [
+        2801,
+        3000
+      ],
+      "66": [
+        3001,
+        3200
+      ],
+      "67": [
+        3201,
+        3400
+      ],
+      "68": [
+        3401,
+        3600
+      ],
+      "69": [
+        3601,
+        3800
+      ],
+      "70": [
+        3801,
+        4000
+      ],
+      "71": [
+        4001,
+        4200
+      ],
+      "72": [
+        4201,
+        4400
+      ],
+      "73": [
+        4401,
+        4600
+      ],
+      "74": [
+        4601,
+        4800
+      ],
+      "75": [
+        4801,
+        5000
+      ],
+      "76": [
+        5001,
+        5200
+      ],
+      "77": [
+        5201,
+        5400
+      ],
+      "78": [
+        5401,
+        5600
+      ],
+      "79": [
+        5601,
+        5800
+      ],
+      "80": [
+        5801,
+        6000
+      ],
+      "81": [
+        6001,
+        6200
+      ],
+      "82": [
+        6201,
+        6400
+      ],
+      "83": [
+        6401,
+        6600
+      ],
+      "84": [
+        6601,
+        6800
+      ],
+      "85": [
+        6801,
+        7000
+      ],
+      "86": [
+        7001,
+        7200
+      ],
+      "87": [
+        7201,
+        7400
+      ],
+      "88": [
+        7401,
+        7600
+      ],
+      "89": [
+        7601,
+        7800
+      ],
+      "90": [
+        7801,
+        8000
+      ],
+      "91": [
+        8001,
+        8200
+      ],
+      "92": [
+        8201,
+        8400
+      ],
+      "93": [
+        8401,
+        8600
+      ],
+      "94": [
+        8601,
+        8800
+      ],
+      "95": [
+        8801,
+        9000
+      ],
+      "96": [
+        9001,
+        9200
+      ],
+      "97": [
+        9201,
+        9400
+      ],
+      "98": [
+        9401,
+        9600
+      ],
+      "99": [
+        9601,
+        9800
+      ],
+      "100": [
+        9801,
+        10000
+      ],
+      "101": [
+        1,
+        200
+      ],
+      "102": [
+        201,
+        400
+      ],
+      "103": [
+        401,
+        600
+      ],
+      "104": [
+        601,
+        800
+      ],
+      "105": [
+        801,
+        1000
+      ],
+      "106": [
+        1001,
+        1200
+      ],
+      "107": [
+        1201,
+        1400
+      ],
+      "108": [
+        1401,
+        1600
+      ],
+      "109": [
+        1601,
+        1800
+      ],
+      "110": [
+        1801,
+        2000
+      ],
+      "111": [
+        2001,
+        2200
+      ],
+      "112": [
+        2201,
+        2400
+      ],
+      "113": [
+        2401,
+        2600
+      ],
+      "114": [
+        2601,
+        2800
+      ],
+      "115": [
+        2801,
+        3000
+      ],
+      "116": [
+        3001,
+        3200
+      ],
+      "117": [
+        3201,
+        3400
+      ],
+      "118": [
+        3401,
+        3600
+      ],
+      "119": [
+        3601,
+        3800
+      ],
+      "120": [
+        3801,
+        4000
+      ],
+      "121": [
+        4001,
+        4200
+      ],
+      "122": [
+        4201,
+        4400
+      ],
+      "123": [
+        4401,
+        4600
+      ],
+      "124": [
+        4601,
+        4800
+      ],
+      "125": [
+        4801,
+        5000
+      ],
+      "126": [
+        5001,
+        5200
+      ],
+      "127": [
+        5201,
+        5400
+      ],
+      "128": [
+        5401,
+        5600
+      ],
+      "129": [
+        5601,
+        5800
+      ],
+      "130": [
+        5801,
+        6000
+      ],
+      "131": [
+        6001,
+        6200
+      ],
+      "132": [
+        6201,
+        6400
+      ],
+      "133": [
+        6401,
+        6600
+      ],
+      "134": [
+        6601,
+        6800
+      ],
+      "135": [
+        6801,
+        7000
+      ],
+      "136": [
+        7001,
+        7200
+      ],
+      "137": [
+        7201,
+        7400
+      ],
+      "138": [
+        7401,
+        7600
+      ],
+      "139": [
+        7601,
+        7800
+      ],
+      "140": [
+        7801,
+        8000
+      ],
+      "141": [
+        8001,
+        8200
+      ],
+      "142": [
+        8201,
+        8400
+      ],
+      "143": [
+        8401,
+        8600
+      ],
+      "144": [
+        8601,
+        8800
+      ],
+      "145": [
+        8801,
+        9000
+      ],
+      "146": [
+        9001,
+        9200
+      ],
+      "147": [
+        9201,
+        9400
+      ],
+      "148": [
+        9401,
+        9600
+      ],
+      "149": [
+        9601,
+        9800
+      ],
+      "150": [
+        9801,
+        10000
+      ],
+      "151": [
+        1,
+        200
+      ],
+      "152": [
+        201,
+        400
+      ],
+      "153": [
+        401,
+        600
+      ],
+      "154": [
+        601,
+        800
+      ],
+      "155": [
+        801,
+        1000
+      ],
+      "156": [
+        1001,
+        1200
+      ],
+      "157": [
+        1201,
+        1400
+      ],
+      "158": [
+        1401,
+        1600
+      ],
+      "159": [
+        1601,
+        1800
+      ],
+      "160": [
+        1801,
+        2000
+      ],
+      "161": [
+        2001,
+        2200
+      ],
+      "162": [
+        2201,
+        2400
+      ],
+      "163": [
+        2401,
+        2600
+      ],
+      "164": [
+        2601,
+        2800
+      ],
+      "165": [
+        2801,
+        3000
+      ],
+      "166": [
+        3001,
+        3200
+      ],
+      "167": [
+        3201,
+        3400
+      ],
+      "168": [
+        3401,
+        3600
+      ],
+      "169": [
+        3601,
+        3800
+      ],
+      "170": [
+        3801,
+        4000
+      ],
+      "171": [
+        4001,
+        4200
+      ],
+      "172": [
+        4201,
+        4400
+      ],
+      "173": [
+        4401,
+        4600
+      ],
+      "174": [
+        4601,
+        4800
+      ],
+      "175": [
+        4801,
+        5000
+      ],
+      "176": [
+        5001,
+        5200
+      ],
+      "177": [
+        5201,
+        5400
+      ],
+      "178": [
+        5401,
+        5600
+      ],
+      "179": [
+        5601,
+        5800
+      ],
+      "180": [
+        5801,
+        6000
+      ],
+      "181": [
+        6001,
+        6200
+      ],
+      "182": [
+        6201,
+        6400
+      ],
+      "183": [
+        6401,
+        6600
+      ],
+      "184": [
+        6601,
+        6800
+      ],
+      "185": [
+        6801,
+        7000
+      ],
+      "186": [
+        7001,
+        7200
+      ],
+      "187": [
+        7201,
+        7400
+      ],
+      "188": [
+        7401,
+        7600
+      ],
+      "189": [
+        7601,
+        7800
+      ],
+      "190": [
+        7801,
+        8000
+      ],
+      "191": [
+        8001,
+        8200
+      ],
+      "192": [
+        8201,
+        8400
+      ],
+      "193": [
+        8401,
+        8600
+      ],
+      "194": [
+        8601,
+        8800
+      ],
+      "195": [
+        8801,
+        9000
+      ],
+      "196": [
+        9001,
+        9200
+      ],
+      "197": [
+        9201,
+        9400
+      ],
+      "198": [
+        9401,
+        9600
+      ],
+      "199": [
+        9601,
+        9800
+      ],
+      "200": [
+        9801,
+        10000
+      ],
+      "201": [
+        1,
+        200
+      ],
+      "202": [
+        201,
+        400
+      ],
+      "203": [
+        401,
+        600
+      ],
+      "204": [
+        601,
+        800
+      ],
+      "205": [
+        801,
+        1000
+      ],
+      "206": [
+        1001,
+        1200
+      ],
+      "207": [
+        1201,
+        1400
+      ],
+      "208": [
+        1401,
+        1600
+      ],
+      "209": [
+        1601,
+        1800
+      ],
+      "210": [
+        1801,
+        2000
+      ],
+      "211": [
+        2001,
+        2200
+      ],
+      "212": [
+        2201,
+        2400
+      ],
+      "213": [
+        2401,
+        2600
+      ],
+      "214": [
+        2601,
+        2800
+      ],
+      "215": [
+        2801,
+        3000
+      ],
+      "216": [
+        3001,
+        3200
+      ],
+      "217": [
+        3201,
+        3400
+      ],
+      "218": [
+        3401,
+        3600
+      ],
+      "219": [
+        3601,
+        3800
+      ],
+      "220": [
+        3801,
+        4000
+      ],
+      "221": [
+        4001,
+        4200
+      ],
+      "222": [
+        4201,
+        4400
+      ],
+      "223": [
+        4401,
+        4600
+      ],
+      "224": [
+        4601,
+        4800
+      ],
+      "225": [
+        4801,
+        5000
+      ],
+      "226": [
+        5001,
+        5200
+      ],
+      "227": [
+        5201,
+        5400
+      ],
+      "228": [
+        5401,
+        5600
+      ],
+      "229": [
+        5601,
+        5800
+      ],
+      "230": [
+        5801,
+        6000
+      ],
+      "231": [
+        6001,
+        6200
+      ],
+      "232": [
+        6201,
+        6400
+      ],
+      "233": [
+        6401,
+        6600
+      ],
+      "234": [
+        6601,
+        6800
+      ],
+      "235": [
+        6801,
+        7000
+      ],
+      "236": [
+        7001,
+        7200
+      ],
+      "237": [
+        7201,
+        7400
+      ],
+      "238": [
+        7401,
+        7600
+      ],
+      "239": [
+        7601,
+        7800
+      ],
+      "240": [
+        7801,
+        8000
+      ],
+      "241": [
+        8001,
+        8200
+      ],
+      "242": [
+        8201,
+        8400
+      ],
+      "243": [
+        8401,
+        8600
+      ],
+      "244": [
+        8601,
+        8800
+      ],
+      "245": [
+        8801,
+        9000
+      ],
+      "246": [
+        9001,
+        9200
+      ],
+      "247": [
+        9201,
+        9400
+      ],
+      "248": [
+        9401,
+        9600
+      ],
+      "249": [
+        9601,
+        9800
+      ],
+      "250": [
+        9801,
+        10000
+      ]
+    },
+    "distinct_observed_block_start_by_case_mod50": {
+      "0": [
+        1
+      ],
+      "1": [
+        201
+      ],
+      "2": [
+        401
+      ],
+      "3": [
+        601
+      ],
+      "4": [
+        801
+      ],
+      "5": [
+        1001
+      ],
+      "6": [
+        1201
+      ],
+      "7": [
+        1401
+      ],
+      "8": [
+        1601
+      ],
+      "9": [
+        1801
+      ],
+      "10": [
+        2001
+      ],
+      "11": [
+        2201
+      ],
+      "12": [
+        2401
+      ],
+      "13": [
+        2601
+      ],
+      "14": [
+        2801
+      ],
+      "15": [
+        3001
+      ],
+      "16": [
+        3201
+      ],
+      "17": [
+        3401
+      ],
+      "18": [
+        3601
+      ],
+      "19": [
+        3801
+      ],
+      "20": [
+        4001
+      ],
+      "21": [
+        4201
+      ],
+      "22": [
+        4401
+      ],
+      "23": [
+        4601
+      ],
+      "24": [
+        4801
+      ],
+      "25": [
+        5001
+      ],
+      "26": [
+        5201
+      ],
+      "27": [
+        5401
+      ],
+      "28": [
+        5601
+      ],
+      "29": [
+        5801
+      ],
+      "30": [
+        6001
+      ],
+      "31": [
+        6201
+      ],
+      "32": [
+        6401
+      ],
+      "33": [
+        6601
+      ],
+      "34": [
+        6801
+      ],
+      "35": [
+        7001
+      ],
+      "36": [
+        7201
+      ],
+      "37": [
+        7401
+      ],
+      "38": [
+        7601
+      ],
+      "39": [
+        7801
+      ],
+      "40": [
+        8001
+      ],
+      "41": [
+        8201
+      ],
+      "42": [
+        8401
+      ],
+      "43": [
+        8601
+      ],
+      "44": [
+        8801
+      ],
+      "45": [
+        9001
+      ],
+      "46": [
+        9201
+      ],
+      "47": [
+        9401
+      ],
+      "48": [
+        9601
+      ],
+      "49": [
+        9801
+      ]
+    }
+  },
+  "q4_cross_dataset": {
+    "rows_parsed_per_dataset": {
+      "DS1": 300000,
+      "DS2": 300000,
+      "DS3": 300000,
+      "DS4": 300000,
+      "DS5": 300000
+    },
+    "unique_keys_per_dataset": {
+      "DS1": 300000,
+      "DS2": 300000,
+      "DS3": 300000,
+      "DS4": 300000,
+      "DS5": 300000
+    },
+    "duplicate_keys_within_dataset": {
+      "DS1": 0,
+      "DS2": 0,
+      "DS3": 0,
+      "DS4": 0,
+      "DS5": 0
+    },
+    "unique_keys_across_all_datasets": 300000,
+    "keys_present_in_k_datasets_histogram": {
+      "5": 300000
+    },
+    "keys_present_in_all_5": 300000,
+    "keys_in_all_5_with_identical_bytes_across_all_5": 300000,
+    "keys_in_all_5_with_identical_pixels_across_all_5": 300000,
+    "pairwise": {
+      "DS1-DS2": {
+        "common_keys": 300000,
+        "identical_file_bytes": 300000,
+        "identical_pixels": 300000,
+        "identical_pixels_but_different_bytes": 0,
+        "different_pixels": 0
+      },
+      "DS1-DS3": {
+        "common_keys": 300000,
+        "identical_file_bytes": 300000,
+        "identical_pixels": 300000,
+        "identical_pixels_but_different_bytes": 0,
+        "different_pixels": 0
+      },
+      "DS1-DS4": {
+        "common_keys": 300000,
+        "identical_file_bytes": 300000,
+        "identical_pixels": 300000,
+        "identical_pixels_but_different_bytes": 0,
+        "different_pixels": 0
+      },
+      "DS1-DS5": {
+        "common_keys": 300000,
+        "identical_file_bytes": 300000,
+        "identical_pixels": 300000,
+        "identical_pixels_but_different_bytes": 0,
+        "different_pixels": 0
+      },
+      "DS2-DS3": {
+        "common_keys": 300000,
+        "identical_file_bytes": 300000,
+        "identical_pixels": 300000,
+        "identical_pixels_but_different_bytes": 0,
+        "different_pixels": 0
+      },
+      "DS2-DS4": {
+        "common_keys": 300000,
+        "identical_file_bytes": 300000,
+        "identical_pixels": 300000,
+        "identical_pixels_but_different_bytes": 0,
+        "different_pixels": 0
+      },
+      "DS2-DS5": {
+        "common_keys": 300000,
+        "identical_file_bytes": 300000,
+        "identical_pixels": 300000,
+        "identical_pixels_but_different_bytes": 0,
+        "different_pixels": 0
+      },
+      "DS3-DS4": {
+        "common_keys": 300000,
+        "identical_file_bytes": 300000,
+        "identical_pixels": 300000,
+        "identical_pixels_but_different_bytes": 0,
+        "different_pixels": 0
+      },
+      "DS3-DS5": {
+        "common_keys": 300000,
+        "identical_file_bytes": 300000,
+        "identical_pixels": 300000,
+        "identical_pixels_but_different_bytes": 0,
+        "different_pixels": 0
+      },
+      "DS4-DS5": {
+        "common_keys": 300000,
+        "identical_file_bytes": 300000,
+        "identical_pixels": 300000,
+        "identical_pixels_but_different_bytes": 0,
+        "different_pixels": 0
+      }
+    }
+  },
+  "q5_duplicates_ds1": {
+    "by_pixel_hash": {
+      "hash_type": "decoded pixels + mode/shape/dtype",
+      "images_considered": 300000,
+      "duplicate_groups": 91321,
+      "images_in_duplicate_groups": 261194,
+      "redundant_copies": 169873,
+      "largest_group": 8,
+      "groups_spanning_multiple_classes": 0,
+      "groups_spanning_multiple_cases": 91321,
+      "groups_spanning_multiple_splits": 0,
+      "groups_within_one_class_and_one_case": 0,
+      "example_groups_sorted_by_size": [
+        {
+          "group_size": 8,
+          "distinct_classes": 1,
+          "distinct_cases": 8,
+          "distinct_splits": 1,
+          "members_shown": 8,
+          "members": [
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 206,
+              "index": 1199
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 207,
+              "index": 1367
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 208,
+              "index": 1543
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 209,
+              "index": 1712
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 210,
+              "index": 1887
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 211,
+              "index": 2053
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 212,
+              "index": 2228
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 213,
+              "index": 2401
+            }
+          ]
+        },
+        {
+          "group_size": 8,
+          "distinct_classes": 1,
+          "distinct_cases": 8,
+          "distinct_splits": 1,
+          "members_shown": 8,
+          "members": [
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 206,
+              "index": 1200
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 207,
+              "index": 1368
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 208,
+              "index": 1544
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 209,
+              "index": 1713
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 210,
+              "index": 1888
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 211,
+              "index": 2054
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 212,
+              "index": 2229
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 213,
+              "index": 2402
+            }
+          ]
+        },
+        {
+          "group_size": 8,
+          "distinct_classes": 1,
+          "distinct_cases": 8,
+          "distinct_splits": 1,
+          "members_shown": 8,
+          "members": [
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 207,
+              "index": 1395
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 208,
+              "index": 1571
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 209,
+              "index": 1740
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 210,
+              "index": 1915
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 211,
+              "index": 2081
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 212,
+              "index": 2256
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 213,
+              "index": 2429
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 214,
+              "index": 2601
+            }
+          ]
+        },
+        {
+          "group_size": 8,
+          "distinct_classes": 1,
+          "distinct_cases": 8,
+          "distinct_splits": 1,
+          "members_shown": 8,
+          "members": [
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 207,
+              "index": 1396
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 208,
+              "index": 1572
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 209,
+              "index": 1741
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 210,
+              "index": 1916
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 211,
+              "index": 2082
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 212,
+              "index": 2257
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 213,
+              "index": 2430
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 214,
+              "index": 2602
+            }
+          ]
+        },
+        {
+          "group_size": 8,
+          "distinct_classes": 1,
+          "distinct_cases": 8,
+          "distinct_splits": 1,
+          "members_shown": 8,
+          "members": [
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 207,
+              "index": 1397
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 208,
+              "index": 1573
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 209,
+              "index": 1742
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 210,
+              "index": 1917
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 211,
+              "index": 2083
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 212,
+              "index": 2258
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 213,
+              "index": 2431
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 214,
+              "index": 2603
+            }
+          ]
+        },
+        {
+          "group_size": 8,
+          "distinct_classes": 1,
+          "distinct_cases": 8,
+          "distinct_splits": 1,
+          "members_shown": 8,
+          "members": [
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 207,
+              "index": 1398
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 208,
+              "index": 1574
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 209,
+              "index": 1743
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 210,
+              "index": 1918
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 211,
+              "index": 2084
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 212,
+              "index": 2259
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 213,
+              "index": 2432
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 214,
+              "index": 2604
+            }
+          ]
+        },
+        {
+          "group_size": 8,
+          "distinct_classes": 1,
+          "distinct_cases": 8,
+          "distinct_splits": 1,
+          "members_shown": 8,
+          "members": [
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 207,
+              "index": 1399
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 208,
+              "index": 1575
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 209,
+              "index": 1744
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 210,
+              "index": 1919
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 211,
+              "index": 2085
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 212,
+              "index": 2260
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 213,
+              "index": 2433
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 214,
+              "index": 2605
+            }
+          ]
+        },
+        {
+          "group_size": 8,
+          "distinct_classes": 1,
+          "distinct_cases": 8,
+          "distinct_splits": 1,
+          "members_shown": 8,
+          "members": [
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 207,
+              "index": 1400
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 208,
+              "index": 1576
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 209,
+              "index": 1745
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 210,
+              "index": 1920
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 211,
+              "index": 2086
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 212,
+              "index": 2261
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 213,
+              "index": 2434
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 214,
+              "index": 2606
+            }
+          ]
+        },
+        {
+          "group_size": 8,
+          "distinct_classes": 1,
+          "distinct_cases": 8,
+          "distinct_splits": 1,
+          "members_shown": 8,
+          "members": [
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 209,
+              "index": 1794
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 210,
+              "index": 1969
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 211,
+              "index": 2135
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 212,
+              "index": 2310
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 213,
+              "index": 2483
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 214,
+              "index": 2655
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 215,
+              "index": 2825
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 216,
+              "index": 3001
+            }
+          ]
+        },
+        {
+          "group_size": 8,
+          "distinct_classes": 1,
+          "distinct_cases": 8,
+          "distinct_splits": 1,
+          "members_shown": 8,
+          "members": [
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 209,
+              "index": 1795
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 210,
+              "index": 1970
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 211,
+              "index": 2136
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 212,
+              "index": 2311
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 213,
+              "index": 2484
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 214,
+              "index": 2656
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 215,
+              "index": 2826
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 216,
+              "index": 3002
+            }
+          ]
+        },
+        {
+          "group_size": 8,
+          "distinct_classes": 1,
+          "distinct_cases": 8,
+          "distinct_splits": 1,
+          "members_shown": 8,
+          "members": [
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 209,
+              "index": 1796
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 210,
+              "index": 1971
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 211,
+              "index": 2137
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 212,
+              "index": 2312
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 213,
+              "index": 2485
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 214,
+              "index": 2657
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 215,
+              "index": 2827
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 216,
+              "index": 3003
+            }
+          ]
+        },
+        {
+          "group_size": 8,
+          "distinct_classes": 1,
+          "distinct_cases": 8,
+          "distinct_splits": 1,
+          "members_shown": 8,
+          "members": [
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 209,
+              "index": 1797
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 210,
+              "index": 1972
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 211,
+              "index": 2138
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 212,
+              "index": 2313
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 213,
+              "index": 2486
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 214,
+              "index": 2658
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 215,
+              "index": 2828
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 216,
+              "index": 3004
+            }
+          ]
+        },
+        {
+          "group_size": 8,
+          "distinct_classes": 1,
+          "distinct_cases": 8,
+          "distinct_splits": 1,
+          "members_shown": 8,
+          "members": [
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 209,
+              "index": 1798
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 210,
+              "index": 1973
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 211,
+              "index": 2139
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 212,
+              "index": 2314
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 213,
+              "index": 2487
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 214,
+              "index": 2659
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 215,
+              "index": 2829
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 216,
+              "index": 3005
+            }
+          ]
+        },
+        {
+          "group_size": 8,
+          "distinct_classes": 1,
+          "distinct_cases": 8,
+          "distinct_splits": 1,
+          "members_shown": 8,
+          "members": [
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 209,
+              "index": 1799
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 210,
+              "index": 1974
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 211,
+              "index": 2140
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 212,
+              "index": 2315
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 213,
+              "index": 2488
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 214,
+              "index": 2660
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 215,
+              "index": 2830
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 216,
+              "index": 3006
+            }
+          ]
+        },
+        {
+          "group_size": 8,
+          "distinct_classes": 1,
+          "distinct_cases": 8,
+          "distinct_splits": 1,
+          "members_shown": 8,
+          "members": [
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 209,
+              "index": 1800
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 210,
+              "index": 1975
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 211,
+              "index": 2141
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 212,
+              "index": 2316
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 213,
+              "index": 2489
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 214,
+              "index": 2661
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 215,
+              "index": 2831
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 216,
+              "index": 3007
+            }
+          ]
+        },
+        {
+          "group_size": 8,
+          "distinct_classes": 1,
+          "distinct_cases": 8,
+          "distinct_splits": 1,
+          "members_shown": 8,
+          "members": [
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 211,
+              "index": 2195
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 212,
+              "index": 2370
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 213,
+              "index": 2543
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 214,
+              "index": 2715
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 215,
+              "index": 2885
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 216,
+              "index": 3061
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 217,
+              "index": 3227
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 218,
+              "index": 3401
+            }
+          ]
+        },
+        {
+          "group_size": 8,
+          "distinct_classes": 1,
+          "distinct_cases": 8,
+          "distinct_splits": 1,
+          "members_shown": 8,
+          "members": [
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 211,
+              "index": 2196
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 212,
+              "index": 2371
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 213,
+              "index": 2544
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 214,
+              "index": 2716
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 215,
+              "index": 2886
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 216,
+              "index": 3062
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 217,
+              "index": 3228
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 218,
+              "index": 3402
+            }
+          ]
+        },
+        {
+          "group_size": 8,
+          "distinct_classes": 1,
+          "distinct_cases": 8,
+          "distinct_splits": 1,
+          "members_shown": 8,
+          "members": [
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 211,
+              "index": 2197
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 212,
+              "index": 2372
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 213,
+              "index": 2545
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 214,
+              "index": 2717
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 215,
+              "index": 2887
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 216,
+              "index": 3063
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 217,
+              "index": 3229
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 218,
+              "index": 3403
+            }
+          ]
+        },
+        {
+          "group_size": 8,
+          "distinct_classes": 1,
+          "distinct_cases": 8,
+          "distinct_splits": 1,
+          "members_shown": 8,
+          "members": [
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 211,
+              "index": 2198
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 212,
+              "index": 2373
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 213,
+              "index": 2546
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 214,
+              "index": 2718
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 215,
+              "index": 2888
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 216,
+              "index": 3064
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 217,
+              "index": 3230
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 218,
+              "index": 3404
+            }
+          ]
+        },
+        {
+          "group_size": 8,
+          "distinct_classes": 1,
+          "distinct_cases": 8,
+          "distinct_splits": 1,
+          "members_shown": 8,
+          "members": [
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 211,
+              "index": 2199
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 212,
+              "index": 2374
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 213,
+              "index": 2547
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 214,
+              "index": 2719
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 215,
+              "index": 2889
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 216,
+              "index": 3065
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 217,
+              "index": 3231
+            },
+            {
+              "dataset": "DataSetHandHeld1",
+              "split": "Train",
+              "class": "NoObject",
+              "case": 218,
+              "index": 3405
+            }
+          ]
+        }
+      ]
+    },
+    "by_file_bytes_hash": {
+      "hash_type": "sha1 of file bytes",
+      "images_considered": 300000,
+      "duplicate_groups": 0,
+      "images_in_duplicate_groups": 0,
+      "redundant_copies": 0,
+      "largest_group": 1,
+      "groups_spanning_multiple_classes": 0,
+      "groups_spanning_multiple_cases": 0,
+      "groups_spanning_multiple_splits": 0,
+      "groups_within_one_class_and_one_case": 0,
+      "example_groups_sorted_by_size": []
+    }
+  },
+  "q6_format": {
+    "files_total": 1500000,
+    "decoded_ok": 1500000,
+    "decode_or_read_failures": 0,
+    "failure_kinds": {},
+    "failure_examples": [],
+    "pil_modes": {
+      "L": 1500000
+    },
+    "pil_formats": {
+      "PNG": 1500000
+    },
+    "sizes_width_x_height": {
+      "81x162": 1500000
+    },
+    "expected_size_width_x_height": "81x162",
+    "files_with_expected_size": 1500000,
+    "per_class_pixel_means": {
+      "Ceramic_Knife": {
+        "n_decoded": 250000,
+        "pixel_mean_of_image_means": 124.8341440618808,
+        "std_of_image_means": 0.31814921006658603,
+        "min_image_mean": 121.76367931717726,
+        "max_image_mean": 127.91815272062186,
+        "mean_of_image_stds": 11.706935889162045
+      },
+      "Flour": {
+        "n_decoded": 250000,
+        "pixel_mean_of_image_means": 124.8296986465478,
+        "std_of_image_means": 0.08599102951636159,
+        "min_image_mean": 124.35116598079561,
+        "max_image_mean": 125.35070873342478,
+        "mean_of_image_stds": 5.386222902202657
+      },
+      "Gun": {
+        "n_decoded": 250000,
+        "pixel_mean_of_image_means": 124.85018515775033,
+        "std_of_image_means": 0.29004823497655297,
+        "min_image_mean": 122.31519585429051,
+        "max_image_mean": 127.435909160189,
+        "mean_of_image_stds": 12.591249769451382
+      },
+      "Metal_Knife": {
+        "n_decoded": 250000,
+        "pixel_mean_of_image_means": 124.83889527358635,
+        "std_of_image_means": 0.559902204649326,
+        "min_image_mean": 121.82906569120561,
+        "max_image_mean": 128.2463039170858,
+        "mean_of_image_stds": 14.107523171333414
+      },
+      "NoObject": {
+        "n_decoded": 250000,
+        "pixel_mean_of_image_means": 124.85098622313672,
+        "std_of_image_means": 0.20818448209365678,
+        "min_image_mean": 123.58085657674135,
+        "max_image_mean": 126.15904587715288,
+        "mean_of_image_stds": 7.703270829419377
+      },
+      "Synthetic_Bomb": {
+        "n_decoded": 250000,
+        "pixel_mean_of_image_means": 124.82074096479195,
+        "std_of_image_means": 0.12710248520252404,
+        "min_image_mean": 124.04709647919525,
+        "max_image_mean": 125.74996189605243,
+        "mean_of_image_stds": 8.417725009393576
+      }
+    }
+  },
+  "q7_counts_across_classes": {
+    "dataset_split_case_slices": 1250,
+    "slices_where_all_6_classes_have_same_count": 1250,
+    "slices_where_counts_differ_across_classes": 0,
+    "common_count_value_histogram_when_equal": {
+      "200": 1250
+    }
+  }
+}

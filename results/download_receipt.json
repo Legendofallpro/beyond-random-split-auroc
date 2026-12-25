@@ -1,0 +1,25 @@
+{
+  "path": "data/UCLM_Thermal_Imaging_Dataset.zip",
+  "bytes": 59165201,
+  "publisher_md5": "44c93594e2ecbb3db58d10dfdb7f81a5",
+  "sha256": "ea0261c1f07156cf236ac20ff2e1d58e751ee287aeb4f6edde8b8f711734a96d",
+  "archive_metadata": {
+    "member_count": 183,
+    "file_count": 120,
+    "directory_count": 63,
+    "total_uncompressed_bytes": 63708485,
+    "total_compressed_bytes": 59117215,
+    "max_member_uncompressed_bytes": 1869118,
+    "max_expansion_ratio": 15.983322214809872,
+    "limits": {
+      "member_count": 10000,
+      "total_uncompressed_bytes": 2147483648,
+      "member_uncompressed_bytes": 1073741824,
+      "expansion_ratio": 1000
+    }
+  },
+  "zip_crc_ok": true,
+  "license": "CC BY-NC 3.0; obtain separate permission for commercial use",
+  "origin": "https://zenodo.org/records/15387432/files/UCLM_Thermal_Imaging_Dataset.zip?download=1",
+  "verified_claim": "Archive integrity only; no label/audit validation yet"
+}

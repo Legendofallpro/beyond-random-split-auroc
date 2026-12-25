@@ -1,0 +1,583 @@
+{
+  "images": 3157,
+  "parse_errors": [],
+  "n_parse_errors": 0,
+  "orphan_images": [],
+  "unknown_UN_boxes": 0,
+  "unrecognized_box_classes": {
+    "HUMAN": 3157,
+    "UNKNOWN": 289
+  },
+  "invalid_boxes": {
+    "non_finite": 0,
+    "inverted_or_empty": 0,
+    "out_of_bounds": 37
+  },
+  "invalid_box_examples": [
+    {
+      "stem": "S_P_F3_CP_F_RT_KC_V_N_back_0910104534",
+      "name": "HUMAN",
+      "box": [
+        35.0,
+        133.0,
+        323.0,
+        880.0
+      ],
+      "problem": "out_of_bounds"
+    },
+    {
+      "stem": "S_P_F3_CP_F_RT_KC_V_N_back_0910104534",
+      "name": "KC",
+      "box": [
+        218.0,
+        553.0,
+        252.0,
+        609.0
+      ],
+      "problem": "out_of_bounds"
+    },
+    {
+      "stem": "S_P_F3_CP_F_RT_KC_V_N_front_0910104534",
+      "name": "HUMAN",
+      "box": [
+        20.0,
+        102.0,
+        315.0,
+        869.0
+      ],
+      "problem": "out_of_bounds"
+    },
+    {
+      "stem": "S_P_F3_CP_F_RT_KC_V_N_front_0910104534",
+      "name": "CP",
+      "box": [
+        94.0,
+        561.0,
+        141.0,
+        631.0
+      ],
+      "problem": "out_of_bounds"
+    },
+    {
+      "stem": "S_P_F3_CP_L_LL_back_0910151110",
+      "name": "HUMAN",
+      "box": [
+        42.0,
+        158.0,
+        317.0,
+        880.0
+      ],
+      "problem": "out_of_bounds"
+    },
+    {
+      "stem": "S_P_F3_CP_L_LL_back_0910151110",
+      "name": "UNKNOWN",
+      "box": [
+        78.0,
+        750.0,
+        104.0,
+        818.0
+      ],
+      "problem": "out_of_bounds"
+    },
+    {
+      "stem": "S_P_F3_CP_L_LL_front_0910151110",
+      "name": "HUMAN",
+      "box": [
+        19.0,
+        143.0,
+        310.0,
+        880.0
+      ],
+      "problem": "out_of_bounds"
+    },
+    {
+      "stem": "S_P_F3_CP_L_LL_front_0910151110",
+      "name": "CL",
+      "box": [
+        248.0,
+        745.0,
+        273.0,
+        803.0
+      ],
+      "problem": "out_of_bounds"
+    },
+    {
+      "stem": "S_P_F3_CP_R_LL_back_0910151145",
+      "name": "HUMAN",
+      "box": [
+        39.0,
+        166.0,
+        310.0,
+        880.0
+      ],
+      "problem": "out_of_bounds"
+    },
+    {
+      "stem": "S_P_F3_CP_R_LL_back_0910151145",
+      "name": "UNKNOWN",
+      "box": [
+        126.0,
+        745.0,
+        143.0,
+        818.0
+      ],
+      "problem": "out_of_bounds"
+    },
+    {
+      "stem": "S_P_F3_CP_R_LL_front_0910151145",
+      "name": "HUMAN",
+      "box": [
+        23.0,
+        134.0,
+        314.0,
+        880.0
+      ],
+      "problem": "out_of_bounds"
+    },
+    {
+      "stem": "S_P_F3_CP_R_LL_front_0910151145",
+      "name": "UNKNOWN",
+      "box": [
+        207.0,
+        749.0,
+        234.0,
+        814.0
+      ],
+      "problem": "out_of_bounds"
+    },
+    {
+      "stem": "S_P_F3_GA_F_LL_KK_V_RL_back_0910095326",
+      "name": "HUMAN",
+      "box": [
+        51.0,
+        147.0,
+        313.0,
+        880.0
+      ],
+      "problem": "out_of_bounds"
+    },
+    {
+      "stem": "S_P_F3_GA_F_LL_KK_V_RL_back_0910095326",
+      "name": "KK",
+      "box": [
+        202.0,
+        689.0,
+        268.0,
+        835.0
+      ],
+      "problem": "out_of_bounds"
+    },
+    {
+      "stem": "S_P_F3_GA_F_LT_KK_V_N_back_0910095229",
+      "name": "HUMAN",
+      "box": [
+        43.0,
+        169.0,
+        310.0,
+        880.0
+      ],
+      "problem": "out_of_bounds"
+    },
+    {
+      "stem": "S_P_F3_GA_F_LT_KK_V_N_back_0910095229",
+      "name": "KK",
+      "box": [
+        139.0,
+        492.0,
+        239.0,
+        594.0
+      ],
+      "problem": "out_of_bounds"
+    },
+    {
+      "stem": "S_P_F3_GA_F_RL_KK_V_LL_back_0910095411",
+      "name": "HUMAN",
+      "box": [
+        43.0,
+        168.0,
+        314.0,
+        880.0
+      ],
+      "problem": "out_of_bounds"
+    },
+    {
+      "stem": "S_P_F3_GA_F_RL_KK_V_LL_back_0910095411",
+      "name": "UNKNOWN",
+      "box": [
+        193.0,
+        750.0,
+        258.0,
+        790.0
+      ],
+      "problem": "out_of_bounds"
+    },
+    {
+      "stem": "S_P_F3_GA_F_RL_KK_V_LL_back_0910095411",
+      "name": "UNKNOWN",
+      "box": [
+        84.0,
+        743.0,
+        110.0,
+        813.0
+      ],
+      "problem": "out_of_bounds"
+    },
+    {
+      "stem": "S_P_F3_GA_F_RT_KK_V_N_back_0910095116",
+      "name": "HUMAN",
+      "box": [
+        53.0,
+        166.0,
+        319.0,
+        880.0
+      ],
+      "problem": "out_of_bounds"
+    },
+    {
+      "stem": "S_P_F3_GA_F_RT_KK_V_N_back_0910095116",
+      "name": "KK",
+      "box": [
+        140.0,
+        483.0,
+        197.0,
+        597.0
+      ],
+      "problem": "out_of_bounds"
+    },
+    {
+      "stem": "S_P_F3_GA_F_S_KK_V_B_back_0910094759",
+      "name": "HUMAN",
+      "box": [
+        58.0,
+        147.0,
+        306.0,
+        880.0
+      ],
+      "problem": "out_of_bounds"
+    },
+    {
+      "stem": "S_P_F3_GA_F_S_KK_V_B_back_0910094759",
+      "name": "KK",
+      "box": [
+        156.0,
+        434.0,
+        203.0,
+        552.0
+      ],
+      "problem": "out_of_bounds"
+    },
+    {
+      "stem": "S_P_F3_GA_R_RL_back_0910111051",
+      "name": "HUMAN",
+      "box": [
+        39.0,
+        157.0,
+        317.0,
+        880.0
+      ],
+      "problem": "out_of_bounds"
+    },
+    {
+      "stem": "S_P_F3_GA_R_RL_back_0910111051",
+      "name": "UNKNOWN",
+      "box": [
+        80.0,
+        714.0,
+        119.0,
+        810.0
+      ],
+      "problem": "out_of_bounds"
+    },
+    {
+      "stem": "S_P_F3_GA_R_W_back_0910111004",
+      "name": "HUMAN",
+      "box": [
+        39.0,
+        161.0,
+        317.0,
+        880.0
+      ],
+      "problem": "out_of_bounds"
+    },
+    {
+      "stem": "S_P_F3_KC_F_LL_CP_V_RL_back_0910104331",
+      "name": "HUMAN",
+      "box": [
+        43.0,
+        143.0,
+        320.0,
+        880.0
+      ],
+      "problem": "out_of_bounds"
+    },
+    {
+      "stem": "S_P_F3_KC_F_LL_CP_V_RL_back_0910104331",
+      "name": "CP",
+      "box": [
+        229.0,
+        756.0,
+        260.0,
+        808.0
+      ],
+      "problem": "out_of_bounds"
+    },
+    {
+      "stem": "S_P_F3_KC_F_LT_CP_V_N_back_0910104129",
+      "name": "HUMAN",
+      "box": [
+        37.0,
+        133.0,
+        322.0,
+        880.0
+      ],
+      "problem": "out_of_bounds"
+    },
+    {
+      "stem": "S_P_F3_KC_F_LT_CP_V_N_back_0910104129",
+      "name": "CP",
+      "box": [
+        208.0,
+        526.0,
+        246.0,
+        590.0
+      ],
+      "problem": "out_of_bounds"
+    },
+    {
+      "stem": "S_P_F3_KC_F_RA_CP_V_W_back_0910103957",
+      "name": "HUMAN",
+      "box": [
+        44.0,
+        120.0,
+        318.0,
+        880.0
+      ],
+      "problem": "out_of_bounds"
+    },
+    {
+      "stem": "S_P_F3_KC_F_RA_CP_V_W_back_0910103957",
+      "name": "CP",
+      "box": [
+        151.0,
+        467.0,
+        228.0,
+        533.0
+      ],
+      "problem": "out_of_bounds"
+    },
+    {
+      "stem": "S_P_M2_CL_F_RL_LW_V_LL_back_0904110117",
+      "name": "HUMAN",
+      "box": [
+        59.0,
+        8.0,
+        324.0,
+        880.0
+      ],
+      "problem": "out_of_bounds"
+    },
+    {
+      "stem": "S_P_M2_CL_F_RL_LW_V_LL_back_0904110117",
+      "name": "LW",
+      "box": [
+        77.0,
+        736.0,
+        122.0,
+        800.0
+      ],
+      "problem": "out_of_bounds"
+    },
+    {
+      "stem": "S_P_M2_CL_F_RL_LW_V_LL_front_0904110117",
+      "name": "HUMAN",
+      "box": [
+        18.0,
+        2.0,
+        306.0,
+        864.0
+      ],
+      "problem": "out_of_bounds"
+    },
+    {
+      "stem": "S_P_M2_CL_F_RT_LW_V_N_back_0904105947",
+      "name": "HUMAN",
+      "box": [
+        57.0,
+        1.0,
+        317.0,
+        880.0
+      ],
+      "problem": "out_of_bounds"
+    },
+    {
+      "stem": "S_P_M2_CL_F_RT_LW_V_N_back_0904105947",
+      "name": "LW",
+      "box": [
+        189.0,
+        538.0,
+        237.0,
+        585.0
+      ],
+      "problem": "out_of_bounds"
+    }
+  ],
+  "box_class_not_in_filename": [
+    "D_N_F1_CK_F_LA_WB_F_S_back_0907140917",
+    "D_N_F1_CK_F_LA_WB_F_S_front_0907140917",
+    "D_N_F1_CL_V_LA_LW_V_RA_back_0907141138",
+    "D_N_F1_CL_V_LA_LW_V_RA_front_0907141138",
+    "D_N_F1_GA_F_C_KK_F_S_back_0907140519",
+    "D_N_F1_GA_F_C_KK_F_S_front_0907140519",
+    "D_N_F1_KC_F_RA_CP_F_LA_back_0907141031",
+    "D_N_F1_KC_F_RA_CP_F_LA_front_0907141031",
+    "D_N_F1_SS_V_B_MD_V_B_back_0907140717",
+    "D_N_F1_SS_V_B_MD_V_B_front_0907140717",
+    "D_N_F2_CK_F_LT_WB_F_S_back_0907160015",
+    "D_N_F2_CK_F_LT_WB_F_S_front_0907160015",
+    "D_N_F2_CL_F_RT_LW_F_LT_back_0907160215",
+    "D_N_F2_CL_F_RT_LW_F_LT_front_0907160215",
+    "D_N_F2_GA_F_C_KK_F_S_back_0907155817",
+    "D_N_F2_GA_F_C_KK_F_S_front_0907155817",
+    "D_N_F2_KC_F_LT_CP_F_RT_back_0907160125",
+    "D_N_F2_KC_F_LT_CP_F_RT_front_0907160125",
+    "D_N_F2_SS_F_RT_MD_F_LT_back_0907155910",
+    "D_N_F2_SS_F_RT_MD_F_LT_front_0907155910",
+    "D_N_F3_CK_V_LL_WB_V_RL_back_0910151852",
+    "D_N_F3_CK_V_LL_WB_V_RL_front_0910151852",
+    "D_N_F3_CL_V_RL_LW_V_LL_back_0910152058",
+    "D_N_F3_CL_V_RL_LW_V_LL_front_0910152058",
+    "D_N_F3_GA_F_RT_KK_F_LT_back_0910151704",
+    "D_N_F3_GA_F_RT_KK_F_LT_front_0910151704",
+    "D_N_F3_KC_V_LL_CP_V_RL_back_0910151958",
+    "D_N_F3_KC_V_LL_CP_V_RL_front_0910151958",
+    "D_N_F3_SS_F_LL_MD_F_RL_back_0910151758",
+    "D_N_F3_SS_F_LL_MD_F_RL_front_0910151758",
+    "D_N_F4_CK_F_LL_WB_F_LT_back_0910164102",
+    "D_N_F4_CK_F_LL_WB_F_LT_front_0910164102",
+    "D_N_F4_CL_F_RL_LW_F_RT_back_0910164247",
+    "D_N_F4_CL_F_RL_LW_F_RT_front_0910164247",
+    "D_N_F4_GA_F_LT_KK_F_RT_back_0910163908",
+    "D_N_F4_GA_F_LT_KK_F_RT_front_0910163908",
+    "D_N_F4_KC_F_LL_CP_F_LT_back_0910164153",
+    "D_N_F4_KC_F_LL_CP_F_LT_front_0910164153",
+    "D_N_F4_SS_F_RL_MD_F_LL_back_0910164001",
+    "D_N_F4_SS_F_RL_MD_F_LL_front_0910164001",
+    "D_N_M1_CK_F_C_WB_F_LT_back_0903164451",
+    "D_N_M1_CK_F_C_WB_F_LT_front_0903164451",
+    "D_N_M1_CL_F_RA_LW_R_RT_back_0903164750",
+    "D_N_M1_CL_F_RA_LW_R_RT_front_0903164750",
+    "D_N_M1_GA_F_RT_KK_F_W_back_0903164009",
+    "D_N_M1_GA_F_RT_KK_F_W_front_0903164009",
+    "D_N_M1_KC_F_C_CP_F_RT_back_0903164636",
+    "D_N_M1_KC_F_C_CP_F_RT_front_0903164636",
+    "D_N_M1_SS_F_RA_MD_F_C_back_0903164338",
+    "D_N_M1_SS_F_RA_MD_F_C_front_0903164338"
+  ],
+  "per_model_images": {
+    "F1": 315,
+    "F2": 314,
+    "F3": 316,
+    "F4": 315,
+    "M1": 319,
+    "M2": 316,
+    "M3": 315,
+    "M4": 315,
+    "M5": 317,
+    "M6": 315
+  },
+  "count_token_mismatches": {
+    "S:2": 1998
+  },
+  "sizes": {
+    "(335, 880)": 3138,
+    "(0, 0)": 19
+  },
+  "box_classes": {
+    "HUMAN": 3157,
+    "UNKNOWN": 289,
+    "CL": 163,
+    "CP": 130,
+    "CK": 129,
+    "GA": 116,
+    "WB": 107,
+    "KK": 100,
+    "SS": 96,
+    "KC": 78,
+    "LW": 78,
+    "MD": 64
+  },
+  "filename_item_classes": {
+    "SS": 587,
+    "GA": 579,
+    "MD": 571,
+    "CP": 567,
+    "CK": 564,
+    "WB": 564,
+    "CL": 564,
+    "KK": 560,
+    "KC": 559,
+    "LW": 555
+  },
+  "images_without_boxes": 0,
+  "flag_box_disagreements": [
+    "D_N_F1_CK_F_LA_WB_F_S_back_0907140917",
+    "D_N_F1_CK_F_LA_WB_F_S_front_0907140917",
+    "D_N_F1_CL_V_LA_LW_V_RA_back_0907141138",
+    "D_N_F1_CL_V_LA_LW_V_RA_front_0907141138",
+    "D_N_F1_GA_F_C_KK_F_S_back_0907140519",
+    "D_N_F1_GA_F_C_KK_F_S_front_0907140519",
+    "D_N_F1_KC_F_RA_CP_F_LA_back_0907141031",
+    "D_N_F1_KC_F_RA_CP_F_LA_front_0907141031",
+    "D_N_F1_SS_V_B_MD_V_B_back_0907140717",
+    "D_N_F1_SS_V_B_MD_V_B_front_0907140717",
+    "D_N_F2_CK_F_LT_WB_F_S_back_0907160015",
+    "D_N_F2_CK_F_LT_WB_F_S_front_0907160015",
+    "D_N_F2_CL_F_RT_LW_F_LT_back_0907160215",
+    "D_N_F2_CL_F_RT_LW_F_LT_front_0907160215",
+    "D_N_F2_GA_F_C_KK_F_S_back_0907155817",
+    "D_N_F2_GA_F_C_KK_F_S_front_0907155817",
+    "D_N_F2_KC_F_LT_CP_F_RT_back_0907160125",
+    "D_N_F2_KC_F_LT_CP_F_RT_front_0907160125",
+    "D_N_F2_SS_F_RT_MD_F_LT_back_0907155910",
+    "D_N_F2_SS_F_RT_MD_F_LT_front_0907155910",
+    "D_N_F3_CK_V_LL_WB_V_RL_back_0910151852",
+    "D_N_F3_CK_V_LL_WB_V_RL_front_0910151852",
+    "D_N_F3_CL_V_RL_LW_V_LL_back_0910152058",
+    "D_N_F3_CL_V_RL_LW_V_LL_front_0910152058",
+    "D_N_F3_GA_F_RT_KK_F_LT_back_0910151704",
+    "D_N_F3_GA_F_RT_KK_F_LT_front_0910151704",
+    "D_N_F3_KC_V_LL_CP_V_RL_back_0910151958",
+    "D_N_F3_KC_V_LL_CP_V_RL_front_0910151958",
+    "D_N_F3_SS_F_LL_MD_F_RL_back_0910151758",
+    "D_N_F3_SS_F_LL_MD_F_RL_front_0910151758",
+    "D_N_F4_CK_F_LL_WB_F_LT_back_0910164102",
+    "D_N_F4_CK_F_LL_WB_F_LT_front_0910164102",
+    "D_N_F4_CL_F_RL_LW_F_RT_back_0910164247",
+    "D_N_F4_CL_F_RL_LW_F_RT_front_0910164247",
+    "D_N_F4_GA_F_LT_KK_F_RT_back_0910163908",
+    "D_N_F4_GA_F_LT_KK_F_RT_front_0910163908",
+    "D_N_F4_KC_F_LL_CP_F_LT_back_0910164153",
+    "D_N_F4_KC_F_LL_CP_F_LT_front_0910164153",
+    "D_N_F4_SS_F_RL_MD_F_LL_back_0910164001",
+    "D_N_F4_SS_F_RL_MD_F_LL_front_0910164001",
+    "D_N_M1_CK_F_C_WB_F_LT_back_0903164451",
+    "D_N_M1_CK_F_C_WB_F_LT_front_0903164451",
+    "D_N_M1_CL_F_RA_LW_R_RT_back_0903164750",
+    "D_N_M1_CL_F_RA_LW_R_RT_front_0903164750",
+    "D_N_M1_GA_F_RT_KK_F_W_back_0903164009",
+    "D_N_M1_GA_F_RT_KK_F_W_front_0903164009",
+    "D_N_M1_KC_F_C_CP_F_RT_back_0903164636",
+    "D_N_M1_KC_F_C_CP_F_RT_front_0903164636",
+    "D_N_M1_SS_F_RA_MD_F_C_back_0903164338",
+    "D_N_M1_SS_F_RA_MD_F_C_front_0903164338"
+  ],
+  "acquisitions": 1583,
+  "acquisitions_view_counts": {
+    "2": 1574,
+    "1": 9
+  },
+  "exact_duplicate_groups": 12,
+  "cross_model_duplicate_groups": 0,
+  "missing_images": 0
+}

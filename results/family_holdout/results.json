@@ -1,0 +1,816 @@
+{
+ "M_NC": {
+  "heldout_family": "M_NC",
+  "counts": {
+   "train": {
+    "0": 18,
+    "1": 18
+   },
+   "val": {
+    "0": 6,
+    "1": 6
+   },
+   "test": {
+    "0": 4,
+    "1": 8
+   }
+  },
+  "frames": {
+   "train": 4168,
+   "val": 1418,
+   "test": 1459
+  },
+  "selected_epoch": 3,
+  "threshold": 0.769507884979248,
+  "test_auroc": 0.1692936275529526,
+  "test_auroc_95ci_recording_bootstrap": [
+   0.09529620139037889,
+   0.2627424516408568
+  ],
+  "sensitivity": 0.5285285285285285,
+  "fpr": 0.8916518650088809,
+  "tp": 176,
+  "pos": 333,
+  "fp": 1004,
+  "neg": 1126,
+  "person_present_auroc": 0.3720319156365668,
+  "by_gun_position": {
+   "BDP": {
+    "recordings": 8,
+    "frames": 1027,
+    "flagged_fraction": 0.7955209347614411
+   },
+   "none": {
+    "recordings": 4,
+    "frames": 432,
+    "flagged_fraction": 0.8402777777777778
+   }
+  },
+  "per_recording": [
+   {
+    "recording_id": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_T0_V0_PC_1",
+    "gun_position": "BDP",
+    "frames": 129,
+    "gun_frames": 58,
+    "flagged_fraction": 0.5581395348837209
+   },
+   {
+    "recording_id": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_T0_V0_PL_1",
+    "gun_position": "BDP",
+    "frames": 156,
+    "gun_frames": 65,
+    "flagged_fraction": 0.9294871794871795
+   },
+   {
+    "recording_id": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_T0_VX_PC_2",
+    "gun_position": "BDP",
+    "frames": 88,
+    "gun_frames": 23,
+    "flagged_fraction": 0.7727272727272727
+   },
+   {
+    "recording_id": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_T0_VX_PL_2",
+    "gun_position": "BDP",
+    "frames": 100,
+    "gun_frames": 26,
+    "flagged_fraction": 0.98
+   },
+   {
+    "recording_id": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_TX_V0_PC_2",
+    "gun_position": "BDP",
+    "frames": 173,
+    "gun_frames": 49,
+    "flagged_fraction": 0.5895953757225434
+   },
+   {
+    "recording_id": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_TX_V0_PL_1",
+    "gun_position": "BDP",
+    "frames": 138,
+    "gun_frames": 59,
+    "flagged_fraction": 0.9130434782608695
+   },
+   {
+    "recording_id": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_TX_VX_PC_2",
+    "gun_position": "BDP",
+    "frames": 125,
+    "gun_frames": 21,
+    "flagged_fraction": 0.704
+   },
+   {
+    "recording_id": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_TX_VX_PL_1",
+    "gun_position": "BDP",
+    "frames": 118,
+    "gun_frames": 32,
+    "flagged_fraction": 1.0
+   },
+   {
+    "recording_id": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_M_NC_O_V0_PC_1",
+    "gun_position": "none",
+    "frames": 110,
+    "gun_frames": 0,
+    "flagged_fraction": 0.5818181818181818
+   },
+   {
+    "recording_id": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_M_NC_O_V0_PL_2",
+    "gun_position": "none",
+    "frames": 126,
+    "gun_frames": 0,
+    "flagged_fraction": 1.0
+   },
+   {
+    "recording_id": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_M_NC_O_VX_PC_1",
+    "gun_position": "none",
+    "frames": 91,
+    "gun_frames": 0,
+    "flagged_fraction": 0.7472527472527473
+   },
+   {
+    "recording_id": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_M_NC_O_VX_PL_2",
+    "gun_position": "none",
+    "frames": 105,
+    "gun_frames": 0,
+    "flagged_fraction": 1.0
+   }
+  ],
+  "history": [
+   {
+    "epoch": 1,
+    "val_loss": 0.3252835388075986,
+    "val_auroc": 0.9336686168257166
+   },
+   {
+    "epoch": 2,
+    "val_loss": 0.5199913936542355,
+    "val_auroc": 0.9018366661871193
+   },
+   {
+    "epoch": 3,
+    "val_loss": 0.31590349314411204,
+    "val_auroc": 0.9174579197237808
+   },
+   {
+    "epoch": 4,
+    "val_loss": 1.1347973970289122,
+    "val_auroc": 0.8920918652791765
+   },
+   {
+    "epoch": 5,
+    "val_loss": 0.359983606298148,
+    "val_auroc": 0.9144867245320417
+   },
+   {
+    "epoch": 6,
+    "val_loss": 0.933069085957133,
+    "val_auroc": 0.9123387522179063
+   },
+   {
+    "epoch": 7,
+    "val_loss": 1.3321079841968624,
+    "val_auroc": 0.9035540449815375
+   },
+   {
+    "epoch": 8,
+    "val_loss": 1.1920440040097922,
+    "val_auroc": 0.9100619015649227
+   },
+   {
+    "epoch": 9,
+    "val_loss": 1.0505446650308514,
+    "val_auroc": 0.9173260442142618
+   },
+   {
+    "epoch": 10,
+    "val_loss": 0.5427029554447099,
+    "val_auroc": 0.9168764686136287
+   },
+   {
+    "epoch": 11,
+    "val_loss": 1.332808001358351,
+    "val_auroc": 0.9169883629853418
+   },
+   {
+    "epoch": 12,
+    "val_loss": 0.9149176422900642,
+    "val_auroc": 0.9232174826963346
+   },
+   {
+    "epoch": 13,
+    "val_loss": 2.4351873938808657,
+    "val_auroc": 0.8496779040585687
+   },
+   {
+    "epoch": 14,
+    "val_loss": 1.205273925180958,
+    "val_auroc": 0.9408488386962707
+   },
+   {
+    "epoch": 15,
+    "val_loss": 0.9803810034929781,
+    "val_auroc": 0.9266132770664492
+   }
+  ],
+  "checkpoint": "checkpoints/uclm_family_M_NC.pt"
+ },
+ "NM_C": {
+  "heldout_family": "NM_C",
+  "counts": {
+   "train": {
+    "0": 13,
+    "1": 15
+   },
+   "val": {
+    "0": 3,
+    "1": 5
+   },
+   "test": {
+    "0": 12,
+    "1": 12
+   }
+  },
+  "frames": {
+   "train": 3417,
+   "val": 1025,
+   "test": 2603
+  },
+  "selected_epoch": 4,
+  "threshold": 0.3035203814506531,
+  "test_auroc": 0.5594687151266806,
+  "test_auroc_95ci_recording_bootstrap": [
+   0.3361934543825546,
+   0.7687745127421142
+  ],
+  "sensitivity": 0.539453717754173,
+  "fpr": 0.5447470817120622,
+  "tp": 711,
+  "pos": 1318,
+  "fp": 700,
+  "neg": 1285,
+  "person_present_auroc": 0.5594687151266806,
+  "by_gun_position": {
+   "AP": {
+    "recordings": 4,
+    "frames": 443,
+    "flagged_fraction": 0.45598194130925507
+   },
+   "BDP": {
+    "recordings": 4,
+    "frames": 454,
+    "flagged_fraction": 0.5506607929515418
+   },
+   "DP": {
+    "recordings": 4,
+    "frames": 421,
+    "flagged_fraction": 0.6152019002375297
+   },
+   "none": {
+    "recordings": 12,
+    "frames": 1285,
+    "flagged_fraction": 0.5447470817120622
+   }
+  },
+  "per_recording": [
+   {
+    "recording_id": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_NM_C_AP_TX_PC_1",
+    "gun_position": "AP",
+    "frames": 129,
+    "gun_frames": 129,
+    "flagged_fraction": 0.0
+   },
+   {
+    "recording_id": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_NM_C_AP_TX_PC_3",
+    "gun_position": "AP",
+    "frames": 112,
+    "gun_frames": 112,
+    "flagged_fraction": 0.0
+   },
+   {
+    "recording_id": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_NM_C_AP_TX_PL_1",
+    "gun_position": "AP",
+    "frames": 92,
+    "gun_frames": 92,
+    "flagged_fraction": 1.0
+   },
+   {
+    "recording_id": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_NM_C_AP_TX_PL_2",
+    "gun_position": "AP",
+    "frames": 110,
+    "gun_frames": 110,
+    "flagged_fraction": 1.0
+   },
+   {
+    "recording_id": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_NM_C_BDP_T0_PC_1",
+    "gun_position": "BDP",
+    "frames": 105,
+    "gun_frames": 105,
+    "flagged_fraction": 0.02857142857142857
+   },
+   {
+    "recording_id": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_NM_C_BDP_T0_PC_2",
+    "gun_position": "BDP",
+    "frames": 110,
+    "gun_frames": 110,
+    "flagged_fraction": 0.07272727272727272
+   },
+   {
+    "recording_id": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_NM_C_BDP_T0_PL_1",
+    "gun_position": "BDP",
+    "frames": 86,
+    "gun_frames": 86,
+    "flagged_fraction": 1.0
+   },
+   {
+    "recording_id": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_NM_C_BDP_T0_PL_3",
+    "gun_position": "BDP",
+    "frames": 153,
+    "gun_frames": 153,
+    "flagged_fraction": 1.0
+   },
+   {
+    "recording_id": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_NM_C_DP_T0_PC_1",
+    "gun_position": "DP",
+    "frames": 113,
+    "gun_frames": 113,
+    "flagged_fraction": 0.07079646017699115
+   },
+   {
+    "recording_id": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_NM_C_DP_T0_PC_3",
+    "gun_position": "DP",
+    "frames": 96,
+    "gun_frames": 96,
+    "flagged_fraction": 0.4270833333333333
+   },
+   {
+    "recording_id": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_NM_C_DP_T0_PL_1",
+    "gun_position": "DP",
+    "frames": 98,
+    "gun_frames": 98,
+    "flagged_fraction": 0.9795918367346939
+   },
+   {
+    "recording_id": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_NM_C_DP_T0_PL_3",
+    "gun_position": "DP",
+    "frames": 114,
+    "gun_frames": 114,
+    "flagged_fraction": 1.0
+   },
+   {
+    "recording_id": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_NM_C_O1_BAP_TX_PC_1",
+    "gun_position": "none",
+    "frames": 91,
+    "gun_frames": 0,
+    "flagged_fraction": 0.0
+   },
+   {
+    "recording_id": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_NM_C_O1_BAP_TX_PC_2",
+    "gun_position": "none",
+    "frames": 85,
+    "gun_frames": 0,
+    "flagged_fraction": 0.0
+   },
+   {
+    "recording_id": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_NM_C_O1_BAP_TX_PL_1",
+    "gun_position": "none",
+    "frames": 117,
+    "gun_frames": 0,
+    "flagged_fraction": 0.9914529914529915
+   },
+   {
+    "recording_id": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_NM_C_O1_BAP_TX_PL_3",
+    "gun_position": "none",
+    "frames": 106,
+    "gun_frames": 0,
+    "flagged_fraction": 1.0
+   },
+   {
+    "recording_id": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_NM_C_O1_BDP_T0_PC_1",
+    "gun_position": "none",
+    "frames": 115,
+    "gun_frames": 0,
+    "flagged_fraction": 0.0
+   },
+   {
+    "recording_id": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_NM_C_O1_BDP_T0_PC_2",
+    "gun_position": "none",
+    "frames": 91,
+    "gun_frames": 0,
+    "flagged_fraction": 0.0
+   },
+   {
+    "recording_id": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_NM_C_O1_BDP_T0_PL_1",
+    "gun_position": "none",
+    "frames": 119,
+    "gun_frames": 0,
+    "flagged_fraction": 1.0
+   },
+   {
+    "recording_id": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_NM_C_O1_BDP_T0_PL_2",
+    "gun_position": "none",
+    "frames": 114,
+    "gun_frames": 0,
+    "flagged_fraction": 1.0
+   },
+   {
+    "recording_id": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_NM_C_O1_BDP_TX_PC_1",
+    "gun_position": "none",
+    "frames": 107,
+    "gun_frames": 0,
+    "flagged_fraction": 0.0
+   },
+   {
+    "recording_id": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_NM_C_O1_BDP_TX_PC_2",
+    "gun_position": "none",
+    "frames": 95,
+    "gun_frames": 0,
+    "flagged_fraction": 0.0
+   },
+   {
+    "recording_id": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_NM_C_O1_BDP_TX_PL_1",
+    "gun_position": "none",
+    "frames": 121,
+    "gun_frames": 0,
+    "flagged_fraction": 1.0
+   },
+   {
+    "recording_id": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_NM_C_O1_BDP_TX_PL_3",
+    "gun_position": "none",
+    "frames": 124,
+    "gun_frames": 0,
+    "flagged_fraction": 1.0
+   }
+  ],
+  "history": [
+   {
+    "epoch": 1,
+    "val_loss": 0.6819070776497446,
+    "val_auroc": 0.9802325492270076
+   },
+   {
+    "epoch": 2,
+    "val_loss": 0.14391558623895412,
+    "val_auroc": 0.9908559252531292
+   },
+   {
+    "epoch": 3,
+    "val_loss": 0.1328952311306465,
+    "val_auroc": 0.9937263829167529
+   },
+   {
+    "epoch": 4,
+    "val_loss": 0.10015592679744814,
+    "val_auroc": 0.9967118121823909
+   },
+   {
+    "epoch": 5,
+    "val_loss": 0.24862688297178687,
+    "val_auroc": 0.9825089869468908
+   },
+   {
+    "epoch": 6,
+    "val_loss": 0.474310480792348,
+    "val_auroc": 0.9920324679804089
+   },
+   {
+    "epoch": 7,
+    "val_loss": 0.11965165754643882,
+    "val_auroc": 0.9925000191619336
+   },
+   {
+    "epoch": 8,
+    "val_loss": 0.16795112016724378,
+    "val_auroc": 0.9921972606099627
+   },
+   {
+    "epoch": 9,
+    "val_loss": 1.1369465246433166,
+    "val_auroc": 0.9135988410862517
+   },
+   {
+    "epoch": 10,
+    "val_loss": 0.5284588520701339,
+    "val_auroc": 0.9821027539531069
+   },
+   {
+    "epoch": 11,
+    "val_loss": 0.11452936719103557,
+    "val_auroc": 0.9906987973970429
+   },
+   {
+    "epoch": 12,
+    "val_loss": 0.33000553735872595,
+    "val_auroc": 0.9885411636659078
+   },
+   {
+    "epoch": 13,
+    "val_loss": 0.7853976378789762,
+    "val_auroc": 0.9879950485563399
+   },
+   {
+    "epoch": 14,
+    "val_loss": 0.34287197037440975,
+    "val_auroc": 0.9917143798815026
+   },
+   {
+    "epoch": 15,
+    "val_loss": 0.12891650348174863,
+    "val_auroc": 0.9888477546046126
+   }
+  ],
+  "checkpoint": "checkpoints/uclm_family_NM_C.pt"
+ },
+ "NM_NC": {
+  "heldout_family": "NM_NC",
+  "counts": {
+   "train": {
+    "0": 13,
+    "1": 16
+   },
+   "val": {
+    "0": 3,
+    "1": 4
+   },
+   "test": {
+    "0": 12,
+    "1": 12
+   }
+  },
+  "frames": {
+   "train": 3289,
+   "val": 773,
+   "test": 2983
+  },
+  "selected_epoch": 10,
+  "threshold": 0.8876945376396179,
+  "test_auroc": 0.4718096013997991,
+  "test_auroc_95ci_recording_bootstrap": [
+   0.22672672070649805,
+   0.7808381303025906
+  ],
+  "sensitivity": 0.7300859598853868,
+  "fpr": 0.9693053311793215,
+  "tp": 1274,
+  "pos": 1745,
+  "fp": 1200,
+  "neg": 1238,
+  "person_present_auroc": 0.4718096013997991,
+  "by_gun_position": {
+   "BDP": {
+    "recordings": 12,
+    "frames": 1745,
+    "flagged_fraction": 0.7300859598853868
+   },
+   "none": {
+    "recordings": 12,
+    "frames": 1238,
+    "flagged_fraction": 0.9693053311793215
+   }
+  },
+  "per_recording": [
+   {
+    "recording_id": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_NM_NC_BDP_T0_PC_2",
+    "gun_position": "BDP",
+    "frames": 110,
+    "gun_frames": 110,
+    "flagged_fraction": 1.0
+   },
+   {
+    "recording_id": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_NM_NC_BDP_T0_PC_3",
+    "gun_position": "BDP",
+    "frames": 96,
+    "gun_frames": 96,
+    "flagged_fraction": 1.0
+   },
+   {
+    "recording_id": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_NM_NC_BDP_T0_PC_5",
+    "gun_position": "BDP",
+    "frames": 153,
+    "gun_frames": 153,
+    "flagged_fraction": 1.0
+   },
+   {
+    "recording_id": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_NM_NC_BDP_T0_PL_1",
+    "gun_position": "BDP",
+    "frames": 157,
+    "gun_frames": 157,
+    "flagged_fraction": 0.8089171974522293
+   },
+   {
+    "recording_id": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_NM_NC_BDP_T0_PL_2",
+    "gun_position": "BDP",
+    "frames": 146,
+    "gun_frames": 146,
+    "flagged_fraction": 1.0
+   },
+   {
+    "recording_id": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_NM_NC_BDP_T0_PL_3",
+    "gun_position": "BDP",
+    "frames": 196,
+    "gun_frames": 196,
+    "flagged_fraction": 0.9693877551020408
+   },
+   {
+    "recording_id": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_NM_NC_BDP_TX_PC_2",
+    "gun_position": "BDP",
+    "frames": 148,
+    "gun_frames": 148,
+    "flagged_fraction": 1.0
+   },
+   {
+    "recording_id": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_NM_NC_BDP_TX_PC_4",
+    "gun_position": "BDP",
+    "frames": 109,
+    "gun_frames": 109,
+    "flagged_fraction": 1.0
+   },
+   {
+    "recording_id": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_NM_NC_BDP_TX_PC_6",
+    "gun_position": "BDP",
+    "frames": 112,
+    "gun_frames": 112,
+    "flagged_fraction": 1.0
+   },
+   {
+    "recording_id": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_NM_NC_BDP_TX_PL_1",
+    "gun_position": "BDP",
+    "frames": 194,
+    "gun_frames": 194,
+    "flagged_fraction": 0.0
+   },
+   {
+    "recording_id": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_NM_NC_BDP_TX_PL_2",
+    "gun_position": "BDP",
+    "frames": 241,
+    "gun_frames": 241,
+    "flagged_fraction": 0.0
+   },
+   {
+    "recording_id": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_NM_NC_BDP_TX_PL_4",
+    "gun_position": "BDP",
+    "frames": 83,
+    "gun_frames": 83,
+    "flagged_fraction": 1.0
+   },
+   {
+    "recording_id": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_NM_NC_O1_BDP_T0_PC_1",
+    "gun_position": "none",
+    "frames": 120,
+    "gun_frames": 0,
+    "flagged_fraction": 1.0
+   },
+   {
+    "recording_id": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_NM_NC_O1_BDP_T0_PC_2",
+    "gun_position": "none",
+    "frames": 66,
+    "gun_frames": 0,
+    "flagged_fraction": 1.0
+   },
+   {
+    "recording_id": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_NM_NC_O1_BDP_T0_PL_1",
+    "gun_position": "none",
+    "frames": 101,
+    "gun_frames": 0,
+    "flagged_fraction": 1.0
+   },
+   {
+    "recording_id": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_NM_NC_O1_BDP_T0_PL_3",
+    "gun_position": "none",
+    "frames": 98,
+    "gun_frames": 0,
+    "flagged_fraction": 1.0
+   },
+   {
+    "recording_id": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_NM_NC_O1_BDP_TX_PC_2",
+    "gun_position": "none",
+    "frames": 121,
+    "gun_frames": 0,
+    "flagged_fraction": 1.0
+   },
+   {
+    "recording_id": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_NM_NC_O1_BDP_TX_PC_3",
+    "gun_position": "none",
+    "frames": 100,
+    "gun_frames": 0,
+    "flagged_fraction": 1.0
+   },
+   {
+    "recording_id": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_NM_NC_O1_BDP_TX_PL_1",
+    "gun_position": "none",
+    "frames": 116,
+    "gun_frames": 0,
+    "flagged_fraction": 1.0
+   },
+   {
+    "recording_id": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_NM_NC_O1_BDP_TX_PL_3",
+    "gun_position": "none",
+    "frames": 125,
+    "gun_frames": 0,
+    "flagged_fraction": 1.0
+   },
+   {
+    "recording_id": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_NM_NC_O2_BDP_T0_PC_1",
+    "gun_position": "none",
+    "frames": 91,
+    "gun_frames": 0,
+    "flagged_fraction": 0.7472527472527473
+   },
+   {
+    "recording_id": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_NM_NC_O2_BDP_T0_PC_2",
+    "gun_position": "none",
+    "frames": 100,
+    "gun_frames": 0,
+    "flagged_fraction": 1.0
+   },
+   {
+    "recording_id": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_NM_NC_O2_BDP_TX_PC_2",
+    "gun_position": "none",
+    "frames": 82,
+    "gun_frames": 0,
+    "flagged_fraction": 1.0
+   },
+   {
+    "recording_id": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_NM_NC_O2_BDP_TX_PC_3",
+    "gun_position": "none",
+    "frames": 118,
+    "gun_frames": 0,
+    "flagged_fraction": 0.8728813559322034
+   }
+  ],
+  "history": [
+   {
+    "epoch": 1,
+    "val_loss": 0.8547737613840831,
+    "val_auroc": 0.9409605849929369
+   },
+   {
+    "epoch": 2,
+    "val_loss": 1.4702701161472178,
+    "val_auroc": 0.8479073761183281
+   },
+   {
+    "epoch": 3,
+    "val_loss": 0.5049040351463012,
+    "val_auroc": 0.9370204692130848
+   },
+   {
+    "epoch": 4,
+    "val_loss": 0.8521479314234093,
+    "val_auroc": 0.9273848433648173
+   },
+   {
+    "epoch": 5,
+    "val_loss": 2.8706434146244497,
+    "val_auroc": 0.7135487355621416
+   },
+   {
+    "epoch": 6,
+    "val_loss": 1.163835595835381,
+    "val_auroc": 0.9027781624795723
+   },
+   {
+    "epoch": 7,
+    "val_loss": 3.3285778768620853,
+    "val_auroc": 0.850400243747057
+   },
+   {
+    "epoch": 8,
+    "val_loss": 0.44544707757226865,
+    "val_auroc": 0.9449422485666011
+   },
+   {
+    "epoch": 9,
+    "val_loss": 5.329420468477197,
+    "val_auroc": 0.6548624768024818
+   },
+   {
+    "epoch": 10,
+    "val_loss": 0.41528843846388963,
+    "val_auroc": 0.9477882724427333
+   },
+   {
+    "epoch": 11,
+    "val_loss": 1.2852195897663703,
+    "val_auroc": 0.9218832230008587
+   },
+   {
+    "epoch": 12,
+    "val_loss": 2.919322820715269,
+    "val_auroc": 0.8754604880480846
+   },
+   {
+    "epoch": 13,
+    "val_loss": 1.5385001615595848,
+    "val_auroc": 0.9080339583968091
+   },
+   {
+    "epoch": 14,
+    "val_loss": 2.6028017855862595,
+    "val_auroc": 0.9023488352768468
+   },
+   {
+    "epoch": 15,
+    "val_loss": 0.6926305563915593,
+    "val_auroc": 0.9445579314738387
+   }
+  ],
+  "checkpoint": "checkpoints/uclm_family_NM_NC.pt"
+ }
+}

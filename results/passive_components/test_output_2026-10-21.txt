@@ -1,0 +1,38 @@
+test_duplicate_sample_id_rejected (test_passive_control_manifest.DeclaredStateAudit.test_duplicate_sample_id_rejected) ... ok
+test_empty_or_nonmapping_row_rejected (test_passive_control_manifest.DeclaredStateAudit.test_empty_or_nonmapping_row_rejected) ... ok
+test_every_declared_pair_state_must_match (test_passive_control_manifest.DeclaredStateAudit.test_every_declared_pair_state_must_match) ... ok
+test_localized_coat_change_is_rejected (test_passive_control_manifest.DeclaredStateAudit.test_localized_coat_change_is_rejected) ... ok
+test_missing_pair_member_or_duplicate_variant_rejected (test_passive_control_manifest.DeclaredStateAudit.test_missing_pair_member_or_duplicate_variant_rejected) ... ok
+test_missing_unknown_and_malformed_metadata_rejected (test_passive_control_manifest.DeclaredStateAudit.test_missing_unknown_and_malformed_metadata_rejected) ... ok
+test_pair_cannot_cross_splits (test_passive_control_manifest.DeclaredStateAudit.test_pair_cannot_cross_splits) ... ok
+test_paired_noise_reuse_is_intentional (test_passive_control_manifest.DeclaredStateAudit.test_paired_noise_reuse_is_intentional) ... ok
+test_repeated_looks_stay_in_one_split (test_passive_control_manifest.DeclaredStateAudit.test_repeated_looks_stay_in_one_split) ... ok
+test_subject_session_and_realized_noise_reuse_rejected (test_passive_control_manifest.DeclaredStateAudit.test_subject_session_and_realized_noise_reuse_rejected) ... ok
+test_valid_pairs_and_disjoint_splits (test_passive_control_manifest.DeclaredStateAudit.test_valid_pairs_and_disjoint_splits) ... ok
+test_invalid_units_rejected (test_passive_transfer_reference.BrightnessUnits.test_invalid_units_rejected) ... ok
+test_planck_conversion_against_high_precision (test_passive_transfer_reference.BrightnessUnits.test_planck_conversion_against_high_precision) ... ok
+test_zero_and_cold_limits (test_passive_transfer_reference.BrightnessUnits.test_zero_and_cold_limits) ... ok
+test_conditional_reflection_has_explicit_absolute_coefficients (test_passive_transfer_reference.LayerContract.test_conditional_reflection_has_explicit_absolute_coefficients) ... ok
+test_invalid_coefficients_rejected (test_passive_transfer_reference.LayerContract.test_invalid_coefficients_rejected) ... ok
+test_black_object (test_passive_transfer_reference.PlanarCavityLimits.test_black_object) ... ok
+test_cavity_against_independent_bounce_sum (test_passive_transfer_reference.PlanarCavityLimits.test_cavity_against_independent_bounce_sum) ... ok
+test_invalid_cavity_arguments (test_passive_transfer_reference.PlanarCavityLimits.test_invalid_cavity_arguments) ... ok
+test_near_singular_case_is_not_clamped (test_passive_transfer_reference.PlanarCavityLimits.test_near_singular_case_is_not_clamped) ... ok
+test_near_singular_internal_isothermal_identity (test_passive_transfer_reference.PlanarCavityLimits.test_near_singular_internal_isothermal_identity) ... ok
+test_near_singular_rational_source_weights (test_passive_transfer_reference.PlanarCavityLimits.test_near_singular_rational_source_weights) ... ok
+test_nonreflecting_cavity_recovers_two_path (test_passive_transfer_reference.PlanarCavityLimits.test_nonreflecting_cavity_recovers_two_path) ... ok
+test_opaque_cloth_hides_object (test_passive_transfer_reference.PlanarCavityLimits.test_opaque_cloth_hides_object) ... ok
+test_singular_internal_state_is_explicit (test_passive_transfer_reference.PlanarCavityLimits.test_singular_internal_state_is_explicit) ... ok
+test_transparent_cloth (test_passive_transfer_reference.PlanarCavityLimits.test_transparent_cloth) ... ok
+test_weights_convexity_and_isothermal (test_passive_transfer_reference.PlanarCavityLimits.test_weights_convexity_and_isothermal) ... ok
+test_black_object_independent_of_incoming_path (test_passive_transfer_reference.TwoPathLimits.test_black_object_independent_of_incoming_path) ... ok
+test_cold_warm_reference_values (test_passive_transfer_reference.TwoPathLimits.test_cold_warm_reference_values) ... ok
+test_invalid_surface_and_path_inputs (test_passive_transfer_reference.TwoPathLimits.test_invalid_surface_and_path_inputs) ... ok
+test_isothermal_identity (test_passive_transfer_reference.TwoPathLimits.test_isothermal_identity) ... ok
+test_uncovered_and_opaque_outgoing_limits (test_passive_transfer_reference.TwoPathLimits.test_uncovered_and_opaque_outgoing_limits) ... ok
+test_unequal_paths_against_exact_rational_arithmetic (test_passive_transfer_reference.TwoPathLimits.test_unequal_paths_against_exact_rational_arithmetic) ... ok
+
+----------------------------------------------------------------------
+Ran 33 tests in 0.002s
+
+OK

@@ -1,0 +1,26 @@
+[
+  {
+    "source_video": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_T0_V0_PC_1/video.mp4",
+    "decode_index": 101,
+    "annotation_frame_id": 102,
+    "selection": "empty annotation frame nearest recording midpoint"
+  },
+  {
+    "source_video": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_T0_V0_PL_1/video.mp4",
+    "decode_index": 102,
+    "annotation_frame_id": 103,
+    "selection": "empty annotation frame nearest recording midpoint"
+  },
+  {
+    "source_video": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_T0_VX_PC_2/video.mp4",
+    "decode_index": 48,
+    "annotation_frame_id": 49,
+    "selection": "empty annotation frame nearest recording midpoint"
+  },
+  {
+    "source_video": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_T0_VX_PL_2/video.mp4",
+    "decode_index": 50,
+    "annotation_frame_id": 51,
+    "selection": "empty annotation frame nearest recording midpoint"
+  }
+]

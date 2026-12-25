@@ -1,0 +1,437 @@
+{
+ "n_scenes": 40,
+ "panel": {
+  "panel": null,
+  "note": "panel not yet decided (study 3 results missing: ['B1-ap0.8']); all three candidates used"
+ },
+ "rule": "every scene: Metal rel-L2 <= 5e-3; mean over scenes of Metal <= 2 x mean of torch-MPS (per-scene exceedances also listed)",
+ "method": "forward on 192 random elements vs float64 numpy m.forward; back-projection on 12^2 random pixels, all elements, Metal-forward data as common input, vs float64 numpy m.backproject",
+ "summary": {
+  "fwd": {
+   "metal_max": 2.6493917175685056e-05,
+   "metal_median": 1.51276171891368e-05,
+   "metal_mean": 1.4752808101547999e-05,
+   "mps_max": 0.00331114768050611,
+   "mps_mean": 0.0014966965300118318,
+   "n_scenes_metal_gt_2x_mps": 0,
+   "pass_abs_5e-3": true,
+   "pass_vs_mps_2x_on_mean": true,
+   "pass": true
+  },
+  "bp": {
+   "metal_max": 4.020947165204548e-05,
+   "metal_median": 7.2315883295324735e-06,
+   "metal_mean": 1.0283335263223487e-05,
+   "mps_max": 0.005482517780793066,
+   "mps_mean": 0.0016565296065995023,
+   "n_scenes_metal_gt_2x_mps": 0,
+   "pass_abs_5e-3": true,
+   "pass_vs_mps_2x_on_mean": true,
+   "pass": true
+  }
+ },
+ "gate0a_pass": true,
+ "scenes": [
+  {
+   "scene": "B rifle front_vertical D=1 R=25",
+   "n_facets": 17881,
+   "n_elements": 1089,
+   "n_pixels": 2500,
+   "fwd_metal": 1.279586740565719e-05,
+   "fwd_mps": 0.003208604408428073,
+   "bp_metal": 2.6274078444338135e-06,
+   "bp_mps": 0.002442173013329001
+  },
+  {
+   "scene": "B umbrella front_diagonal D=1 R=25",
+   "n_facets": 16121,
+   "n_elements": 1089,
+   "n_pixels": 2500,
+   "fwd_metal": 1.513938059360953e-05,
+   "fwd_mps": 0.0031530484557151794,
+   "bp_metal": 2.822691404208582e-06,
+   "bp_mps": 0.0019005554487750852
+  },
+  {
+   "scene": "B laptop side_leg D=1 R=25",
+   "n_facets": 16925,
+   "n_elements": 1089,
+   "n_pixels": 2500,
+   "fwd_metal": 1.400982182531152e-05,
+   "fwd_mps": 0.003016010159626603,
+   "bp_metal": 5.779125866016051e-06,
+   "bp_mps": 0.004847039761016763
+  },
+  {
+   "scene": "B shotgun front_vertical D=1 R=25",
+   "n_facets": 19281,
+   "n_elements": 1089,
+   "n_pixels": 2500,
+   "fwd_metal": 1.4372095392900519e-05,
+   "fwd_mps": 0.00331114768050611,
+   "bp_metal": 3.4011950085365414e-06,
+   "bp_mps": 0.0021982462813650645
+  },
+  {
+   "scene": "B water_bottle front_diagonal D=1 R=25",
+   "n_facets": 13624,
+   "n_elements": 1089,
+   "n_pixels": 2500,
+   "fwd_metal": 1.3932686670159455e-05,
+   "fwd_mps": 0.002960596699267626,
+   "bp_metal": 3.1392346517955875e-06,
+   "bp_mps": 0.0020651646406069655
+  },
+  {
+   "scene": "B rifle front_vertical D=1 R=15",
+   "n_facets": 17881,
+   "n_elements": 2916,
+   "n_pixels": 7056,
+   "fwd_metal": 1.3976517948321998e-05,
+   "fwd_mps": 0.0014537739334627986,
+   "bp_metal": 5.110015565439001e-06,
+   "bp_mps": 0.0018269132826344307
+  },
+  {
+   "scene": "B umbrella front_diagonal D=1 R=15",
+   "n_facets": 16121,
+   "n_elements": 2916,
+   "n_pixels": 7056,
+   "fwd_metal": 1.401707049808465e-05,
+   "fwd_mps": 0.0014294750289991498,
+   "bp_metal": 6.233704099949889e-06,
+   "bp_mps": 0.001357719721326775
+  },
+  {
+   "scene": "B laptop side_leg D=1 R=15",
+   "n_facets": 16925,
+   "n_elements": 2916,
+   "n_pixels": 7056,
+   "fwd_metal": 1.5115853784664068e-05,
+   "fwd_mps": 0.001413101446814835,
+   "bp_metal": 1.2405255774560434e-05,
+   "bp_mps": 0.0022660373606832214
+  },
+  {
+   "scene": "B shotgun front_vertical D=1 R=15",
+   "n_facets": 19281,
+   "n_elements": 2916,
+   "n_pixels": 7056,
+   "fwd_metal": 1.4234547052183188e-05,
+   "fwd_mps": 0.0014348510885611176,
+   "bp_metal": 5.26282922125228e-06,
+   "bp_mps": 0.0013461336390845765
+  },
+  {
+   "scene": "B water_bottle front_diagonal D=1 R=15",
+   "n_facets": 13624,
+   "n_elements": 2916,
+   "n_pixels": 7056,
+   "fwd_metal": 1.4295987966761459e-05,
+   "fwd_mps": 0.0014153114752843976,
+   "bp_metal": 3.1389290700769783e-06,
+   "bp_mps": 0.0020988706914601757
+  },
+  {
+   "scene": "B rifle front_vertical D=1 R=8",
+   "n_facets": 17881,
+   "n_elements": 9801,
+   "n_pixels": 24649,
+   "fwd_metal": 1.577297371113673e-05,
+   "fwd_mps": 0.0011644306359812617,
+   "bp_metal": 5.236722695351004e-06,
+   "bp_mps": 0.0009480360831270942
+  },
+  {
+   "scene": "B umbrella front_diagonal D=1 R=8",
+   "n_facets": 16121,
+   "n_elements": 9801,
+   "n_pixels": 24649,
+   "fwd_metal": 1.788944791769609e-05,
+   "fwd_mps": 0.001443118555471301,
+   "bp_metal": 1.2100152866082712e-05,
+   "bp_mps": 0.0015698664087607696
+  },
+  {
+   "scene": "B laptop side_leg D=1 R=8",
+   "n_facets": 16925,
+   "n_elements": 9801,
+   "n_pixels": 24649,
+   "fwd_metal": 1.7734451830619946e-05,
+   "fwd_mps": 0.0013993069296702743,
+   "bp_metal": 2.483895621734147e-05,
+   "bp_mps": 0.003081281002547049
+  },
+  {
+   "scene": "B shotgun front_vertical D=1 R=8",
+   "n_facets": 19281,
+   "n_elements": 9801,
+   "n_pixels": 24649,
+   "fwd_metal": 2.079630212392658e-05,
+   "fwd_mps": 0.0014524090802296996,
+   "bp_metal": 8.538925326637128e-06,
+   "bp_mps": 0.001290462508494353
+  },
+  {
+   "scene": "B water_bottle front_diagonal D=1 R=8",
+   "n_facets": 13624,
+   "n_elements": 9801,
+   "n_pixels": 24649,
+   "fwd_metal": 1.6522815712960437e-05,
+   "fwd_mps": 0.0013309038477018476,
+   "bp_metal": 9.792181890688653e-06,
+   "bp_mps": 0.0015242084419081646
+  },
+  {
+   "scene": "B rifle front_vertical D=2 R=25",
+   "n_facets": 17881,
+   "n_elements": 4096,
+   "n_pixels": 10000,
+   "fwd_metal": 1.4958283827581909e-05,
+   "fwd_mps": 0.0031248617451637983,
+   "bp_metal": 4.729938497666311e-06,
+   "bp_mps": 0.002436101314133574
+  },
+  {
+   "scene": "B umbrella front_diagonal D=2 R=25",
+   "n_facets": 16121,
+   "n_elements": 4096,
+   "n_pixels": 10000,
+   "fwd_metal": 1.559911652293522e-05,
+   "fwd_mps": 0.0030630098190158606,
+   "bp_metal": 7.53739064549872e-06,
+   "bp_mps": 0.0029092485914548314
+  },
+  {
+   "scene": "B laptop side_leg D=2 R=25",
+   "n_facets": 16925,
+   "n_elements": 4096,
+   "n_pixels": 10000,
+   "fwd_metal": 1.600172618054785e-05,
+   "fwd_mps": 0.003007558174431324,
+   "bp_metal": 2.3566197135540372e-05,
+   "bp_mps": 0.005482517780793066
+  },
+  {
+   "scene": "B shotgun front_vertical D=2 R=25",
+   "n_facets": 19281,
+   "n_elements": 4096,
+   "n_pixels": 10000,
+   "fwd_metal": 1.641923518036492e-05,
+   "fwd_mps": 0.0030890421476215124,
+   "bp_metal": 6.647592996154657e-06,
+   "bp_mps": 0.0024322955645321464
+  },
+  {
+   "scene": "B water_bottle front_diagonal D=2 R=25",
+   "n_facets": 13624,
+   "n_elements": 4096,
+   "n_pixels": 10000,
+   "fwd_metal": 1.521243029856123e-05,
+   "fwd_mps": 0.0027152360416948795,
+   "bp_metal": 5.964943769144e-06,
+   "bp_mps": 0.0031459340988668075
+  },
+  {
+   "scene": "B rifle front_vertical D=2 R=15",
+   "n_facets": 17881,
+   "n_elements": 11236,
+   "n_pixels": 27889,
+   "fwd_metal": 1.557450377731584e-05,
+   "fwd_mps": 0.0013578481739386916,
+   "bp_metal": 8.353338820424096e-06,
+   "bp_mps": 0.0010925940687434852
+  },
+  {
+   "scene": "B umbrella front_diagonal D=2 R=15",
+   "n_facets": 16121,
+   "n_elements": 11236,
+   "n_pixels": 27889,
+   "fwd_metal": 1.6469493857584894e-05,
+   "fwd_mps": 0.0014945060247555375,
+   "bp_metal": 9.641316716251642e-06,
+   "bp_mps": 0.0016326259793964183
+  },
+  {
+   "scene": "B laptop side_leg D=2 R=15",
+   "n_facets": 16925,
+   "n_elements": 11236,
+   "n_pixels": 27889,
+   "fwd_metal": 1.7557551473146304e-05,
+   "fwd_mps": 0.0014664115151390433,
+   "bp_metal": 2.3308818235884275e-05,
+   "bp_mps": 0.0025412925143370605
+  },
+  {
+   "scene": "B shotgun front_vertical D=2 R=15",
+   "n_facets": 19281,
+   "n_elements": 11236,
+   "n_pixels": 27889,
+   "fwd_metal": 1.773529584170319e-05,
+   "fwd_mps": 0.0014577516121789813,
+   "bp_metal": 1.7872023196686435e-05,
+   "bp_mps": 0.0027032243543010656
+  },
+  {
+   "scene": "B water_bottle front_diagonal D=2 R=15",
+   "n_facets": 13624,
+   "n_elements": 11236,
+   "n_pixels": 27889,
+   "fwd_metal": 1.526036976429168e-05,
+   "fwd_mps": 0.0013845546636730433,
+   "bp_metal": 1.0418971934700243e-05,
+   "bp_mps": 0.0017398330205939416
+  },
+  {
+   "scene": "B rifle front_vertical D=2 R=8",
+   "n_facets": 17881,
+   "n_elements": 38809,
+   "n_pixels": 97969,
+   "fwd_metal": 2.0498155208770186e-05,
+   "fwd_mps": 0.0011806926922872663,
+   "bp_metal": 1.4936477793609324e-05,
+   "bp_mps": 0.0009747450534131936
+  },
+  {
+   "scene": "B umbrella front_diagonal D=2 R=8",
+   "n_facets": 16121,
+   "n_elements": 38809,
+   "n_pixels": 97969,
+   "fwd_metal": 2.6493917175685056e-05,
+   "fwd_mps": 0.0013669301988556981,
+   "bp_metal": 1.4326874876988068e-05,
+   "bp_mps": 0.0009039319786865197
+  },
+  {
+   "scene": "B laptop side_leg D=2 R=8",
+   "n_facets": 16925,
+   "n_elements": 38809,
+   "n_pixels": 97969,
+   "fwd_metal": 2.4591468900325708e-05,
+   "fwd_mps": 0.0014248621882870793,
+   "bp_metal": 4.020947165204548e-05,
+   "bp_mps": 0.0032326596404238443
+  },
+  {
+   "scene": "B shotgun front_vertical D=2 R=8",
+   "n_facets": 19281,
+   "n_elements": 38809,
+   "n_pixels": 97969,
+   "fwd_metal": 2.6327215891797096e-05,
+   "fwd_mps": 0.0015263449167832732,
+   "bp_metal": 1.564848835128592e-05,
+   "bp_mps": 0.0012067578257003622
+  },
+  {
+   "scene": "B water_bottle front_diagonal D=2 R=8",
+   "n_facets": 13624,
+   "n_elements": 38809,
+   "n_pixels": 97969,
+   "fwd_metal": 2.228176708740648e-05,
+   "fwd_mps": 0.0013402353506535292,
+   "bp_metal": 2.7683834665444842e-05,
+   "bp_mps": 0.001956174129726368
+  },
+  {
+   "scene": "A none B1-look3",
+   "n_facets": 1800,
+   "n_elements": 4489,
+   "n_pixels": 1600,
+   "fwd_metal": 6.932168616913259e-06,
+   "fwd_mps": 0.00017443127580918372,
+   "bp_metal": 1.6825645345921222e-05,
+   "bp_mps": 0.0003178767673812407
+  },
+  {
+   "scene": "A keys B1-look3",
+   "n_facets": 1999,
+   "n_elements": 4489,
+   "n_pixels": 1600,
+   "fwd_metal": 4.68405141873518e-06,
+   "fwd_mps": 8.291885751532391e-05,
+   "bp_metal": 3.287343747968826e-06,
+   "bp_mps": 6.855096072457968e-05
+  },
+  {
+   "scene": "A phone_case B1-look3",
+   "n_facets": 2923,
+   "n_elements": 4489,
+   "n_pixels": 1600,
+   "fwd_metal": 6.743084213667316e-06,
+   "fwd_mps": 0.00015740656817797571,
+   "bp_metal": 9.598233755770083e-06,
+   "bp_mps": 0.0001495913054064448
+  },
+  {
+   "scene": "A chromebook B1-look3",
+   "n_facets": 11536,
+   "n_elements": 4489,
+   "n_pixels": 1600,
+   "fwd_metal": 8.583320777688641e-06,
+   "fwd_mps": 0.00019562449597287923,
+   "bp_metal": 4.798848072302285e-06,
+   "bp_mps": 9.767752266748311e-05
+  },
+  {
+   "scene": "A binder_rings B1-ap0.6",
+   "n_facets": 2915,
+   "n_elements": 9801,
+   "n_pixels": 1600,
+   "fwd_metal": 5.938738922850462e-06,
+   "fwd_mps": 9.456756379222497e-05,
+   "bp_metal": 4.681264481772448e-06,
+   "bp_mps": 8.232175594096431e-05
+  },
+  {
+   "scene": "A water_bottle B1-ap0.6",
+   "n_facets": 4608,
+   "n_elements": 9801,
+   "n_pixels": 1600,
+   "fwd_metal": 8.482289558742195e-06,
+   "fwd_mps": 9.983811469282955e-05,
+   "bp_metal": 5.574606089773028e-06,
+   "bp_mps": 8.514467034987818e-05
+  },
+  {
+   "scene": "A compact_umbrella B1-ap0.6",
+   "n_facets": 2889,
+   "n_elements": 9801,
+   "n_pixels": 1600,
+   "fwd_metal": 6.930587915121578e-06,
+   "fwd_mps": 0.00011092425847891718,
+   "bp_metal": 4.147263470163785e-06,
+   "bp_mps": 7.094991348687181e-05
+  },
+  {
+   "scene": "A pistol3d B1-ap0.8",
+   "n_facets": 2537,
+   "n_elements": 17424,
+   "n_pixels": 1600,
+   "fwd_metal": 1.1527175047376659e-05,
+   "fwd_mps": 0.00013944748206995428,
+   "bp_metal": 7.974087101901651e-06,
+   "bp_mps": 8.528397516929967e-05
+  },
+  {
+   "scene": "A knife_metal B1-ap0.8",
+   "n_facets": 2005,
+   "n_elements": 17424,
+   "n_pixels": 1600,
+   "fwd_metal": 9.190600394504145e-06,
+   "fwd_mps": 0.00012461713049560785,
+   "bp_metal": 6.247325660105441e-06,
+   "bp_mps": 7.820618625649554e-05
+  },
+  {
+   "scene": "A knife_ceramic B1-ap0.8",
+   "n_facets": 2032,
+   "n_elements": 17424,
+   "n_pixels": 1600,
+   "fwd_metal": 9.51395577430958e-06,
+   "fwd_mps": 0.00010215076326858252,
+   "bp_metal": 6.925786013566227e-06,
+   "bp_mps": 7.293700637466137e-05
+  }
+ ],
+ "kernel": "exact"
+}

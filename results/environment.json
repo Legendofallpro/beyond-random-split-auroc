@@ -1,0 +1,37 @@
+{
+  "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+  "machine": "arm64",
+  "python": "3.13.7",
+  "cpu_count": 10,
+  "disk_bytes": {
+    "total": 494384795648,
+    "used": 337142882304,
+    "free": 157241913344
+  },
+  "tools": {
+    "python3": "/opt/homebrew/bin/python3",
+    "git": "/opt/homebrew/bin/git",
+    "ffmpeg": null,
+    "ffprobe": null,
+    "unzip": "/usr/bin/unzip",
+    "zip": "/usr/bin/zip",
+    "sips": "/usr/bin/sips",
+    "magick": null
+  },
+  "hardware": {
+    "chip": "Apple M4",
+    "cpu_cores": 10,
+    "gpu_cores": 10,
+    "memory_gb": 16,
+    "metal_supported": true,
+    "source": "system_profiler SPHardwareDataType SPDisplaysDataType; identifiers intentionally omitted"
+  },
+  "accelerator": {
+    "cuda": "not applicable to Apple M4",
+    "mps": "Metal supported; PyTorch not yet installed or runtime-tested"
+  },
+  "network": {
+    "sandbox_first_download": "DNS resolution failed, errno 8",
+    "escalated_official_download": "running"
+  }
+}

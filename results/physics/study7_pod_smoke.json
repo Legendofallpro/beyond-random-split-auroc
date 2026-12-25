@@ -1,0 +1,17 @@
+{
+  "smoke_pass": true,
+  "draws": 32,
+  "all_eight_configs": true,
+  "shapes_and_finiteness_checked": true,
+  "classification_metrics_computed": false,
+  "simulation_seconds": 7.383314038001117,
+  "projected_full_simulation_seconds": 738.3314038001117,
+  "peak_rss_gib": 0.226898193359375,
+  "cpu_affinity": [
+    46,
+    47
+  ],
+  "native_threads": 1,
+  "gpu_hidden": true,
+  "full_run_allowed": true
+}

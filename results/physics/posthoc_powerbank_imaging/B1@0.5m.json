@@ -1,0 +1,38 @@
+{
+ "run": "B1@0.5m",
+ "status": "POST_HOC",
+ "ood_logreg": {
+  "gun_vs_powerbank_auroc": 0.6971,
+  "powerbank_false_alarm_at_90pct_sensitivity": 0.77
+ },
+ "ood_cnn": {
+  "gun_vs_powerbank_auroc": 0.6913,
+  "powerbank_false_alarm_at_90pct_sensitivity": 0.74
+ },
+ "retrained_logreg": {
+  "auroc": 0.92065,
+  "ci95": [
+   0.8921559713300089,
+   0.9469742707597258
+  ],
+  "pairwise": {
+   "vs_none": 0.9818,
+   "vs_phone": 0.9147,
+   "vs_keys": 0.9598,
+   "vs_powerbank": 0.8263
+  }
+ },
+ "retrained_cnn": {
+  "auroc": 0.918975,
+  "ci95": [
+   0.8885865831390831,
+   0.9485413209054101
+  ],
+  "pairwise": {
+   "vs_none": 0.9983,
+   "vs_phone": 0.8883,
+   "vs_keys": 0.9835,
+   "vs_powerbank": 0.8058
+  }
+ }
+}

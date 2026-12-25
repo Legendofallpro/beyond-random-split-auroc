@@ -1,0 +1,119 @@
+{
+ "configs": {
+  "94G_D0.5_outdoor_a0.5": {
+   "detectable_stages": [],
+   "invalid_stages": [],
+   "T1_auroc": {
+    "single_look:25": 0.627,
+    "single_look:15": 0.6914,
+    "single_look:8": 0.7749,
+    "cumulative:25": 0.627,
+    "cumulative:25+15": 0.6816,
+    "cumulative:25+15+8": 0.7564
+   }
+  },
+  "94G_D0.5_outdoor_a0.7": {
+   "detectable_stages": [],
+   "invalid_stages": [],
+   "T1_auroc": {
+    "single_look:25": 0.6835,
+    "single_look:15": 0.7773,
+    "single_look:8": 0.831,
+    "cumulative:25": 0.6835,
+    "cumulative:25+15": 0.7686,
+    "cumulative:25+15+8": 0.8279
+   }
+  },
+  "94G_D0.5_outdoor_a0.9": {
+   "detectable_stages": [],
+   "invalid_stages": [],
+   "T1_auroc": {
+    "single_look:25": 0.8131,
+    "single_look:15": 0.8727,
+    "single_look:8": 0.9147,
+    "cumulative:25": 0.8131,
+    "cumulative:25+15": 0.879,
+    "cumulative:25+15+8": 0.9189
+   }
+  },
+  "94G_D1_indoor_a0.5": {
+   "detectable_stages": [],
+   "invalid_stages": [],
+   "T1_auroc": {
+    "single_look:25": 0.5339,
+    "single_look:15": 0.5683,
+    "single_look:8": 0.5746,
+    "cumulative:25": 0.5339,
+    "cumulative:25+15": 0.5654,
+    "cumulative:25+15+8": 0.5723
+   }
+  },
+  "94G_D1_indoor_a0.7": {
+   "detectable_stages": [],
+   "invalid_stages": [],
+   "T1_auroc": {
+    "single_look:25": 0.5468,
+    "single_look:15": 0.5594,
+    "single_look:8": 0.5825,
+    "cumulative:25": 0.5468,
+    "cumulative:25+15": 0.5669,
+    "cumulative:25+15+8": 0.5803
+   }
+  },
+  "94G_D1_indoor_a0.9": {
+   "detectable_stages": [],
+   "invalid_stages": [],
+   "T1_auroc": {
+    "single_look:25": 0.5483,
+    "single_look:15": 0.5473,
+    "single_look:8": 0.5638,
+    "cumulative:25": 0.5483,
+    "cumulative:25+15": 0.5578,
+    "cumulative:25+15+8": 0.5667
+   }
+  },
+  "94G_D1_outdoor_a0.5": {
+   "detectable_stages": [],
+   "invalid_stages": [],
+   "T1_auroc": {
+    "single_look:25": 0.7274,
+    "single_look:15": 0.7697,
+    "single_look:8": 0.8526,
+    "cumulative:25": 0.7274,
+    "cumulative:25+15": 0.7809,
+    "cumulative:25+15+8": 0.8575
+   }
+  },
+  "94G_D1_outdoor_a0.7": {
+   "detectable_stages": [],
+   "invalid_stages": [],
+   "T1_auroc": {
+    "single_look:25": 0.8102,
+    "single_look:15": 0.8399,
+    "single_look:8": 0.8552,
+    "cumulative:25": 0.8102,
+    "cumulative:25+15": 0.8502,
+    "cumulative:25+15+8": 0.8738
+   }
+  },
+  "94G_D1_outdoor_a0.9": {
+   "detectable_stages": [],
+   "invalid_stages": [],
+   "T1_auroc": {
+    "single_look:25": 0.877,
+    "single_look:15": 0.9084,
+    "single_look:8": 0.91,
+    "cumulative:25": 0.877,
+    "cumulative:25+15": 0.9083,
+    "cumulative:25+15+8": 0.9237
+   }
+  }
+ },
+ "primary_answer_recomputed_lowest_a_coat": {
+  "ge15_literal": null,
+  "ge15_incl_single25": null,
+  "ge8_any_stage": null
+ },
+ "issues": [],
+ "status": "VERIFIED"
+}

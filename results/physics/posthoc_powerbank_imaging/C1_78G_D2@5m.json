@@ -1,0 +1,38 @@
+{
+ "run": "C1_78G_D2@5m",
+ "status": "POST_HOC",
+ "ood_logreg": {
+  "gun_vs_powerbank_auroc": 0.7351,
+  "powerbank_false_alarm_at_90pct_sensitivity": 0.62
+ },
+ "ood_cnn": {
+  "gun_vs_powerbank_auroc": 0.7837,
+  "powerbank_false_alarm_at_90pct_sensitivity": 0.6
+ },
+ "retrained_logreg": {
+  "auroc": 0.9185,
+  "ci95": [
+   0.8835516360650804,
+   0.9485751339906041
+  ],
+  "pairwise": {
+   "vs_none": 0.9828,
+   "vs_phone": 0.9066,
+   "vs_keys": 0.9437,
+   "vs_powerbank": 0.8409
+  }
+ },
+ "retrained_cnn": {
+  "auroc": 0.919675,
+  "ci95": [
+   0.8886067369447705,
+   0.944212179159609
+  ],
+  "pairwise": {
+   "vs_none": 0.9985,
+   "vs_phone": 0.8737,
+   "vs_keys": 0.964,
+   "vs_powerbank": 0.8425
+  }
+ }
+}

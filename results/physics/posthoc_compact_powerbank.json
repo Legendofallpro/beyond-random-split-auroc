@@ -1,0 +1,194 @@
+[
+ {
+  "run": "A2@0.5m",
+  "status": "POST_HOC",
+  "a_anomaly:range_profile": {
+   "auroc": 0.646325,
+   "ci95": [
+    0.5928503490543056,
+    0.696420327803379
+   ]
+  },
+  "b_weapon_vs_benign:range_profile": {
+   "auroc": 0.728,
+   "ci95": [
+    0.6637901055944766,
+    0.7889549831044663
+   ],
+   "pairwise": {
+    "vs_none": 0.7832,
+    "vs_phone": 0.7811,
+    "vs_keys": 0.7613,
+    "vs_powerbank": 0.5864
+   }
+  },
+  "a_anomaly:range_profile+angle": {
+   "auroc": 0.706925,
+   "ci95": [
+    0.6573469992496174,
+    0.7556591789096629
+   ]
+  },
+  "b_weapon_vs_benign:range_profile+angle": {
+   "auroc": 0.742425,
+   "ci95": [
+    0.6843479752977193,
+    0.7994631434663417
+   ],
+   "pairwise": {
+    "vs_none": 0.8055,
+    "vs_phone": 0.7725,
+    "vs_keys": 0.7887,
+    "vs_powerbank": 0.603
+   }
+  },
+  "a_anomaly:range_profile+angle+absolute_power": {
+   "auroc": 0.76305,
+   "ci95": [
+    0.7191174008951406,
+    0.8074570968197984
+   ]
+  },
+  "b_weapon_vs_benign:range_profile+angle+absolute_power": {
+   "auroc": 0.758925,
+   "ci95": [
+    0.7028339310699042,
+    0.8088875034635633
+   ],
+   "pairwise": {
+    "vs_none": 0.8548,
+    "vs_phone": 0.7529,
+    "vs_keys": 0.803,
+    "vs_powerbank": 0.625
+   }
+  }
+ },
+ {
+  "run": "A2@1m",
+  "status": "POST_HOC",
+  "a_anomaly:range_profile": {
+   "auroc": 0.6043,
+   "ci95": [
+    0.5473422114141239,
+    0.6636898631371936
+   ]
+  },
+  "b_weapon_vs_benign:range_profile": {
+   "auroc": 0.671175,
+   "ci95": [
+    0.6088475329616553,
+    0.7347332426509484
+   ],
+   "pairwise": {
+    "vs_none": 0.7073,
+    "vs_phone": 0.698,
+    "vs_keys": 0.7173,
+    "vs_powerbank": 0.5621
+   }
+  },
+  "a_anomaly:range_profile+angle": {
+   "auroc": 0.688425,
+   "ci95": [
+    0.6358009844032549,
+    0.7395820342811219
+   ]
+  },
+  "b_weapon_vs_benign:range_profile+angle": {
+   "auroc": 0.692175,
+   "ci95": [
+    0.6320845779779489,
+    0.7525463422307318
+   ],
+   "pairwise": {
+    "vs_none": 0.7384,
+    "vs_phone": 0.7184,
+    "vs_keys": 0.7309,
+    "vs_powerbank": 0.581
+   }
+  },
+  "a_anomaly:range_profile+angle+absolute_power": {
+   "auroc": 0.704975,
+   "ci95": [
+    0.6556529590760778,
+    0.7492640163313424
+   ]
+  },
+  "b_weapon_vs_benign:range_profile+angle+absolute_power": {
+   "auroc": 0.708125,
+   "ci95": [
+    0.649237427291197,
+    0.7628688397724691
+   ],
+   "pairwise": {
+    "vs_none": 0.7807,
+    "vs_phone": 0.7149,
+    "vs_keys": 0.7734,
+    "vs_powerbank": 0.5635
+   }
+  }
+ },
+ {
+  "run": "A1@0.5m",
+  "status": "POST_HOC",
+  "a_anomaly:range_profile": {
+   "auroc": 0.58955,
+   "ci95": [
+    0.5296915712893135,
+    0.64994214931928
+   ]
+  },
+  "b_weapon_vs_benign:range_profile": {
+   "auroc": 0.609825,
+   "ci95": [
+    0.552881875,
+    0.6626706738633223
+   ],
+   "pairwise": {
+    "vs_none": 0.6728,
+    "vs_phone": 0.6507,
+    "vs_keys": 0.6109,
+    "vs_powerbank": 0.5049
+   }
+  },
+  "a_anomaly:range_profile+angle": {
+   "auroc": 0.669725,
+   "ci95": [
+    0.6131173542123491,
+    0.7276613127419415
+   ]
+  },
+  "b_weapon_vs_benign:range_profile+angle": {
+   "auroc": 0.6797,
+   "ci95": [
+    0.6271459612478594,
+    0.7352706255728108
+   ],
+   "pairwise": {
+    "vs_none": 0.7962,
+    "vs_phone": 0.671,
+    "vs_keys": 0.733,
+    "vs_powerbank": 0.5186
+   }
+  },
+  "a_anomaly:range_profile+angle+absolute_power": {
+   "auroc": 0.724025,
+   "ci95": [
+    0.676989564033129,
+    0.7719630025280926
+   ]
+  },
+  "b_weapon_vs_benign:range_profile+angle+absolute_power": {
+   "auroc": 0.7302,
+   "ci95": [
+    0.6765733958844675,
+    0.7816551404439789
+   ],
+   "pairwise": {
+    "vs_none": 0.8709,
+    "vs_phone": 0.6991,
+    "vs_keys": 0.7929,
+    "vs_powerbank": 0.5579
+   }
+  }
+ }
+]

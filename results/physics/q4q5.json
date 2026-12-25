@@ -1,0 +1,411 @@
+{
+ "status": "ANALYTIC; ASSUMED temperatures/thermal parameters swept",
+ "q4": [
+  {
+   "scene": "indoor_ambient_295K",
+   "cloth_one_way_loss_db": 0.0,
+   "skin": "skin_mean",
+   "skin_emissivity": 0.385,
+   "contrast_K": 4.62,
+   "contrast_to_NETD_10Hz": 1.54,
+   "contrast_to_NETD_1Hz": 4.62
+  },
+  {
+   "scene": "indoor_ambient_295K",
+   "cloth_one_way_loss_db": 0.0,
+   "skin": "skin_low_emissivity",
+   "skin_emissivity": 0.17,
+   "contrast_K": 2.04,
+   "contrast_to_NETD_10Hz": 0.68,
+   "contrast_to_NETD_1Hz": 2.04
+  },
+  {
+   "scene": "indoor_ambient_295K",
+   "cloth_one_way_loss_db": 0.0,
+   "skin": "skin_high_emissivity",
+   "skin_emissivity": 0.677,
+   "contrast_K": 8.12,
+   "contrast_to_NETD_10Hz": 2.71,
+   "contrast_to_NETD_1Hz": 8.12
+  },
+  {
+   "scene": "indoor_ambient_295K",
+   "cloth_one_way_loss_db": 1.5,
+   "skin": "skin_mean",
+   "skin_emissivity": 0.385,
+   "contrast_K": 3.27,
+   "contrast_to_NETD_10Hz": 1.09,
+   "contrast_to_NETD_1Hz": 3.27
+  },
+  {
+   "scene": "indoor_ambient_295K",
+   "cloth_one_way_loss_db": 1.5,
+   "skin": "skin_low_emissivity",
+   "skin_emissivity": 0.17,
+   "contrast_K": 1.44,
+   "contrast_to_NETD_10Hz": 0.48,
+   "contrast_to_NETD_1Hz": 1.44
+  },
+  {
+   "scene": "indoor_ambient_295K",
+   "cloth_one_way_loss_db": 1.5,
+   "skin": "skin_high_emissivity",
+   "skin_emissivity": 0.677,
+   "contrast_K": 5.75,
+   "contrast_to_NETD_10Hz": 1.92,
+   "contrast_to_NETD_1Hz": 5.75
+  },
+  {
+   "scene": "indoor_ambient_295K",
+   "cloth_one_way_loss_db": 3.0,
+   "skin": "skin_mean",
+   "skin_emissivity": 0.385,
+   "contrast_K": 2.32,
+   "contrast_to_NETD_10Hz": 0.77,
+   "contrast_to_NETD_1Hz": 2.32
+  },
+  {
+   "scene": "indoor_ambient_295K",
+   "cloth_one_way_loss_db": 3.0,
+   "skin": "skin_low_emissivity",
+   "skin_emissivity": 0.17,
+   "contrast_K": 1.02,
+   "contrast_to_NETD_10Hz": 0.34,
+   "contrast_to_NETD_1Hz": 1.02
+  },
+  {
+   "scene": "indoor_ambient_295K",
+   "cloth_one_way_loss_db": 3.0,
+   "skin": "skin_high_emissivity",
+   "skin_emissivity": 0.677,
+   "contrast_K": 4.07,
+   "contrast_to_NETD_10Hz": 1.36,
+   "contrast_to_NETD_1Hz": 4.07
+  },
+  {
+   "scene": "outdoor_illum_250K",
+   "cloth_one_way_loss_db": 0.0,
+   "skin": "skin_mean",
+   "skin_emissivity": 0.385,
+   "contrast_K": 21.95,
+   "contrast_to_NETD_10Hz": 7.32,
+   "contrast_to_NETD_1Hz": 21.95
+  },
+  {
+   "scene": "outdoor_illum_250K",
+   "cloth_one_way_loss_db": 0.0,
+   "skin": "skin_low_emissivity",
+   "skin_emissivity": 0.17,
+   "contrast_K": 9.69,
+   "contrast_to_NETD_10Hz": 3.23,
+   "contrast_to_NETD_1Hz": 9.69
+  },
+  {
+   "scene": "outdoor_illum_250K",
+   "cloth_one_way_loss_db": 0.0,
+   "skin": "skin_high_emissivity",
+   "skin_emissivity": 0.677,
+   "contrast_K": 38.59,
+   "contrast_to_NETD_10Hz": 12.86,
+   "contrast_to_NETD_1Hz": 38.59
+  },
+  {
+   "scene": "outdoor_illum_250K",
+   "cloth_one_way_loss_db": 1.5,
+   "skin": "skin_mean",
+   "skin_emissivity": 0.385,
+   "contrast_K": 15.54,
+   "contrast_to_NETD_10Hz": 5.18,
+   "contrast_to_NETD_1Hz": 15.54
+  },
+  {
+   "scene": "outdoor_illum_250K",
+   "cloth_one_way_loss_db": 1.5,
+   "skin": "skin_low_emissivity",
+   "skin_emissivity": 0.17,
+   "contrast_K": 6.86,
+   "contrast_to_NETD_10Hz": 2.29,
+   "contrast_to_NETD_1Hz": 6.86
+  },
+  {
+   "scene": "outdoor_illum_250K",
+   "cloth_one_way_loss_db": 1.5,
+   "skin": "skin_high_emissivity",
+   "skin_emissivity": 0.677,
+   "contrast_K": 27.32,
+   "contrast_to_NETD_10Hz": 9.11,
+   "contrast_to_NETD_1Hz": 27.32
+  },
+  {
+   "scene": "outdoor_illum_250K",
+   "cloth_one_way_loss_db": 3.0,
+   "skin": "skin_mean",
+   "skin_emissivity": 0.385,
+   "contrast_K": 11.0,
+   "contrast_to_NETD_10Hz": 3.67,
+   "contrast_to_NETD_1Hz": 11.0
+  },
+  {
+   "scene": "outdoor_illum_250K",
+   "cloth_one_way_loss_db": 3.0,
+   "skin": "skin_low_emissivity",
+   "skin_emissivity": 0.17,
+   "contrast_K": 4.86,
+   "contrast_to_NETD_10Hz": 1.62,
+   "contrast_to_NETD_1Hz": 4.86
+  },
+  {
+   "scene": "outdoor_illum_250K",
+   "cloth_one_way_loss_db": 3.0,
+   "skin": "skin_high_emissivity",
+   "skin_emissivity": 0.677,
+   "contrast_K": 19.34,
+   "contrast_to_NETD_10Hz": 6.45,
+   "contrast_to_NETD_1Hz": 19.34
+  },
+  {
+   "scene": "outdoor_illum_150K",
+   "cloth_one_way_loss_db": 0.0,
+   "skin": "skin_mean",
+   "skin_emissivity": 0.385,
+   "contrast_K": 60.45,
+   "contrast_to_NETD_10Hz": 20.15,
+   "contrast_to_NETD_1Hz": 60.45
+  },
+  {
+   "scene": "outdoor_illum_150K",
+   "cloth_one_way_loss_db": 0.0,
+   "skin": "skin_low_emissivity",
+   "skin_emissivity": 0.17,
+   "contrast_K": 26.69,
+   "contrast_to_NETD_10Hz": 8.9,
+   "contrast_to_NETD_1Hz": 26.69
+  },
+  {
+   "scene": "outdoor_illum_150K",
+   "cloth_one_way_loss_db": 0.0,
+   "skin": "skin_high_emissivity",
+   "skin_emissivity": 0.677,
+   "contrast_K": 106.29,
+   "contrast_to_NETD_10Hz": 35.43,
+   "contrast_to_NETD_1Hz": 106.29
+  },
+  {
+   "scene": "outdoor_illum_150K",
+   "cloth_one_way_loss_db": 1.5,
+   "skin": "skin_mean",
+   "skin_emissivity": 0.385,
+   "contrast_K": 42.79,
+   "contrast_to_NETD_10Hz": 14.26,
+   "contrast_to_NETD_1Hz": 42.79
+  },
+  {
+   "scene": "outdoor_illum_150K",
+   "cloth_one_way_loss_db": 1.5,
+   "skin": "skin_low_emissivity",
+   "skin_emissivity": 0.17,
+   "contrast_K": 18.9,
+   "contrast_to_NETD_10Hz": 6.3,
+   "contrast_to_NETD_1Hz": 18.9
+  },
+  {
+   "scene": "outdoor_illum_150K",
+   "cloth_one_way_loss_db": 1.5,
+   "skin": "skin_high_emissivity",
+   "skin_emissivity": 0.677,
+   "contrast_K": 75.25,
+   "contrast_to_NETD_10Hz": 25.08,
+   "contrast_to_NETD_1Hz": 75.25
+  },
+  {
+   "scene": "outdoor_illum_150K",
+   "cloth_one_way_loss_db": 3.0,
+   "skin": "skin_mean",
+   "skin_emissivity": 0.385,
+   "contrast_K": 30.29,
+   "contrast_to_NETD_10Hz": 10.1,
+   "contrast_to_NETD_1Hz": 30.29
+  },
+  {
+   "scene": "outdoor_illum_150K",
+   "cloth_one_way_loss_db": 3.0,
+   "skin": "skin_low_emissivity",
+   "skin_emissivity": 0.17,
+   "contrast_K": 13.38,
+   "contrast_to_NETD_10Hz": 4.46,
+   "contrast_to_NETD_1Hz": 13.38
+  },
+  {
+   "scene": "outdoor_illum_150K",
+   "cloth_one_way_loss_db": 3.0,
+   "skin": "skin_high_emissivity",
+   "skin_emissivity": 0.677,
+   "contrast_K": 53.27,
+   "contrast_to_NETD_10Hz": 17.76,
+   "contrast_to_NETD_1Hz": 53.27
+  }
+ ],
+ "q4_resolution": [
+  {
+   "f_GHz": 94.0,
+   "aperture_m": 0.3,
+   "res_at_2m_cm": 2.13,
+   "res_at_5m_cm": 5.32,
+   "res_at_10m_cm": 10.63,
+   "res_at_15m_cm": 15.95
+  },
+  {
+   "f_GHz": 94.0,
+   "aperture_m": 0.5,
+   "res_at_2m_cm": 1.28,
+   "res_at_5m_cm": 3.19,
+   "res_at_10m_cm": 6.38,
+   "res_at_15m_cm": 9.57
+  },
+  {
+   "f_GHz": 94.0,
+   "aperture_m": 1.0,
+   "res_at_2m_cm": 0.64,
+   "res_at_5m_cm": 1.59,
+   "res_at_10m_cm": 3.19,
+   "res_at_15m_cm": 4.78
+  },
+  {
+   "f_GHz": 94.0,
+   "aperture_m": 2.0,
+   "res_at_2m_cm": 0.32,
+   "res_at_5m_cm": 0.8,
+   "res_at_10m_cm": 1.59,
+   "res_at_15m_cm": 2.39
+  },
+  {
+   "f_GHz": 140.0,
+   "aperture_m": 0.3,
+   "res_at_2m_cm": 1.43,
+   "res_at_5m_cm": 3.57,
+   "res_at_10m_cm": 7.14,
+   "res_at_15m_cm": 10.71
+  },
+  {
+   "f_GHz": 140.0,
+   "aperture_m": 0.5,
+   "res_at_2m_cm": 0.86,
+   "res_at_5m_cm": 2.14,
+   "res_at_10m_cm": 4.28,
+   "res_at_15m_cm": 6.42
+  },
+  {
+   "f_GHz": 140.0,
+   "aperture_m": 1.0,
+   "res_at_2m_cm": 0.43,
+   "res_at_5m_cm": 1.07,
+   "res_at_10m_cm": 2.14,
+   "res_at_15m_cm": 3.21
+  },
+  {
+   "f_GHz": 140.0,
+   "aperture_m": 2.0,
+   "res_at_2m_cm": 0.21,
+   "res_at_5m_cm": 0.54,
+   "res_at_10m_cm": 1.07,
+   "res_at_15m_cm": 1.61
+  },
+  {
+   "f_GHz": 350.0,
+   "aperture_m": 0.3,
+   "res_at_2m_cm": 0.57,
+   "res_at_5m_cm": 1.43,
+   "res_at_10m_cm": 2.86,
+   "res_at_15m_cm": 4.28
+  },
+  {
+   "f_GHz": 350.0,
+   "aperture_m": 0.5,
+   "res_at_2m_cm": 0.34,
+   "res_at_5m_cm": 0.86,
+   "res_at_10m_cm": 1.71,
+   "res_at_15m_cm": 2.57
+  },
+  {
+   "f_GHz": 350.0,
+   "aperture_m": 1.0,
+   "res_at_2m_cm": 0.17,
+   "res_at_5m_cm": 0.43,
+   "res_at_10m_cm": 0.86,
+   "res_at_15m_cm": 1.28
+  },
+  {
+   "f_GHz": 350.0,
+   "aperture_m": 2.0,
+   "res_at_2m_cm": 0.09,
+   "res_at_5m_cm": 0.21,
+   "res_at_10m_cm": 0.43,
+   "res_at_15m_cm": 0.64
+  }
+ ],
+ "q5": [
+  {
+   "mc_J_per_K": 200.0,
+   "h_in_W_m2K": 30.0,
+   "time_constant_min": 8.3,
+   "equilibrium_C": 31.0,
+   "minutes_to_within_0p5K": 24.1
+  },
+  {
+   "mc_J_per_K": 200.0,
+   "h_in_W_m2K": 100.0,
+   "time_constant_min": 3.0,
+   "equilibrium_C": 32.91,
+   "minutes_to_within_0p5K": 9.3
+  },
+  {
+   "mc_J_per_K": 200.0,
+   "h_in_W_m2K": 300.0,
+   "time_constant_min": 1.1,
+   "equilibrium_C": 33.61,
+   "minutes_to_within_0p5K": 3.4
+  },
+  {
+   "mc_J_per_K": 480.0,
+   "h_in_W_m2K": 30.0,
+   "time_constant_min": 20.0,
+   "equilibrium_C": 31.0,
+   "minutes_to_within_0p5K": 57.8
+  },
+  {
+   "mc_J_per_K": 480.0,
+   "h_in_W_m2K": 100.0,
+   "time_constant_min": 7.3,
+   "equilibrium_C": 32.91,
+   "minutes_to_within_0p5K": 22.4
+  },
+  {
+   "mc_J_per_K": 480.0,
+   "h_in_W_m2K": 300.0,
+   "time_constant_min": 2.6,
+   "equilibrium_C": 33.61,
+   "minutes_to_within_0p5K": 8.1
+  },
+  {
+   "mc_J_per_K": 800.0,
+   "h_in_W_m2K": 30.0,
+   "time_constant_min": 33.3,
+   "equilibrium_C": 31.0,
+   "minutes_to_within_0p5K": 96.3
+  },
+  {
+   "mc_J_per_K": 800.0,
+   "h_in_W_m2K": 100.0,
+   "time_constant_min": 12.1,
+   "equilibrium_C": 32.91,
+   "minutes_to_within_0p5K": 37.4
+  },
+  {
+   "mc_J_per_K": 800.0,
+   "h_in_W_m2K": 300.0,
+   "time_constant_min": 4.3,
+   "equilibrium_C": 33.61,
+   "minutes_to_within_0p5K": 13.5
+  }
+ ]
+}

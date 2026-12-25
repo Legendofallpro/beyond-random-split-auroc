@@ -1,0 +1,295 @@
+{
+  "review_date": "2026-10-16",
+  "scope": "hardware primary specifications, seller-owned price offers, official India RF service guidance; no purchases, applications or transmissions",
+  "method": "Web search followed by opening primary pages/PDFs where accessible; no full SDK/dataset downloads or account login",
+  "limitations": [
+    "No physical board measurement or capture",
+    "No current complete landed setup quote; no currency conversion",
+    "Some dynamic commerce and service pages fail or give conflicting cached results",
+    "Vendor moderator answers are support evidence, not guaranteed future platform support",
+    "Draft legislation is not treated as effective law",
+    "No independent final legal opinion or exact-kit RF permission established"
+  ],
+  "sources": [
+    {
+      "id": "IFX_DEMO",
+      "url": "https://www.infineon.com/evaluation-board/DEMO-BGT60TR13C",
+      "source_type": "manufacturer product",
+      "accessed_on": "2026-10-16",
+      "access_status": "accessed; commerce content incomplete",
+      "use_and_limitations": "RF channels/band; board form factors; USB path; advertised detection range; no numeric manufacturer price"
+    },
+    {
+      "id": "IFX_RAW",
+      "url": "https://community.infineon.com/t5/Knowledge-Base-Articles/XENSIV-BGT60TR13C-radar-FAQs/ta-p/393702",
+      "source_type": "manufacturer support KBA",
+      "accessed_on": "2026-10-16",
+      "access_status": "accessed",
+      "use_and_limitations": "raw export through Fusion GUI or RDK examples; board support distinction"
+    },
+    {
+      "id": "IFX_IQ",
+      "url": "https://community.infineon.com/t5/Radar-sensors/BGT60TR13C-Complex-I-Q-signals/td-p/406731",
+      "source_type": "manufacturer accepted moderator answer",
+      "accessed_on": "2026-10-16",
+      "access_status": "accessed",
+      "use_and_limitations": "real ADC only per RX; complex frequency components derived by Fourier transform"
+    },
+    {
+      "id": "IFX_HOST",
+      "url": "https://community.infineon.com/t5/Radar-sensors/Demo-BGT60TR13C-in-MacOS-setup-help/td-p/1195715",
+      "source_type": "manufacturer accepted moderator answer dated 2026-03-17",
+      "accessed_on": "2026-10-16",
+      "access_status": "accessed",
+      "use_and_limitations": "tested Windows/Linux platforms; no supported complete macOS workflow established"
+    },
+    {
+      "id": "IFX_POWER",
+      "url": "https://www.infineon.com/assets/row/public/documents/24/44/infineon-ug091722-bgt60tr13c-shield-usermanual-en.pdf",
+      "source_type": "manufacturer user guide Rev 2.50 2025-02-04",
+      "accessed_on": "2026-10-16",
+      "access_status": "accessed PDF",
+      "use_and_limitations": "whole-platform CW example versus sensor contribution and duty-cycle dependence"
+    },
+    {
+      "id": "IFX_OPTIONS",
+      "url": "https://www.infineon.com/dgdl/Infineon-XENSIV_60_GHz_BGT60TR13C_board_offering-ProductBrief-v01_00-EN.pdf?fileId=8ac78c8c8929aa4d0189640c7a4b2cff",
+      "source_type": "manufacturer brief",
+      "accessed_on": "2026-10-16",
+      "access_status": "accessed via indexed primary PDF",
+      "use_and_limitations": "MCU7 versus PSOC6 connected/embedded offerings; not interchangeable raw host workflows"
+    },
+    {
+      "id": "IFX_EMBEDD",
+      "url": "https://infineon.github.io/TARGET_KIT-BGT60TR13C-EMBEDD/html/index.html",
+      "source_type": "manufacturer BSP documentation",
+      "accessed_on": "2026-10-16",
+      "access_status": "accessed indexed official documentation",
+      "use_and_limitations": "Feather form-factor embedded kit; USB-UART bridge"
+    },
+    {
+      "id": "IFX_CSK",
+      "url": "https://www.infineon.com/evaluation-board/KIT-CSK-BGT60TR13C",
+      "source_type": "manufacturer product",
+      "accessed_on": "2026-10-16",
+      "access_status": "opened but mostly navigation shell",
+      "use_and_limitations": "not used to assert price or raw capture compatibility"
+    },
+    {
+      "id": "TI_L_BOARD",
+      "url": "https://www.ti.com/tool/IWRL6432BOOST",
+      "source_type": "manufacturer product",
+      "accessed_on": "2026-10-16",
+      "access_status": "accessed; dynamic stock labels contradictory; no numeric direct price",
+      "use_and_limitations": "channels/band/FoV/USB/DCA support; SDK installer OS listing"
+    },
+    {
+      "id": "TI_L_GUIDE",
+      "url": "https://www.ti.com/lit/pdf/SWRU596",
+      "source_type": "manufacturer guide Dec 2022",
+      "accessed_on": "2026-10-16",
+      "access_status": "accessed PDF",
+      "use_and_limitations": "RDIF conversion; angular resolution; USB/power guidance; board outer dimensions not verified"
+    },
+    {
+      "id": "TI_L_CHIP",
+      "url": "https://www.ti.com/lit/ds/symlink/iwrl6432.pdf",
+      "source_type": "manufacturer datasheet SWRS298B revised March 2025",
+      "accessed_on": "2026-10-16",
+      "access_status": "accessed PDF",
+      "use_and_limitations": "real-only receiver; example chip power conditions; package dimensions; generic 25m range not concealed-object range"
+    },
+    {
+      "id": "TI_AOP_BOARD",
+      "url": "https://www.ti.com/tool/IWR6843AOPEVM",
+      "source_type": "manufacturer product",
+      "accessed_on": "2026-10-16",
+      "access_status": "accessed; dynamic commerce/stock not reliable",
+      "use_and_limitations": "3TX/4RX; AOP FoV; USB processed data and LVDS ADC via DCA1000"
+    },
+    {
+      "id": "TI_ISK_BOARD",
+      "url": "https://www.ti.com/tool/IWR6843ISK",
+      "source_type": "manufacturer product",
+      "accessed_on": "2026-10-16",
+      "access_status": "accessed",
+      "use_and_limitations": "3TX/4RX; different antenna FoV; control/capture accessories"
+    },
+    {
+      "id": "TI_68_GUIDE",
+      "url": "https://www.ti.com/lit/pdf/swru546",
+      "source_type": "manufacturer guide SWRU546E May 2022",
+      "accessed_on": "2026-10-16",
+      "access_status": "accessed PDF",
+      "use_and_limitations": "EVM/carrier revision-dependent workflow; power-supply accessory; no outer envelope dimension extracted"
+    },
+    {
+      "id": "TI_AOP_CHIP",
+      "url": "https://www.ti.com/lit/ds/symlink/iwr6843aop.pdf",
+      "source_type": "manufacturer datasheet SWRS237C revised June 2025",
+      "accessed_on": "2026-10-16",
+      "access_status": "accessed PDF with April 2026 packaging addendum",
+      "use_and_limitations": "Table 7-4 chip power conditions and 15x15mm package; not EVM power/size"
+    },
+    {
+      "id": "TI_DCA_BOARD",
+      "url": "https://www.ti.com/tool/DCA1000EVM",
+      "source_type": "manufacturer product",
+      "accessed_on": "2026-10-16",
+      "access_status": "accessed; no numeric price",
+      "use_and_limitations": "raw capture/Ethernet accessories and Studio 3G listing"
+    },
+    {
+      "id": "TI_DCA_GUIDE",
+      "url": "https://www.ti.com/lit/ug/spruij4a/spruij4a.pdf",
+      "source_type": "manufacturer guide SPRUIJ4A May 2019",
+      "accessed_on": "2026-10-16",
+      "access_status": "accessed PDF; generic click redirect initially failed; explicit URL succeeded",
+      "use_and_limitations": "90x102x1.6mm PCB dimensions; 5V input; data path; dimensions exclude mounted component height"
+    },
+    {
+      "id": "TI_STUDIO",
+      "url": "https://www.ti.com/tool/MMWAVE-STUDIO",
+      "source_type": "manufacturer software page",
+      "accessed_on": "2026-10-16",
+      "access_status": "accessed",
+      "use_and_limitations": "Windows GUI; Studio version/device-family distinction"
+    },
+    {
+      "id": "TI_STUDIO3G",
+      "url": "https://www.ti.com/tool/MMWAVE-STUDIO-3G",
+      "source_type": "manufacturer software page",
+      "accessed_on": "2026-10-16",
+      "access_status": "direct open failed; package listing visible on TI board and DCA pages",
+      "use_and_limitations": "do not infer supported native macOS capture"
+    },
+    {
+      "id": "TI_L_PRICE",
+      "url": "https://www.ti.com/product/IWRL6432BOOST/part-details/IWRL6432BOOST",
+      "source_type": "manufacturer commerce",
+      "accessed_on": "2026-10-16",
+      "access_status": "open failed",
+      "use_and_limitations": "no numeric current price verified"
+    },
+    {
+      "id": "TI_AOP_PRICE",
+      "url": "https://www.ti.com/product/IWR6843AOPEVM/part-details/IWR6843AOPEVM",
+      "source_type": "manufacturer commerce",
+      "accessed_on": "2026-10-16",
+      "access_status": "numeric price table blank",
+      "use_and_limitations": "no numeric current price verified"
+    },
+    {
+      "id": "TI_DCA_PRICE",
+      "url": "https://www.ti.com/product/DCA1000EVM/part-details/DCA1000EVM",
+      "source_type": "manufacturer commerce",
+      "accessed_on": "2026-10-16",
+      "access_status": "numeric price table blank",
+      "use_and_limitations": "no numeric current price verified"
+    },
+    {
+      "id": "TI_ISK_PRICE",
+      "url": "https://www.ti.com/product/IWR6843ISK/part-details/IWR6843ISK",
+      "source_type": "manufacturer commerce",
+      "accessed_on": "2026-10-16",
+      "access_status": "numeric price table blank",
+      "use_and_limitations": "no numeric current price verified"
+    },
+    {
+      "id": "SELLER_DCA",
+      "url": "https://www.mouser.com/en/ProductDetail/Texas-Instruments/DCA1000EVM?qs=MLItCLRbWszpQLhOmNMP6Q%3D%3D",
+      "source_type": "seller own primary commerce",
+      "accessed_on": "2026-10-16",
+      "access_status": "opened page USD 830.24 qty1; search cached page USD 987.96; do not mix",
+      "use_and_limitations": "opened US-site offer only; non-stocked/12-week estimate; no India quote, duties, shipping or setup total"
+    },
+    {
+      "id": "SELLER_ISK",
+      "url": "https://www.mouser.com/en/ProductDetail/595-IWR6843ISK",
+      "source_type": "seller own primary commerce",
+      "accessed_on": "2026-10-16",
+      "access_status": "opened page USD 242.55 qty1",
+      "use_and_limitations": "isolated US-site offer; no landed total or availability promise"
+    },
+    {
+      "id": "SELLER_IFX",
+      "url": "https://www.mouser.com/en/ProductDetail/Infineon-Technologies/DEMOBGT60TR13CTOBO1?qs=tlsG%2FOw5FFhc1coySqTY1Q%3D%3D",
+      "source_type": "seller own commerce",
+      "accessed_on": "2026-10-16",
+      "access_status": "open returned Be back soon; search cache had USD226.36",
+      "use_and_limitations": "excluded numeric amount from report because direct current page failed"
+    },
+    {
+      "id": "SELLER_L",
+      "url": "https://www.mouser.com/en/ProductDetail/Texas-Instruments/IWRL6432BOOST",
+      "source_type": "seller own commerce",
+      "accessed_on": "2026-10-16",
+      "access_status": "open failed; regional cached offers differed",
+      "use_and_limitations": "no current price used"
+    },
+    {
+      "id": "SELLER_AOP",
+      "url": "https://www.mouser.com/en/ProductDetail/Texas-Instruments/IWR6843AOPEVM",
+      "source_type": "seller own commerce",
+      "accessed_on": "2026-10-16",
+      "access_status": "open failed",
+      "use_and_limitations": "no current price used"
+    },
+    {
+      "id": "NEC_PORTAL",
+      "url": "https://www.nec.com/en/global/techrep/journal/g21/n01/210121.html",
+      "source_type": "manufacturer/researcher primary technical article",
+      "accessed_on": "2026-10-16",
+      "access_status": "accessed",
+      "use_and_limitations": "opposing panel array architecture; motion demonstration; not commodity kit performance or price"
+    },
+    {
+      "id": "NIST_STANDOFF",
+      "url": "https://www.nist.gov/publications/standoff-passive-video-imaging-350-ghz-251-superconducting-detectors",
+      "source_type": "research institution primary publication record",
+      "accessed_on": "2026-10-16",
+      "access_status": "accessed abstract; 2014 publication/2017 update",
+      "use_and_limitations": "specific passive sub-THz demonstrator; no current commercial instrument availability/price"
+    },
+    {
+      "id": "DOT_ETA",
+      "url": "https://eservices.dot.gov.in/equipment-type-approval-eta",
+      "source_type": "government service",
+      "accessed_on": "2026-10-16",
+      "access_status": "direct open internal error",
+      "use_and_limitations": "use accessible official taxonomy mirror; failed access retained"
+    },
+    {
+      "id": "DOT_ETA_MIRROR",
+      "url": "https://eservices.dot.gov.in/taxonomy/term/307",
+      "source_type": "government official taxonomy mirror",
+      "accessed_on": "2026-10-16",
+      "access_status": "accessed indexed official content",
+      "use_and_limitations": "radar excluded from ETA self-declaration; 2026 portal migration notices; no specific kit authorization"
+    },
+    {
+      "id": "DOT_EXPERIMENT",
+      "url": "https://eservices.dot.gov.in/experimental-and-technology-trial-license",
+      "source_type": "government service",
+      "accessed_on": "2026-10-16",
+      "access_status": "direct open error; full official indexed content accessible via search",
+      "use_and_limitations": "radiating vs non-radiating categories; new portal notices; mixed legacy/current body; no specific license decision"
+    },
+    {
+      "id": "DOT_PORTAL",
+      "url": "https://eservices.dot.gov.in/authorisation-portal",
+      "source_type": "government application portal",
+      "accessed_on": "2026-10-16",
+      "access_status": "linked in official service notices; no application submitted",
+      "use_and_limitations": "destination only; no claim form workflow independently verified"
+    },
+    {
+      "id": "DOT_DRAFT",
+      "url": "https://www.dot.gov.in/static/uploads/2026/06/3acc4e7aeb2bdff7c3ae6a9429150734.pdf",
+      "source_type": "government Gazette draft GSR494(E) 17 June 2026",
+      "accessed_on": "2026-10-16",
+      "access_status": "accessed 102-page PDF; draft status verified on first page",
+      "use_and_limitations": "not effective legal permission; no reliance on proposed EIRP exemption; final superseding rule not established"
+    }
+  ]
+}

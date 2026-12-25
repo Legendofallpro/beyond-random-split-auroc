@@ -1,0 +1,56 @@
+{
+  "kind": "Small factual transcription of published Table III and own dB-to-power arithmetic; not raw calibration records or population parameters",
+  "review_date_IST": "2026-10-21",
+  "source_title": "Gatesman et al. (2006), Terahertz Behavior of Optical Components and Common Materials",
+  "doi": "10.1117/12.668384",
+  "institutional_record": "https://www.uml.edu/research/stl/publications/materials.aspx",
+  "parent_checked_author_fulltext": "https://www.researchgate.net/publication/228718575_Terahertz_behavior_of_optical_components_and_common_materials",
+  "locator": "Section3/3.1, TableIII; table labels94GHz,326GHz,584GHz,1042GHz; attenuation definition10log10(I0/I)",
+  "parent_access_note": "CiteSeerXPDFreturned403; parent verified table/method text in author-uploaded fulltext and the institutional bibliography instead.",
+  "measurement_scope": "Thin ordinary swatches, at/near normalincidence, two E-field/sample orientations; no validated draped-coat or in-vivo coveredobject brightness model",
+  "unknown": [
+    "94GHz reflected and total scattered power",
+    "94GHz absorption/emission coefficient",
+    "sample moisture, repeat-level rawtraces and uncertainty",
+    "representativeness for arbitrary garments and angle/path geometries"
+  ],
+  "measurements": [
+    {
+      "sample": "cotton shirt",
+      "thickness_in": 0.012,
+      "thickness_mm": 0.3048,
+      "orientation_relative_to_sample_symmetry": "parallel",
+      "frequency_GHz": 94,
+      "reported_direct_attenuation_dB": 0.2,
+      "derived_direct_power_transmission": 0.954992586021436
+    },
+    {
+      "sample": "cotton shirt",
+      "thickness_in": 0.012,
+      "thickness_mm": 0.3048,
+      "orientation_relative_to_sample_symmetry": "perpendicular",
+      "frequency_GHz": 94,
+      "reported_direct_attenuation_dB": 0.1,
+      "derived_direct_power_transmission": 0.9772372209558107
+    },
+    {
+      "sample": "denim",
+      "thickness_in": 0.025,
+      "thickness_mm": 0.635,
+      "orientation_relative_to_sample_symmetry": "parallel",
+      "frequency_GHz": 94,
+      "reported_direct_attenuation_dB": 0.7,
+      "derived_direct_power_transmission": 0.8511380382023764
+    },
+    {
+      "sample": "denim",
+      "thickness_in": 0.025,
+      "thickness_mm": 0.635,
+      "orientation_relative_to_sample_symmetry": "perpendicular",
+      "frequency_GHz": 94,
+      "reported_direct_attenuation_dB": 0.7,
+      "derived_direct_power_transmission": 0.8511380382023764
+    }
+  ],
+  "used_to_change_Study7": false
+}

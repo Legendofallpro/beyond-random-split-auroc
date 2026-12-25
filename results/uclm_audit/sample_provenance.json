@@ -1,0 +1,30 @@
+[
+  {
+    "path": "results/uclm_samples/handgun_annotation_overlay.png",
+    "source_video": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_T0_V0_PC_1/video.mp4",
+    "decode_index": 64,
+    "annotation_frame_id": 65,
+    "transform": "RGB decode and unchanged publisher xywh overlay; audit banner"
+  },
+  {
+    "path": "results/uclm_samples/person_annotation_overlay.png",
+    "source_video": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_T0_V0_PL_1/video.mp4",
+    "decode_index": 78,
+    "annotation_frame_id": 79,
+    "transform": "RGB decode and unchanged publisher xywh overlay; audit banner"
+  },
+  {
+    "path": "results/uclm_samples/smartphone_annotation_overlay.png",
+    "source_video": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_NM_C_O1_BAP_TX_PC_1/video.mp4",
+    "decode_index": 45,
+    "annotation_frame_id": 46,
+    "transform": "RGB decode and unchanged publisher xywh overlay; audit banner"
+  },
+  {
+    "path": "results/uclm_samples/keys_annotation_overlay.png",
+    "source_video": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_NM_NC_O2_BDP_T0_PC_1/video.mp4",
+    "decode_index": 45,
+    "annotation_frame_id": 46,
+    "transform": "RGB decode and unchanged publisher xywh overlay; audit banner"
+  }
+]

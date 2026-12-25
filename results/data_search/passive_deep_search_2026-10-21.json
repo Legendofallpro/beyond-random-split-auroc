@@ -1,0 +1,221 @@
+{
+  "title": "Deep targeted passive-radiometry and garment evidence search",
+  "date": "2026-10-21",
+  "scope": "Primary-source follow-up for W-band ordinary clothing, covered/exposed radiometry, coupled clothing-body transfer, outdoor 94 GHz backgrounds/calibration, and public numerical files. No contact, accounts, subscriptions, paid resources, simulations, training, raw-person-image downloads, or large downloads were made.",
+  "queries": [
+    {
+      "id": "Q1",
+      "queries": [
+        "94 GHz ordinary fabric reflection transmission cotton textile W band measurement millimeter wave paper",
+        "W band 75 110 GHz cotton denim wool fabric complex permittivity free space reflection transmission measurements",
+        "94 GHz clothing fabric emissivity reflectivity passive radiometry person garment",
+        "94 GHz Dicke radiometer metal objects covered weft fabric Zhang 2008 4735305 full text"
+      ],
+      "route_result": "Found Harmer et al. (2016) dry dressing transmission and tissue radiometry at 95 GHz; Kapilevich et al. (2012) angle-dependent textile transmission at 330 GHz; Harmer et al. W-band transmission-only conference abstract. No verified ordinary-clothing W-band R+T angular/moisture dataset."
+    },
+    {
+      "id": "Q2",
+      "queries": [
+        "Sinclair Anderton Appleby 2001 passive millimeter wave concealed weapon detection full text clothing 60 150 GHz",
+        "Passive millimeter-wave concealed weapon detection Sinclair PDF",
+        "site:qub.ac.uk Passive millimeter-wave concealed weapon detection Appleby",
+        "10.1117/12.417526 pdf accepted manuscript",
+        "Passive millimeter-wave imaging in security scanning Sinclair 2000 DOI full text"
+      ],
+      "route_result": "Publisher/DOI and abstract metadata found for 2000/2001 SPIE papers; no accessible full primary text or numerical supplement verified. Abstract statements retained as leads only."
+    },
+    {
+      "id": "Q3",
+      "queries": [
+        "Owda passive millimeter-wave imaging burns diagnostics under dressing materials 2022 clothing transfer measurements",
+        "On the feasibility of assessing burn wound healing without removal of dressings radiometric millimetre-wave sensing 95 GHz",
+        "95 GHz radiometric dressing material transmissions wet dressing skin brightness Harmer",
+        "site:eprints.chi.ac.uk dressings 95 GHz Harmer data"
+      ],
+      "route_result": "Verified an institutional accepted-version PDF for Harmer et al. (2016), with 95 GHz measured dressing table, radiometric setup/calibration, and tissue/dressing emissivity figures. Also found lower-band active dressing work; not used as passive W-band coefficients."
+    },
+    {
+      "id": "Q4",
+      "queries": [
+        "94 GHz sky brightness temperature measured ground based radiometer zenith angle clear cloudy sky field measurement",
+        "W-band 94 GHz outdoor radiometer sky temperature measurement zenith angle brightness temperature building target",
+        "94 GHz passive radiometer calibrated terrain brightness temperature ground horizon field campaign",
+        "Radiometric Measurements of Powerline Cables at 94 GHz Wikner Pizzillo GovInfo",
+        "Measurement of nadir and near-nadir 94 GHz brightness temperatures tactical-scene clutter types"
+      ],
+      "route_result": "Verified public 21-page ARL-TR-837 GovInfo report with calibration/setup, sky/horizon/background values, and wire-present/background-only scan comparisons. The cited 1999 clutter paper has bibliographic and author-uploaded full-text routes, but no official institutional copy was verified."
+    },
+    {
+      "id": "Q5",
+      "queries": [
+        "site:zenodo.org 94 GHz radiometric concealed object brightness temperature",
+        "site:figshare.com W-band textiles transmission reflection clothing",
+        "site:zenodo.org textiles 330 GHz permittivity denim",
+        "site:datadryad.org 94GHz clothing passive millimeter wave data"
+      ],
+      "route_result": "No direct matching garment or passive concealed-object record found. Search returned unrelated astronomy, channel-measurement, cloud-radar, and other records; these were not treated as leads. No large files were downloaded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1_HARMER_2016",
+      "rank": 1,
+      "title": "On the Feasibility of Assessing Burn Wound Healing without Removal of Dressings Using Radiometric Millimetre-Wave Sensing",
+      "citation": "Harmer, S.W. et al., Progress in Electromagnetics Research M 45 (2016), 173–183; DOI 10.2528/PIERM15110503",
+      "urls": [
+        "https://eprints.chi.ac.uk/id/eprint/4875/",
+        "https://eprints.chi.ac.uk/id/eprint/4875/1/On%20the%20feasibility%20PIER.pdf",
+        "https://www.jpier.org/ac_api/download.php?id=15110503",
+        "https://research.manchester.ac.uk/en/publications/on-the-feasibility-of-assessing-burn-wound-healing-without-remova/"
+      ],
+      "access_level": "Institutional accepted-version PDF and publisher PDF both opened and read; institutional record confirms accepted version and license.",
+      "file": {
+        "format": "PDF",
+        "pages": 11,
+        "size": "223 kB (institutional record)",
+        "license": "Institutional record at https://eprints.chi.ac.uk/id/eprint/4875/ labels accepted PDF: ‘Available under License Creative Commons Attribution.’ No separate raw-data license because no raw archive was located."
+      },
+      "verified_facts": [
+        "Radiometer center frequency 95 GHz, ±1 GHz; stated 0.2 K sensitivity; 1 s integration; 15x20 mm horn aperture.",
+        "Hot carbon-loaded-foam reference: emissivity 0.99, reflection coefficient -20 dB at W-band, ~54 C with ±1.5 K variation; ambient reference approximately 25 C.",
+        "Table 2 dry dressing transmission at W-band: six gauze layers 94.0% / reported 0.26 dB; one, two, three BP cotton-stretch layers 93.8%, 88.9%, 82.5% / 0.28, 0.51, 0.84 dB; two-layer elasticated stocking 88.6% / reported 0.82 dB; Tefla and Biobrane one-layer entries 100% / 0 dB.",
+        "The 88.6% stocking transmission and 0.82 dB table loss conflict: -10 log10(0.886) is approximately 0.526 dB. Preserve the source pair; original measurement is unresolved.",
+        "Dressing-alone measurements placed dry material on the hot reference load. Tissue/dressing experiment used chicken tissue around 37 C, with four gauze layers plus one cotton-stretch layer; human lower-arm baseline involved eight volunteers at four points. Tissue/dressing emissivity/brightness results are figure-level rather than raw data."
+      ],
+      "locator": "Methods §§2–3, PDF pages 2–4; Table 1, printed p.177 / PDF page 5 (zero-index 4); Table 2, printed p.178 / PDF page 6 (zero-index 5); tissue/human results and figures, PDF pages 6–8.",
+      "closes": "Near-95-GHz dry bandage transmission, two-point calibration procedure, and a component demonstration of tissue radiometry through dressing.",
+      "does_not_close": "Ordinary shirt/denim/coat data; wetness/exudate and drape/air-gap response; separately measured bare cloth R/T/A; covered metal object; outdoor incident sky path; matched absent/exposed/covered weapon states; stand-off PSF, motion, scan timestamps, raw voltage files.",
+      "exact_missing_pieces": [
+        "Per-repeat raw calibration and dressing/tissue receiver voltages and uncertainty.",
+        "Independent textile reflection and total-scatter measurement at W-band.",
+        "Clarification of the 88.6%/0.82 dB row.",
+        "Wet/exudate dressing, air gap, oblique angle, and covered-reflector conditions if ever measured."
+      ],
+      "custodian_basis": "The historical Chichester repository record names Stuart Harmer as depositing user and the 2016 paper identifies its corresponding author. A current Kingston University staff profile is a more appropriate present-day institutional route. This establishes a plausible request lead, not proof of raw-data custody. No contact made."
+    },
+    {
+      "id": "S2_WIKNER_PIZZILLO_2001",
+      "rank": 2,
+      "title": "Radiometric Measurements of Powerline Cables at 94 GHz",
+      "citation": "Wikner, D.A. and Pizzillo, T.J., Army Research Laboratory Technical Report ARL-TR-837 (February 2001)",
+      "urls": [
+        "https://www.govinfo.gov/content/pkg/GOVPUB-D101-PURL-gpo2070/pdf/GOVPUB-D101-PURL-gpo2070.pdf",
+        "https://www.govinfo.gov/app/details/GOVPUB-D101-PURL-gpo2070"
+      ],
+      "access_level": "Official GovInfo full PDF opened and read; report explicitly approved for public release, distribution unlimited.",
+      "file": {
+        "format": "PDF",
+        "pages": 21,
+        "size": "Not exposed in inspected GovInfo record",
+        "license": "No separate license statement verified; report states approved for public release, distribution unlimited."
+      },
+      "verified_facts": [
+        "94 GHz Dicke-switched radiometer, 91–97 GHz band, 6 GHz instantaneous bandwidth, vertical polarization, 3-inch horn-fed lens, 2.75 degree 3 dB beamwidth, 30 ms integration, 1 kHz switching, stated 0.2 K sensitivity.",
+        "Calibration used liquid-nitrogen-soaked radar absorber before each measurement; receiver enclosure held at 95 F; stated absolute accuracy approximately ±1 K.",
+        "At ~4 m, each wire scene was raster-scanned; a matched wire-removed background scan followed each; zenith sky brightness was then recorded.",
+        "Table 2 gives sky brightness 33–89 K, background brightness 257–266 K, and maximum processed-profile background-minus-wire contrast 4.3–7.5 K for seven cable sizes; horizon/background angular variation was larger than wire contrast.",
+        "Report describes variably cloudy/cold collection conditions and notes that humid-summer zenith sky may reach 125–175 K; it recommends characterizing horizon brightness during flight."
+      ],
+      "locator": "Title page: PDF p. 1 (zero-index 0), ARL-TR-837 and February 2001. SF 298 report-documentation page: PDF p. 21 (zero-index 20), repeats report number/date and gives the report-period fields. Experiment/setup §2, printed report pp. 2–3 = PDF pp. 8–9 (zero-index 7–8); Table 2, printed report p. 6 = PDF p. 12 (zero-index 11); conclusions, printed report p. 10 = PDF p. 16 (zero-index 15).",
+      "closes": "Calibrated 94 GHz brightness and environmental context, repeated object/background scans, and practical calibration/beam/integration details for a field radiometer.",
+      "does_not_close": "Clothing/body or weapon scenes, garment transfer, complete raw time traces, image PSF at target-relevant 8–25 m, walking subjects, or study-specific aperture/focus/dwell.",
+      "exact_missing_pieces": [
+        "Scan-level digital brightness arrays and radiometer voltage/raw calibration logs.",
+        "Time-stamped sky/horizon measurements linked to each target/background frame and complete weather/ground records.",
+        "A person/garment/metal-object matched sequence."
+      ],
+      "custodian_basis": "Authors and Army Research Laboratory are named in public technical report; NRL was listed in distribution. Public release does not prove source data remain available. No contact made."
+    },
+    {
+      "id": "S3_KAPILEVICH_2012",
+      "rank": 3,
+      "title": "Complex Permittivity Measurements of Textiles and Leather in a Free Space: An Angular-Invariant Approach",
+      "citation": "Kapilevich, B. et al., International Journal of Microwave Science and Technology (2012), article 375601, 7 pages; DOI 10.1155/2012/375601",
+      "urls": [
+        "https://onlinelibrary.wiley.com/doi/10.1155/2012/375601",
+        "https://doi.org/10.1155/2012/375601"
+      ],
+      "access_level": "Open-access primary article HTML opened and read; no separate raw-data archive identified.",
+      "file": {
+        "format": "Article HTML; publisher says 7 pages",
+        "size": "Not identified",
+        "license": "Publisher labels article Open Access; exact reuse license not checked in this pass."
+      },
+      "verified_facts": [
+        "Measurements at 330 GHz with matched THz power meter; empty path was calibration and textile sample power was then measured versus angle.",
+        "Textile samples include denim 0.8 mm / 77% power transmission at normal incidence; wool scarf 1.6 mm / 35%; stockinet 0.65 mm / 67%; satin 0.2 mm / 91%; eight textile samples total, some sample identities not named in table.",
+        "Angle-selected transmission data used θ1=0 and θ2=5–50 degrees; complex permittivity was reconstructed from transmission through a slab model, not independently measured reflected power.",
+        "The paper estimates critical angles of about 25 degrees for leather and 30 degrees for one textile at 330 GHz, with critical roughness about 0.15 mm at 330 GHz."
+      ],
+      "locator": "Experiment §3 and sample tables 1–2; results/tables 3–6; angular-invariant-limit discussion §§4–5.",
+      "closes": "Provides public numerical textile/wool transmission and angle-derived material-property tables; demonstrates that textile roughness/scattering can undermine slab inference at oblique incidence.",
+      "does_not_close": "94 GHz, independent reflection/total-scatter/absorption, wetness, layers/drape, outdoor radiometry, or concealed-object scenes.",
+      "exact_missing_pieces": [
+        "Full raw angular power readings and data uncertainties by sample.",
+        "Exact identities/material construction of unnamed textile samples.",
+        "Independent reflection and total-power scattering measurements."
+      ],
+      "custodian_basis": "Article identifies Ariel University-affiliated authors; no raw-data repository or current data custodian independently established. No contact made."
+    },
+    {
+      "id": "S4_SINCLAIR_2001_ABSTRACT_ONLY",
+      "rank": 4,
+      "title": "Passive millimeter-wave concealed weapon detection",
+      "citation": "Sinclair, G.N., Anderton, R.N., and Appleby, R., SPIE (2001), DOI 10.1117/12.417526; related 2000 paper DOI 10.1117/12.391838",
+      "urls": [
+        "https://doi.org/10.1117/12.417526",
+        "https://www.researchgate.net/publication/241222616_Passive_millimeter-wave_concealed_weapon_detection",
+        "https://doi.org/10.1117/12.391838",
+        "https://www.researchgate.net/publication/252583332_titlePassive_millimeter-wave_imaging_in_security_scanningtitle",
+        "https://science.gov/topicpages/p/passive%2Bradiation%2Bdetection"
+      ],
+      "access_level": "Abstract/bibliographic metadata only in this pass; no full primary paper or data supplement accessible via checked routes.",
+      "file": {
+        "format": "No accessible primary fulltext file verified",
+        "size": "Unknown",
+        "license": "Unknown"
+      },
+      "verified_facts": [
+        "Abstract metadata states clothing reflectivity/transmission examples and reports cotton T-shirt transmission typically 95%, leather jacket up to 85% at lower frequencies, broadly constant transmission 60–150 GHz for some materials, and a model with up to 200 K outdoor covered-metal contrast.",
+        "Related 2000 abstract says clothing, skin, and materials worn under clothing spectra from 60–500 GHz and imagery from DERA/MITRE 94 GHz imager."
+      ],
+      "locator": "Abstract records only; full-text figure/table locator unavailable.",
+      "closes": "Identifies primary historical covered-object clothing spectra and a physical contrast model worth requesting.",
+      "does_not_close": "No verifyable sample/angle/polarization/calibration data, no numerical curve, no raw file, no repeat/calibration/PSF/timing package.",
+      "exact_missing_pieces": [
+        "Full paper text and original clothing R/T plots/tables.",
+        "Measurement conditions, exact sample identities, power/reference conventions and uncertainty.",
+        "Model input values and derivation for the reported outdoor contrast."
+      ],
+      "custodian_basis": "Primary authors are identified in article metadata. No current custody or permission established; no contact made."
+    }
+  ],
+  "routes_exhausted_or_deferred": [
+    {
+      "route": "W-band ordinary clothing R/T with angle, polarization and moisture",
+      "checked": "Exact searches for cotton/denim/wool/coats, W-band, 75–110 GHz, free-space reflection/transmission, and repository terms; inspected Harmer 2016 and Kapilevich 2012 primaries.",
+      "result": "Found dry bandage transmittance at 95 GHz, W-band transmission-only conference material, and 330 GHz angle-resolved transmission. No ordinary-shirt/denim/coat W-band full R+T angular/moisture file or measurement table verified."
+    },
+    {
+      "route": "2001 covered-weapon clothing spectral curves",
+      "checked": "DOI and publisher paths, ResearchGate listing, Science.gov/ADS abstract route, related 2000 paper record.",
+      "result": "Abstract-only statements found; full primary text and supplementary curves inaccessible through these routes."
+    },
+    {
+      "route": "Public repositories",
+      "checked": "Zenodo, Figshare, Dryad exact domain queries for 94 GHz radiometry, W-band textile R/T, and 330 GHz textile data.",
+      "result": "No direct matching record surfaced. Results were unrelated remote-sensing, cloud, astronomy, and wireless-channel records; no claim of exhaustive absence."
+    },
+    {
+      "route": "1999 Wikner/Pizzillo tactical-clutter article",
+      "checked": "DOI/title and author-uploaded ResearchGate route.",
+      "result": "Bibliographic metadata and an author-uploaded full-text route surfaced, but no official repository copy independently verified. The 2001 ARL/GovInfo report is the ready public environmental measurement source."
+    }
+  ],
+  "interpretation_guardrails": [
+    "Transmission loss is not absorption: any missing received power may be reflected, scattered outside the receiver cone, absorbed, or mismatched.",
+    "A physical temperature is not generally scene brightness temperature; the source papers model emission, reflection, transmission, receiver noise and reference geometry separately.",
+    "The published Harmer elasticated-stocking transmission/loss inconsistency is preserved, not repaired.",
+    "The original Study 7 outcomes remain unchanged simulation outcomes; this search did not create a corrected performance estimate."
+  ]
+}

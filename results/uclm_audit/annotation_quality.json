@@ -1,0 +1,1438 @@
+{
+  "schema": "uclm_position_xywh",
+  "aggregate_issues": {},
+  "recordings": [
+    {
+      "annotation_frames": 129,
+      "annotation_instances": 144,
+      "categories": {
+        "1": "Handgun",
+        "2": "Person"
+      },
+      "class_instances": {
+        "Handgun": 58,
+        "Person": 86
+      },
+      "empty_annotation_frames": 43,
+      "frames_with_handgun": 58,
+      "max_boxes_per_frame": 2,
+      "issue_counts": {},
+      "issue_examples": [],
+      "recording_id": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_T0_V0_PC_1",
+      "decoded_frames": 129,
+      "frame_count_matches": true,
+      "dimension_mismatches": 0,
+      "timestamp_max_abs_difference_s": 0.16000000000000014,
+      "timestamp_min_signed_annotation_minus_decode_s": 0.15999999999999925,
+      "timestamp_max_signed_annotation_minus_decode_s": 0.16000000000000014
+    },
+    {
+      "annotation_frames": 156,
+      "annotation_instances": 159,
+      "categories": {
+        "1": "Handgun",
+        "2": "Person"
+      },
+      "class_instances": {
+        "Handgun": 65,
+        "Person": 94
+      },
+      "empty_annotation_frames": 62,
+      "frames_with_handgun": 65,
+      "max_boxes_per_frame": 2,
+      "issue_counts": {},
+      "issue_examples": [],
+      "recording_id": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_T0_V0_PL_1",
+      "decoded_frames": 156,
+      "frame_count_matches": true,
+      "dimension_mismatches": 0,
+      "timestamp_max_abs_difference_s": 0.0,
+      "timestamp_min_signed_annotation_minus_decode_s": 0.0,
+      "timestamp_max_signed_annotation_minus_decode_s": 0.0
+    },
+    {
+      "annotation_frames": 88,
+      "annotation_instances": 55,
+      "categories": {
+        "1": "Handgun",
+        "2": "Person"
+      },
+      "class_instances": {
+        "Handgun": 23,
+        "Person": 32
+      },
+      "empty_annotation_frames": 56,
+      "frames_with_handgun": 23,
+      "max_boxes_per_frame": 2,
+      "issue_counts": {},
+      "issue_examples": [],
+      "recording_id": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_T0_VX_PC_2",
+      "decoded_frames": 88,
+      "frame_count_matches": true,
+      "dimension_mismatches": 0,
+      "timestamp_max_abs_difference_s": 0.0,
+      "timestamp_min_signed_annotation_minus_decode_s": 0.0,
+      "timestamp_max_signed_annotation_minus_decode_s": 0.0
+    },
+    {
+      "annotation_frames": 100,
+      "annotation_instances": 62,
+      "categories": {
+        "1": "Handgun",
+        "2": "Person"
+      },
+      "class_instances": {
+        "Handgun": 26,
+        "Person": 36
+      },
+      "empty_annotation_frames": 64,
+      "frames_with_handgun": 26,
+      "max_boxes_per_frame": 2,
+      "issue_counts": {},
+      "issue_examples": [],
+      "recording_id": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_T0_VX_PL_2",
+      "decoded_frames": 100,
+      "frame_count_matches": true,
+      "dimension_mismatches": 0,
+      "timestamp_max_abs_difference_s": 0.0,
+      "timestamp_min_signed_annotation_minus_decode_s": 0.0,
+      "timestamp_max_signed_annotation_minus_decode_s": 0.0
+    },
+    {
+      "annotation_frames": 173,
+      "annotation_instances": 127,
+      "categories": {
+        "1": "Handgun",
+        "2": "Person"
+      },
+      "class_instances": {
+        "Handgun": 49,
+        "Person": 78
+      },
+      "empty_annotation_frames": 95,
+      "frames_with_handgun": 49,
+      "max_boxes_per_frame": 2,
+      "issue_counts": {},
+      "issue_examples": [],
+      "recording_id": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_TX_V0_PC_2",
+      "decoded_frames": 173,
+      "frame_count_matches": true,
+      "dimension_mismatches": 0,
+      "timestamp_max_abs_difference_s": 0.0,
+      "timestamp_min_signed_annotation_minus_decode_s": 0.0,
+      "timestamp_max_signed_annotation_minus_decode_s": 0.0
+    },
+    {
+      "annotation_frames": 138,
+      "annotation_instances": 144,
+      "categories": {
+        "1": "Handgun",
+        "2": "Person"
+      },
+      "class_instances": {
+        "Handgun": 59,
+        "Person": 85
+      },
+      "empty_annotation_frames": 53,
+      "frames_with_handgun": 59,
+      "max_boxes_per_frame": 2,
+      "issue_counts": {},
+      "issue_examples": [],
+      "recording_id": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_TX_V0_PL_1",
+      "decoded_frames": 138,
+      "frame_count_matches": true,
+      "dimension_mismatches": 0,
+      "timestamp_max_abs_difference_s": 0.0,
+      "timestamp_min_signed_annotation_minus_decode_s": 0.0,
+      "timestamp_max_signed_annotation_minus_decode_s": 0.0
+    },
+    {
+      "annotation_frames": 125,
+      "annotation_instances": 61,
+      "categories": {
+        "1": "Handgun",
+        "2": "Person"
+      },
+      "class_instances": {
+        "Handgun": 21,
+        "Person": 40
+      },
+      "empty_annotation_frames": 85,
+      "frames_with_handgun": 21,
+      "max_boxes_per_frame": 2,
+      "issue_counts": {},
+      "issue_examples": [],
+      "recording_id": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_TX_VX_PC_2",
+      "decoded_frames": 125,
+      "frame_count_matches": true,
+      "dimension_mismatches": 0,
+      "timestamp_max_abs_difference_s": 0.0,
+      "timestamp_min_signed_annotation_minus_decode_s": 0.0,
+      "timestamp_max_signed_annotation_minus_decode_s": 0.0
+    },
+    {
+      "annotation_frames": 118,
+      "annotation_instances": 81,
+      "categories": {
+        "1": "Handgun",
+        "2": "Person"
+      },
+      "class_instances": {
+        "Handgun": 32,
+        "Person": 49
+      },
+      "empty_annotation_frames": 69,
+      "frames_with_handgun": 32,
+      "max_boxes_per_frame": 2,
+      "issue_counts": {},
+      "issue_examples": [],
+      "recording_id": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_TX_VX_PL_1",
+      "decoded_frames": 118,
+      "frame_count_matches": true,
+      "dimension_mismatches": 0,
+      "timestamp_max_abs_difference_s": 0.0,
+      "timestamp_min_signed_annotation_minus_decode_s": 0.0,
+      "timestamp_max_signed_annotation_minus_decode_s": 0.0
+    },
+    {
+      "annotation_frames": 129,
+      "annotation_instances": 258,
+      "categories": {
+        "1": "Handgun",
+        "2": "Person"
+      },
+      "class_instances": {
+        "Handgun": 129,
+        "Person": 129
+      },
+      "empty_annotation_frames": 0,
+      "frames_with_handgun": 129,
+      "max_boxes_per_frame": 2,
+      "issue_counts": {},
+      "issue_examples": [],
+      "recording_id": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_NM_C_AP_TX_PC_1",
+      "decoded_frames": 129,
+      "frame_count_matches": true,
+      "dimension_mismatches": 0,
+      "timestamp_max_abs_difference_s": 0.0,
+      "timestamp_min_signed_annotation_minus_decode_s": 0.0,
+      "timestamp_max_signed_annotation_minus_decode_s": 0.0
+    },
+    {
+      "annotation_frames": 112,
+      "annotation_instances": 224,
+      "categories": {
+        "1": "Handgun",
+        "2": "Person"
+      },
+      "class_instances": {
+        "Handgun": 112,
+        "Person": 112
+      },
+      "empty_annotation_frames": 0,
+      "frames_with_handgun": 112,
+      "max_boxes_per_frame": 2,
+      "issue_counts": {},
+      "issue_examples": [],
+      "recording_id": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_NM_C_AP_TX_PC_3",
+      "decoded_frames": 112,
+      "frame_count_matches": true,
+      "dimension_mismatches": 0,
+      "timestamp_max_abs_difference_s": 0.0,
+      "timestamp_min_signed_annotation_minus_decode_s": 0.0,
+      "timestamp_max_signed_annotation_minus_decode_s": 0.0
+    },
+    {
+      "annotation_frames": 92,
+      "annotation_instances": 184,
+      "categories": {
+        "1": "Handgun",
+        "2": "Person"
+      },
+      "class_instances": {
+        "Handgun": 92,
+        "Person": 92
+      },
+      "empty_annotation_frames": 0,
+      "frames_with_handgun": 92,
+      "max_boxes_per_frame": 2,
+      "issue_counts": {},
+      "issue_examples": [],
+      "recording_id": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_NM_C_AP_TX_PL_1",
+      "decoded_frames": 92,
+      "frame_count_matches": true,
+      "dimension_mismatches": 0,
+      "timestamp_max_abs_difference_s": 7.05992804217459e-08,
+      "timestamp_min_signed_annotation_minus_decode_s": -7.05992804217459e-08,
+      "timestamp_max_signed_annotation_minus_decode_s": 0.0
+    },
+    {
+      "annotation_frames": 110,
+      "annotation_instances": 220,
+      "categories": {
+        "1": "Handgun",
+        "2": "Person"
+      },
+      "class_instances": {
+        "Handgun": 110,
+        "Person": 110
+      },
+      "empty_annotation_frames": 0,
+      "frames_with_handgun": 110,
+      "max_boxes_per_frame": 2,
+      "issue_counts": {},
+      "issue_examples": [],
+      "recording_id": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_NM_C_AP_TX_PL_2",
+      "decoded_frames": 110,
+      "frame_count_matches": true,
+      "dimension_mismatches": 0,
+      "timestamp_max_abs_difference_s": 0.0,
+      "timestamp_min_signed_annotation_minus_decode_s": 0.0,
+      "timestamp_max_signed_annotation_minus_decode_s": 0.0
+    },
+    {
+      "annotation_frames": 105,
+      "annotation_instances": 210,
+      "categories": {
+        "1": "Handgun",
+        "2": "Person"
+      },
+      "class_instances": {
+        "Handgun": 105,
+        "Person": 105
+      },
+      "empty_annotation_frames": 0,
+      "frames_with_handgun": 105,
+      "max_boxes_per_frame": 2,
+      "issue_counts": {},
+      "issue_examples": [],
+      "recording_id": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_NM_C_BDP_T0_PC_1",
+      "decoded_frames": 105,
+      "frame_count_matches": true,
+      "dimension_mismatches": 0,
+      "timestamp_max_abs_difference_s": 0.0,
+      "timestamp_min_signed_annotation_minus_decode_s": 0.0,
+      "timestamp_max_signed_annotation_minus_decode_s": 0.0
+    },
+    {
+      "annotation_frames": 110,
+      "annotation_instances": 220,
+      "categories": {
+        "1": "Handgun",
+        "2": "Person"
+      },
+      "class_instances": {
+        "Handgun": 110,
+        "Person": 110
+      },
+      "empty_annotation_frames": 0,
+      "frames_with_handgun": 110,
+      "max_boxes_per_frame": 2,
+      "issue_counts": {},
+      "issue_examples": [],
+      "recording_id": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_NM_C_BDP_T0_PC_2",
+      "decoded_frames": 110,
+      "frame_count_matches": true,
+      "dimension_mismatches": 0,
+      "timestamp_max_abs_difference_s": 0.0,
+      "timestamp_min_signed_annotation_minus_decode_s": 0.0,
+      "timestamp_max_signed_annotation_minus_decode_s": 0.0
+    },
+    {
+      "annotation_frames": 86,
+      "annotation_instances": 172,
+      "categories": {
+        "1": "Handgun",
+        "2": "Person"
+      },
+      "class_instances": {
+        "Handgun": 86,
+        "Person": 86
+      },
+      "empty_annotation_frames": 0,
+      "frames_with_handgun": 86,
+      "max_boxes_per_frame": 2,
+      "issue_counts": {},
+      "issue_examples": [],
+      "recording_id": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_NM_C_BDP_T0_PL_1",
+      "decoded_frames": 86,
+      "frame_count_matches": true,
+      "dimension_mismatches": 0,
+      "timestamp_max_abs_difference_s": 0.0,
+      "timestamp_min_signed_annotation_minus_decode_s": 0.0,
+      "timestamp_max_signed_annotation_minus_decode_s": 0.0
+    },
+    {
+      "annotation_frames": 153,
+      "annotation_instances": 306,
+      "categories": {
+        "1": "Handgun",
+        "2": "Person"
+      },
+      "class_instances": {
+        "Handgun": 153,
+        "Person": 153
+      },
+      "empty_annotation_frames": 0,
+      "frames_with_handgun": 153,
+      "max_boxes_per_frame": 2,
+      "issue_counts": {},
+      "issue_examples": [],
+      "recording_id": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_NM_C_BDP_T0_PL_3",
+      "decoded_frames": 153,
+      "frame_count_matches": true,
+      "dimension_mismatches": 0,
+      "timestamp_max_abs_difference_s": 0.0,
+      "timestamp_min_signed_annotation_minus_decode_s": 0.0,
+      "timestamp_max_signed_annotation_minus_decode_s": 0.0
+    },
+    {
+      "annotation_frames": 113,
+      "annotation_instances": 226,
+      "categories": {
+        "1": "Handgun",
+        "2": "Person"
+      },
+      "class_instances": {
+        "Handgun": 113,
+        "Person": 113
+      },
+      "empty_annotation_frames": 0,
+      "frames_with_handgun": 113,
+      "max_boxes_per_frame": 2,
+      "issue_counts": {},
+      "issue_examples": [],
+      "recording_id": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_NM_C_DP_T0_PC_1",
+      "decoded_frames": 113,
+      "frame_count_matches": true,
+      "dimension_mismatches": 0,
+      "timestamp_max_abs_difference_s": 0.0,
+      "timestamp_min_signed_annotation_minus_decode_s": 0.0,
+      "timestamp_max_signed_annotation_minus_decode_s": 0.0
+    },
+    {
+      "annotation_frames": 96,
+      "annotation_instances": 192,
+      "categories": {
+        "1": "Handgun",
+        "2": "Person"
+      },
+      "class_instances": {
+        "Handgun": 96,
+        "Person": 96
+      },
+      "empty_annotation_frames": 0,
+      "frames_with_handgun": 96,
+      "max_boxes_per_frame": 2,
+      "issue_counts": {},
+      "issue_examples": [],
+      "recording_id": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_NM_C_DP_T0_PC_3",
+      "decoded_frames": 96,
+      "frame_count_matches": true,
+      "dimension_mismatches": 0,
+      "timestamp_max_abs_difference_s": 0.0,
+      "timestamp_min_signed_annotation_minus_decode_s": 0.0,
+      "timestamp_max_signed_annotation_minus_decode_s": 0.0
+    },
+    {
+      "annotation_frames": 98,
+      "annotation_instances": 196,
+      "categories": {
+        "1": "Handgun",
+        "2": "Person"
+      },
+      "class_instances": {
+        "Handgun": 98,
+        "Person": 98
+      },
+      "empty_annotation_frames": 0,
+      "frames_with_handgun": 98,
+      "max_boxes_per_frame": 2,
+      "issue_counts": {},
+      "issue_examples": [],
+      "recording_id": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_NM_C_DP_T0_PL_1",
+      "decoded_frames": 98,
+      "frame_count_matches": true,
+      "dimension_mismatches": 0,
+      "timestamp_max_abs_difference_s": 0.0,
+      "timestamp_min_signed_annotation_minus_decode_s": 0.0,
+      "timestamp_max_signed_annotation_minus_decode_s": 0.0
+    },
+    {
+      "annotation_frames": 114,
+      "annotation_instances": 228,
+      "categories": {
+        "1": "Handgun",
+        "2": "Person"
+      },
+      "class_instances": {
+        "Handgun": 114,
+        "Person": 114
+      },
+      "empty_annotation_frames": 0,
+      "frames_with_handgun": 114,
+      "max_boxes_per_frame": 2,
+      "issue_counts": {},
+      "issue_examples": [],
+      "recording_id": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_NM_C_DP_T0_PL_3",
+      "decoded_frames": 114,
+      "frame_count_matches": true,
+      "dimension_mismatches": 0,
+      "timestamp_max_abs_difference_s": 0.0,
+      "timestamp_min_signed_annotation_minus_decode_s": 0.0,
+      "timestamp_max_signed_annotation_minus_decode_s": 0.0
+    },
+    {
+      "annotation_frames": 110,
+      "annotation_instances": 220,
+      "categories": {
+        "1": "Handgun",
+        "2": "Person"
+      },
+      "class_instances": {
+        "Handgun": 110,
+        "Person": 110
+      },
+      "empty_annotation_frames": 0,
+      "frames_with_handgun": 110,
+      "max_boxes_per_frame": 2,
+      "issue_counts": {},
+      "issue_examples": [],
+      "recording_id": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_NM_NC_BDP_T0_PC_2",
+      "decoded_frames": 110,
+      "frame_count_matches": true,
+      "dimension_mismatches": 0,
+      "timestamp_max_abs_difference_s": 0.0,
+      "timestamp_min_signed_annotation_minus_decode_s": 0.0,
+      "timestamp_max_signed_annotation_minus_decode_s": 0.0
+    },
+    {
+      "annotation_frames": 96,
+      "annotation_instances": 192,
+      "categories": {
+        "1": "Handgun",
+        "2": "Person"
+      },
+      "class_instances": {
+        "Handgun": 96,
+        "Person": 96
+      },
+      "empty_annotation_frames": 0,
+      "frames_with_handgun": 96,
+      "max_boxes_per_frame": 2,
+      "issue_counts": {},
+      "issue_examples": [],
+      "recording_id": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_NM_NC_BDP_T0_PC_3",
+      "decoded_frames": 96,
+      "frame_count_matches": true,
+      "dimension_mismatches": 0,
+      "timestamp_max_abs_difference_s": 0.0,
+      "timestamp_min_signed_annotation_minus_decode_s": 0.0,
+      "timestamp_max_signed_annotation_minus_decode_s": 0.0
+    },
+    {
+      "annotation_frames": 153,
+      "annotation_instances": 306,
+      "categories": {
+        "1": "Handgun",
+        "2": "Person"
+      },
+      "class_instances": {
+        "Handgun": 153,
+        "Person": 153
+      },
+      "empty_annotation_frames": 0,
+      "frames_with_handgun": 153,
+      "max_boxes_per_frame": 2,
+      "issue_counts": {},
+      "issue_examples": [],
+      "recording_id": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_NM_NC_BDP_T0_PC_5",
+      "decoded_frames": 153,
+      "frame_count_matches": true,
+      "dimension_mismatches": 0,
+      "timestamp_max_abs_difference_s": 9.794476873992153e-08,
+      "timestamp_min_signed_annotation_minus_decode_s": -9.794476873992153e-08,
+      "timestamp_max_signed_annotation_minus_decode_s": 0.0
+    },
+    {
+      "annotation_frames": 157,
+      "annotation_instances": 314,
+      "categories": {
+        "1": "Handgun",
+        "2": "Person"
+      },
+      "class_instances": {
+        "Handgun": 157,
+        "Person": 157
+      },
+      "empty_annotation_frames": 0,
+      "frames_with_handgun": 157,
+      "max_boxes_per_frame": 2,
+      "issue_counts": {},
+      "issue_examples": [],
+      "recording_id": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_NM_NC_BDP_T0_PL_1",
+      "decoded_frames": 157,
+      "frame_count_matches": true,
+      "dimension_mismatches": 0,
+      "timestamp_max_abs_difference_s": 0.0,
+      "timestamp_min_signed_annotation_minus_decode_s": 0.0,
+      "timestamp_max_signed_annotation_minus_decode_s": 0.0
+    },
+    {
+      "annotation_frames": 146,
+      "annotation_instances": 292,
+      "categories": {
+        "1": "Handgun",
+        "2": "Person"
+      },
+      "class_instances": {
+        "Handgun": 146,
+        "Person": 146
+      },
+      "empty_annotation_frames": 0,
+      "frames_with_handgun": 146,
+      "max_boxes_per_frame": 2,
+      "issue_counts": {},
+      "issue_examples": [],
+      "recording_id": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_NM_NC_BDP_T0_PL_2",
+      "decoded_frames": 146,
+      "frame_count_matches": true,
+      "dimension_mismatches": 0,
+      "timestamp_max_abs_difference_s": 0.0,
+      "timestamp_min_signed_annotation_minus_decode_s": 0.0,
+      "timestamp_max_signed_annotation_minus_decode_s": 0.0
+    },
+    {
+      "annotation_frames": 196,
+      "annotation_instances": 392,
+      "categories": {
+        "1": "Handgun",
+        "2": "Person"
+      },
+      "class_instances": {
+        "Handgun": 196,
+        "Person": 196
+      },
+      "empty_annotation_frames": 0,
+      "frames_with_handgun": 196,
+      "max_boxes_per_frame": 2,
+      "issue_counts": {},
+      "issue_examples": [],
+      "recording_id": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_NM_NC_BDP_T0_PL_3",
+      "decoded_frames": 196,
+      "frame_count_matches": true,
+      "dimension_mismatches": 0,
+      "timestamp_max_abs_difference_s": 0.0,
+      "timestamp_min_signed_annotation_minus_decode_s": 0.0,
+      "timestamp_max_signed_annotation_minus_decode_s": 0.0
+    },
+    {
+      "annotation_frames": 148,
+      "annotation_instances": 296,
+      "categories": {
+        "1": "Handgun",
+        "2": "Person"
+      },
+      "class_instances": {
+        "Handgun": 148,
+        "Person": 148
+      },
+      "empty_annotation_frames": 0,
+      "frames_with_handgun": 148,
+      "max_boxes_per_frame": 2,
+      "issue_counts": {},
+      "issue_examples": [],
+      "recording_id": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_NM_NC_BDP_TX_PC_2",
+      "decoded_frames": 148,
+      "frame_count_matches": true,
+      "dimension_mismatches": 0,
+      "timestamp_max_abs_difference_s": 0.0,
+      "timestamp_min_signed_annotation_minus_decode_s": 0.0,
+      "timestamp_max_signed_annotation_minus_decode_s": 0.0
+    },
+    {
+      "annotation_frames": 109,
+      "annotation_instances": 218,
+      "categories": {
+        "1": "Handgun",
+        "2": "Person"
+      },
+      "class_instances": {
+        "Handgun": 109,
+        "Person": 109
+      },
+      "empty_annotation_frames": 0,
+      "frames_with_handgun": 109,
+      "max_boxes_per_frame": 2,
+      "issue_counts": {},
+      "issue_examples": [],
+      "recording_id": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_NM_NC_BDP_TX_PC_4",
+      "decoded_frames": 109,
+      "frame_count_matches": true,
+      "dimension_mismatches": 0,
+      "timestamp_max_abs_difference_s": 0.0,
+      "timestamp_min_signed_annotation_minus_decode_s": 0.0,
+      "timestamp_max_signed_annotation_minus_decode_s": 0.0
+    },
+    {
+      "annotation_frames": 112,
+      "annotation_instances": 224,
+      "categories": {
+        "1": "Handgun",
+        "2": "Person"
+      },
+      "class_instances": {
+        "Handgun": 112,
+        "Person": 112
+      },
+      "empty_annotation_frames": 0,
+      "frames_with_handgun": 112,
+      "max_boxes_per_frame": 2,
+      "issue_counts": {},
+      "issue_examples": [],
+      "recording_id": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_NM_NC_BDP_TX_PC_6",
+      "decoded_frames": 112,
+      "frame_count_matches": true,
+      "dimension_mismatches": 0,
+      "timestamp_max_abs_difference_s": 0.0,
+      "timestamp_min_signed_annotation_minus_decode_s": 0.0,
+      "timestamp_max_signed_annotation_minus_decode_s": 0.0
+    },
+    {
+      "annotation_frames": 194,
+      "annotation_instances": 388,
+      "categories": {
+        "1": "Handgun",
+        "2": "Person"
+      },
+      "class_instances": {
+        "Handgun": 194,
+        "Person": 194
+      },
+      "empty_annotation_frames": 0,
+      "frames_with_handgun": 194,
+      "max_boxes_per_frame": 2,
+      "issue_counts": {},
+      "issue_examples": [],
+      "recording_id": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_NM_NC_BDP_TX_PL_1",
+      "decoded_frames": 194,
+      "frame_count_matches": true,
+      "dimension_mismatches": 0,
+      "timestamp_max_abs_difference_s": 0.0,
+      "timestamp_min_signed_annotation_minus_decode_s": 0.0,
+      "timestamp_max_signed_annotation_minus_decode_s": 0.0
+    },
+    {
+      "annotation_frames": 241,
+      "annotation_instances": 482,
+      "categories": {
+        "1": "Handgun",
+        "2": "Person"
+      },
+      "class_instances": {
+        "Handgun": 241,
+        "Person": 241
+      },
+      "empty_annotation_frames": 0,
+      "frames_with_handgun": 241,
+      "max_boxes_per_frame": 2,
+      "issue_counts": {},
+      "issue_examples": [],
+      "recording_id": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_NM_NC_BDP_TX_PL_2",
+      "decoded_frames": 241,
+      "frame_count_matches": true,
+      "dimension_mismatches": 0,
+      "timestamp_max_abs_difference_s": 0.0,
+      "timestamp_min_signed_annotation_minus_decode_s": 0.0,
+      "timestamp_max_signed_annotation_minus_decode_s": 0.0
+    },
+    {
+      "annotation_frames": 83,
+      "annotation_instances": 166,
+      "categories": {
+        "1": "Handgun",
+        "2": "Person"
+      },
+      "class_instances": {
+        "Handgun": 83,
+        "Person": 83
+      },
+      "empty_annotation_frames": 0,
+      "frames_with_handgun": 83,
+      "max_boxes_per_frame": 2,
+      "issue_counts": {},
+      "issue_examples": [],
+      "recording_id": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_NM_NC_BDP_TX_PL_4",
+      "decoded_frames": 83,
+      "frame_count_matches": true,
+      "dimension_mismatches": 0,
+      "timestamp_max_abs_difference_s": 0.0,
+      "timestamp_min_signed_annotation_minus_decode_s": 0.0,
+      "timestamp_max_signed_annotation_minus_decode_s": 0.0
+    },
+    {
+      "annotation_frames": 110,
+      "annotation_instances": 62,
+      "categories": {
+        "1": "Person"
+      },
+      "class_instances": {
+        "Person": 62
+      },
+      "empty_annotation_frames": 48,
+      "frames_with_handgun": 0,
+      "max_boxes_per_frame": 1,
+      "issue_counts": {},
+      "issue_examples": [],
+      "recording_id": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_M_NC_O_V0_PC_1",
+      "decoded_frames": 110,
+      "frame_count_matches": true,
+      "dimension_mismatches": 0,
+      "timestamp_max_abs_difference_s": 0.16000000000000014,
+      "timestamp_min_signed_annotation_minus_decode_s": 0.15999999999999925,
+      "timestamp_max_signed_annotation_minus_decode_s": 0.16000000000000014
+    },
+    {
+      "annotation_frames": 126,
+      "annotation_instances": 54,
+      "categories": {
+        "1": "Person"
+      },
+      "class_instances": {
+        "Person": 54
+      },
+      "empty_annotation_frames": 72,
+      "frames_with_handgun": 0,
+      "max_boxes_per_frame": 1,
+      "issue_counts": {},
+      "issue_examples": [],
+      "recording_id": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_M_NC_O_V0_PL_2",
+      "decoded_frames": 126,
+      "frame_count_matches": true,
+      "dimension_mismatches": 0,
+      "timestamp_max_abs_difference_s": 0.0,
+      "timestamp_min_signed_annotation_minus_decode_s": 0.0,
+      "timestamp_max_signed_annotation_minus_decode_s": 0.0
+    },
+    {
+      "annotation_frames": 91,
+      "annotation_instances": 29,
+      "categories": {
+        "1": "Person"
+      },
+      "class_instances": {
+        "Person": 29
+      },
+      "empty_annotation_frames": 62,
+      "frames_with_handgun": 0,
+      "max_boxes_per_frame": 1,
+      "issue_counts": {},
+      "issue_examples": [],
+      "recording_id": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_M_NC_O_VX_PC_1",
+      "decoded_frames": 91,
+      "frame_count_matches": true,
+      "dimension_mismatches": 0,
+      "timestamp_max_abs_difference_s": 0.0,
+      "timestamp_min_signed_annotation_minus_decode_s": 0.0,
+      "timestamp_max_signed_annotation_minus_decode_s": 0.0
+    },
+    {
+      "annotation_frames": 105,
+      "annotation_instances": 32,
+      "categories": {
+        "1": "Person"
+      },
+      "class_instances": {
+        "Person": 32
+      },
+      "empty_annotation_frames": 73,
+      "frames_with_handgun": 0,
+      "max_boxes_per_frame": 1,
+      "issue_counts": {},
+      "issue_examples": [],
+      "recording_id": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_M_NC_O_VX_PL_2",
+      "decoded_frames": 105,
+      "frame_count_matches": true,
+      "dimension_mismatches": 0,
+      "timestamp_max_abs_difference_s": 0.0,
+      "timestamp_min_signed_annotation_minus_decode_s": 0.0,
+      "timestamp_max_signed_annotation_minus_decode_s": 0.0
+    },
+    {
+      "annotation_frames": 91,
+      "annotation_instances": 182,
+      "categories": {
+        "1": "Smartphone",
+        "2": "Person"
+      },
+      "class_instances": {
+        "Smartphone": 91,
+        "Person": 91
+      },
+      "empty_annotation_frames": 0,
+      "frames_with_handgun": 0,
+      "max_boxes_per_frame": 2,
+      "issue_counts": {},
+      "issue_examples": [],
+      "recording_id": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_NM_C_O1_BAP_TX_PC_1",
+      "decoded_frames": 91,
+      "frame_count_matches": true,
+      "dimension_mismatches": 0,
+      "timestamp_max_abs_difference_s": 0.0,
+      "timestamp_min_signed_annotation_minus_decode_s": 0.0,
+      "timestamp_max_signed_annotation_minus_decode_s": 0.0
+    },
+    {
+      "annotation_frames": 85,
+      "annotation_instances": 170,
+      "categories": {
+        "1": "Smartphone",
+        "2": "Person"
+      },
+      "class_instances": {
+        "Smartphone": 85,
+        "Person": 85
+      },
+      "empty_annotation_frames": 0,
+      "frames_with_handgun": 0,
+      "max_boxes_per_frame": 2,
+      "issue_counts": {},
+      "issue_examples": [],
+      "recording_id": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_NM_C_O1_BAP_TX_PC_2",
+      "decoded_frames": 85,
+      "frame_count_matches": true,
+      "dimension_mismatches": 0,
+      "timestamp_max_abs_difference_s": 0.0,
+      "timestamp_min_signed_annotation_minus_decode_s": 0.0,
+      "timestamp_max_signed_annotation_minus_decode_s": 0.0
+    },
+    {
+      "annotation_frames": 117,
+      "annotation_instances": 234,
+      "categories": {
+        "1": "Smartphone",
+        "2": "Person"
+      },
+      "class_instances": {
+        "Smartphone": 117,
+        "Person": 117
+      },
+      "empty_annotation_frames": 0,
+      "frames_with_handgun": 0,
+      "max_boxes_per_frame": 2,
+      "issue_counts": {},
+      "issue_examples": [],
+      "recording_id": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_NM_C_O1_BAP_TX_PL_1",
+      "decoded_frames": 117,
+      "frame_count_matches": true,
+      "dimension_mismatches": 0,
+      "timestamp_max_abs_difference_s": 0.0,
+      "timestamp_min_signed_annotation_minus_decode_s": 0.0,
+      "timestamp_max_signed_annotation_minus_decode_s": 0.0
+    },
+    {
+      "annotation_frames": 106,
+      "annotation_instances": 212,
+      "categories": {
+        "1": "Smartphone",
+        "2": "Person"
+      },
+      "class_instances": {
+        "Smartphone": 106,
+        "Person": 106
+      },
+      "empty_annotation_frames": 0,
+      "frames_with_handgun": 0,
+      "max_boxes_per_frame": 2,
+      "issue_counts": {},
+      "issue_examples": [],
+      "recording_id": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_NM_C_O1_BAP_TX_PL_3",
+      "decoded_frames": 106,
+      "frame_count_matches": true,
+      "dimension_mismatches": 0,
+      "timestamp_max_abs_difference_s": 0.0,
+      "timestamp_min_signed_annotation_minus_decode_s": 0.0,
+      "timestamp_max_signed_annotation_minus_decode_s": 0.0
+    },
+    {
+      "annotation_frames": 115,
+      "annotation_instances": 230,
+      "categories": {
+        "1": "Smartphone",
+        "2": "Person"
+      },
+      "class_instances": {
+        "Smartphone": 115,
+        "Person": 115
+      },
+      "empty_annotation_frames": 0,
+      "frames_with_handgun": 0,
+      "max_boxes_per_frame": 2,
+      "issue_counts": {},
+      "issue_examples": [],
+      "recording_id": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_NM_C_O1_BDP_T0_PC_1",
+      "decoded_frames": 115,
+      "frame_count_matches": true,
+      "dimension_mismatches": 0,
+      "timestamp_max_abs_difference_s": 0.0,
+      "timestamp_min_signed_annotation_minus_decode_s": 0.0,
+      "timestamp_max_signed_annotation_minus_decode_s": 0.0
+    },
+    {
+      "annotation_frames": 91,
+      "annotation_instances": 182,
+      "categories": {
+        "1": "Smartphone",
+        "2": "Person"
+      },
+      "class_instances": {
+        "Smartphone": 91,
+        "Person": 91
+      },
+      "empty_annotation_frames": 0,
+      "frames_with_handgun": 0,
+      "max_boxes_per_frame": 2,
+      "issue_counts": {},
+      "issue_examples": [],
+      "recording_id": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_NM_C_O1_BDP_T0_PC_2",
+      "decoded_frames": 91,
+      "frame_count_matches": true,
+      "dimension_mismatches": 0,
+      "timestamp_max_abs_difference_s": 0.0,
+      "timestamp_min_signed_annotation_minus_decode_s": 0.0,
+      "timestamp_max_signed_annotation_minus_decode_s": 0.0
+    },
+    {
+      "annotation_frames": 119,
+      "annotation_instances": 238,
+      "categories": {
+        "1": "Smartphone",
+        "2": "Person"
+      },
+      "class_instances": {
+        "Smartphone": 119,
+        "Person": 119
+      },
+      "empty_annotation_frames": 0,
+      "frames_with_handgun": 0,
+      "max_boxes_per_frame": 2,
+      "issue_counts": {},
+      "issue_examples": [],
+      "recording_id": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_NM_C_O1_BDP_T0_PL_1",
+      "decoded_frames": 119,
+      "frame_count_matches": true,
+      "dimension_mismatches": 0,
+      "timestamp_max_abs_difference_s": 0.0,
+      "timestamp_min_signed_annotation_minus_decode_s": 0.0,
+      "timestamp_max_signed_annotation_minus_decode_s": 0.0
+    },
+    {
+      "annotation_frames": 114,
+      "annotation_instances": 228,
+      "categories": {
+        "1": "Smartphone",
+        "2": "Person"
+      },
+      "class_instances": {
+        "Smartphone": 114,
+        "Person": 114
+      },
+      "empty_annotation_frames": 0,
+      "frames_with_handgun": 0,
+      "max_boxes_per_frame": 2,
+      "issue_counts": {},
+      "issue_examples": [],
+      "recording_id": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_NM_C_O1_BDP_T0_PL_2",
+      "decoded_frames": 114,
+      "frame_count_matches": true,
+      "dimension_mismatches": 0,
+      "timestamp_max_abs_difference_s": 0.0,
+      "timestamp_min_signed_annotation_minus_decode_s": 0.0,
+      "timestamp_max_signed_annotation_minus_decode_s": 0.0
+    },
+    {
+      "annotation_frames": 107,
+      "annotation_instances": 214,
+      "categories": {
+        "1": "Smartphone",
+        "2": "Person"
+      },
+      "class_instances": {
+        "Smartphone": 107,
+        "Person": 107
+      },
+      "empty_annotation_frames": 0,
+      "frames_with_handgun": 0,
+      "max_boxes_per_frame": 2,
+      "issue_counts": {},
+      "issue_examples": [],
+      "recording_id": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_NM_C_O1_BDP_TX_PC_1",
+      "decoded_frames": 107,
+      "frame_count_matches": true,
+      "dimension_mismatches": 0,
+      "timestamp_max_abs_difference_s": 0.0,
+      "timestamp_min_signed_annotation_minus_decode_s": 0.0,
+      "timestamp_max_signed_annotation_minus_decode_s": 0.0
+    },
+    {
+      "annotation_frames": 95,
+      "annotation_instances": 190,
+      "categories": {
+        "1": "Smartphone",
+        "2": "Person"
+      },
+      "class_instances": {
+        "Smartphone": 95,
+        "Person": 95
+      },
+      "empty_annotation_frames": 0,
+      "frames_with_handgun": 0,
+      "max_boxes_per_frame": 2,
+      "issue_counts": {},
+      "issue_examples": [],
+      "recording_id": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_NM_C_O1_BDP_TX_PC_2",
+      "decoded_frames": 95,
+      "frame_count_matches": true,
+      "dimension_mismatches": 0,
+      "timestamp_max_abs_difference_s": 0.0,
+      "timestamp_min_signed_annotation_minus_decode_s": 0.0,
+      "timestamp_max_signed_annotation_minus_decode_s": 0.0
+    },
+    {
+      "annotation_frames": 121,
+      "annotation_instances": 242,
+      "categories": {
+        "1": "Smartphone",
+        "2": "Person"
+      },
+      "class_instances": {
+        "Smartphone": 121,
+        "Person": 121
+      },
+      "empty_annotation_frames": 0,
+      "frames_with_handgun": 0,
+      "max_boxes_per_frame": 2,
+      "issue_counts": {},
+      "issue_examples": [],
+      "recording_id": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_NM_C_O1_BDP_TX_PL_1",
+      "decoded_frames": 121,
+      "frame_count_matches": true,
+      "dimension_mismatches": 0,
+      "timestamp_max_abs_difference_s": 0.0,
+      "timestamp_min_signed_annotation_minus_decode_s": 0.0,
+      "timestamp_max_signed_annotation_minus_decode_s": 0.0
+    },
+    {
+      "annotation_frames": 124,
+      "annotation_instances": 248,
+      "categories": {
+        "1": "Smartphone",
+        "2": "Person"
+      },
+      "class_instances": {
+        "Smartphone": 124,
+        "Person": 124
+      },
+      "empty_annotation_frames": 0,
+      "frames_with_handgun": 0,
+      "max_boxes_per_frame": 2,
+      "issue_counts": {},
+      "issue_examples": [],
+      "recording_id": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_NM_C_O1_BDP_TX_PL_3",
+      "decoded_frames": 124,
+      "frame_count_matches": true,
+      "dimension_mismatches": 0,
+      "timestamp_max_abs_difference_s": 0.0,
+      "timestamp_min_signed_annotation_minus_decode_s": 0.0,
+      "timestamp_max_signed_annotation_minus_decode_s": 0.0
+    },
+    {
+      "annotation_frames": 120,
+      "annotation_instances": 240,
+      "categories": {
+        "1": "Smartphone",
+        "2": "Person"
+      },
+      "class_instances": {
+        "Smartphone": 120,
+        "Person": 120
+      },
+      "empty_annotation_frames": 0,
+      "frames_with_handgun": 0,
+      "max_boxes_per_frame": 2,
+      "issue_counts": {},
+      "issue_examples": [],
+      "recording_id": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_NM_NC_O1_BDP_T0_PC_1",
+      "decoded_frames": 120,
+      "frame_count_matches": true,
+      "dimension_mismatches": 0,
+      "timestamp_max_abs_difference_s": 0.0,
+      "timestamp_min_signed_annotation_minus_decode_s": 0.0,
+      "timestamp_max_signed_annotation_minus_decode_s": 0.0
+    },
+    {
+      "annotation_frames": 66,
+      "annotation_instances": 132,
+      "categories": {
+        "1": "Smartphone",
+        "2": "Person"
+      },
+      "class_instances": {
+        "Smartphone": 66,
+        "Person": 66
+      },
+      "empty_annotation_frames": 0,
+      "frames_with_handgun": 0,
+      "max_boxes_per_frame": 2,
+      "issue_counts": {},
+      "issue_examples": [],
+      "recording_id": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_NM_NC_O1_BDP_T0_PC_2",
+      "decoded_frames": 66,
+      "frame_count_matches": true,
+      "dimension_mismatches": 0,
+      "timestamp_max_abs_difference_s": 0.0,
+      "timestamp_min_signed_annotation_minus_decode_s": 0.0,
+      "timestamp_max_signed_annotation_minus_decode_s": 0.0
+    },
+    {
+      "annotation_frames": 101,
+      "annotation_instances": 202,
+      "categories": {
+        "1": "Smartphone",
+        "2": "Person"
+      },
+      "class_instances": {
+        "Smartphone": 101,
+        "Person": 101
+      },
+      "empty_annotation_frames": 0,
+      "frames_with_handgun": 0,
+      "max_boxes_per_frame": 2,
+      "issue_counts": {},
+      "issue_examples": [],
+      "recording_id": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_NM_NC_O1_BDP_T0_PL_1",
+      "decoded_frames": 101,
+      "frame_count_matches": true,
+      "dimension_mismatches": 0,
+      "timestamp_max_abs_difference_s": 0.0,
+      "timestamp_min_signed_annotation_minus_decode_s": 0.0,
+      "timestamp_max_signed_annotation_minus_decode_s": 0.0
+    },
+    {
+      "annotation_frames": 98,
+      "annotation_instances": 196,
+      "categories": {
+        "1": "Smartphone",
+        "2": "Person"
+      },
+      "class_instances": {
+        "Smartphone": 98,
+        "Person": 98
+      },
+      "empty_annotation_frames": 0,
+      "frames_with_handgun": 0,
+      "max_boxes_per_frame": 2,
+      "issue_counts": {},
+      "issue_examples": [],
+      "recording_id": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_NM_NC_O1_BDP_T0_PL_3",
+      "decoded_frames": 98,
+      "frame_count_matches": true,
+      "dimension_mismatches": 0,
+      "timestamp_max_abs_difference_s": 0.0,
+      "timestamp_min_signed_annotation_minus_decode_s": 0.0,
+      "timestamp_max_signed_annotation_minus_decode_s": 0.0
+    },
+    {
+      "annotation_frames": 121,
+      "annotation_instances": 242,
+      "categories": {
+        "1": "Smartphone",
+        "2": "Person"
+      },
+      "class_instances": {
+        "Smartphone": 121,
+        "Person": 121
+      },
+      "empty_annotation_frames": 0,
+      "frames_with_handgun": 0,
+      "max_boxes_per_frame": 2,
+      "issue_counts": {},
+      "issue_examples": [],
+      "recording_id": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_NM_NC_O1_BDP_TX_PC_2",
+      "decoded_frames": 121,
+      "frame_count_matches": true,
+      "dimension_mismatches": 0,
+      "timestamp_max_abs_difference_s": 0.0,
+      "timestamp_min_signed_annotation_minus_decode_s": 0.0,
+      "timestamp_max_signed_annotation_minus_decode_s": 0.0
+    },
+    {
+      "annotation_frames": 100,
+      "annotation_instances": 200,
+      "categories": {
+        "1": "Smartphone",
+        "2": "Person"
+      },
+      "class_instances": {
+        "Smartphone": 100,
+        "Person": 100
+      },
+      "empty_annotation_frames": 0,
+      "frames_with_handgun": 0,
+      "max_boxes_per_frame": 2,
+      "issue_counts": {},
+      "issue_examples": [],
+      "recording_id": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_NM_NC_O1_BDP_TX_PC_3",
+      "decoded_frames": 100,
+      "frame_count_matches": true,
+      "dimension_mismatches": 0,
+      "timestamp_max_abs_difference_s": 0.0,
+      "timestamp_min_signed_annotation_minus_decode_s": 0.0,
+      "timestamp_max_signed_annotation_minus_decode_s": 0.0
+    },
+    {
+      "annotation_frames": 116,
+      "annotation_instances": 232,
+      "categories": {
+        "1": "Smartphone",
+        "2": "Person"
+      },
+      "class_instances": {
+        "Smartphone": 116,
+        "Person": 116
+      },
+      "empty_annotation_frames": 0,
+      "frames_with_handgun": 0,
+      "max_boxes_per_frame": 2,
+      "issue_counts": {},
+      "issue_examples": [],
+      "recording_id": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_NM_NC_O1_BDP_TX_PL_1",
+      "decoded_frames": 116,
+      "frame_count_matches": true,
+      "dimension_mismatches": 0,
+      "timestamp_max_abs_difference_s": 0.0,
+      "timestamp_min_signed_annotation_minus_decode_s": 0.0,
+      "timestamp_max_signed_annotation_minus_decode_s": 0.0
+    },
+    {
+      "annotation_frames": 125,
+      "annotation_instances": 250,
+      "categories": {
+        "1": "Smartphone",
+        "2": "Person"
+      },
+      "class_instances": {
+        "Smartphone": 125,
+        "Person": 125
+      },
+      "empty_annotation_frames": 0,
+      "frames_with_handgun": 0,
+      "max_boxes_per_frame": 2,
+      "issue_counts": {},
+      "issue_examples": [],
+      "recording_id": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_NM_NC_O1_BDP_TX_PL_3",
+      "decoded_frames": 125,
+      "frame_count_matches": true,
+      "dimension_mismatches": 0,
+      "timestamp_max_abs_difference_s": 0.0,
+      "timestamp_min_signed_annotation_minus_decode_s": 0.0,
+      "timestamp_max_signed_annotation_minus_decode_s": 0.0
+    },
+    {
+      "annotation_frames": 91,
+      "annotation_instances": 182,
+      "categories": {
+        "1": "Keys",
+        "2": "Person"
+      },
+      "class_instances": {
+        "Keys": 91,
+        "Person": 91
+      },
+      "empty_annotation_frames": 0,
+      "frames_with_handgun": 0,
+      "max_boxes_per_frame": 2,
+      "issue_counts": {},
+      "issue_examples": [],
+      "recording_id": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_NM_NC_O2_BDP_T0_PC_1",
+      "decoded_frames": 91,
+      "frame_count_matches": true,
+      "dimension_mismatches": 0,
+      "timestamp_max_abs_difference_s": 0.0,
+      "timestamp_min_signed_annotation_minus_decode_s": 0.0,
+      "timestamp_max_signed_annotation_minus_decode_s": 0.0
+    },
+    {
+      "annotation_frames": 100,
+      "annotation_instances": 200,
+      "categories": {
+        "1": "Keys",
+        "2": "Person"
+      },
+      "class_instances": {
+        "Keys": 100,
+        "Person": 100
+      },
+      "empty_annotation_frames": 0,
+      "frames_with_handgun": 0,
+      "max_boxes_per_frame": 2,
+      "issue_counts": {},
+      "issue_examples": [],
+      "recording_id": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_NM_NC_O2_BDP_T0_PC_2",
+      "decoded_frames": 100,
+      "frame_count_matches": true,
+      "dimension_mismatches": 0,
+      "timestamp_max_abs_difference_s": 0.0,
+      "timestamp_min_signed_annotation_minus_decode_s": 0.0,
+      "timestamp_max_signed_annotation_minus_decode_s": 0.0
+    },
+    {
+      "annotation_frames": 82,
+      "annotation_instances": 164,
+      "categories": {
+        "1": "Keys",
+        "2": "Person"
+      },
+      "class_instances": {
+        "Keys": 82,
+        "Person": 82
+      },
+      "empty_annotation_frames": 0,
+      "frames_with_handgun": 0,
+      "max_boxes_per_frame": 2,
+      "issue_counts": {},
+      "issue_examples": [],
+      "recording_id": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_NM_NC_O2_BDP_TX_PC_2",
+      "decoded_frames": 82,
+      "frame_count_matches": true,
+      "dimension_mismatches": 0,
+      "timestamp_max_abs_difference_s": 0.0,
+      "timestamp_min_signed_annotation_minus_decode_s": 0.0,
+      "timestamp_max_signed_annotation_minus_decode_s": 0.0
+    },
+    {
+      "annotation_frames": 118,
+      "annotation_instances": 236,
+      "categories": {
+        "1": "Keys",
+        "2": "Person"
+      },
+      "class_instances": {
+        "Keys": 118,
+        "Person": 118
+      },
+      "empty_annotation_frames": 0,
+      "frames_with_handgun": 0,
+      "max_boxes_per_frame": 2,
+      "issue_counts": {},
+      "issue_examples": [],
+      "recording_id": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_NM_NC_O2_BDP_TX_PC_3",
+      "decoded_frames": 118,
+      "frame_count_matches": true,
+      "dimension_mismatches": 0,
+      "timestamp_max_abs_difference_s": 0.0,
+      "timestamp_min_signed_annotation_minus_decode_s": 0.0,
+      "timestamp_max_signed_annotation_minus_decode_s": 0.0
+    }
+  ]
+}

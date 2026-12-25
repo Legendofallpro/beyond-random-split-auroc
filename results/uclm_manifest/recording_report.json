@@ -1,0 +1,13 @@
+{
+  "recordings": 60,
+  "publisher_directory_labels": {
+    "handgun": 32,
+    "no_gun": 28
+  },
+  "missing_videos": 0,
+  "missing_annotations": 0,
+  "invalid_or_oversize_annotations": 0,
+  "subject_id_status": "UNKNOWN: not inferred from filenames",
+  "ground_truth_warning": "Folder membership is video-level label, not verification of frame-level boxes; inspect label.json and frames before training.",
+  "split_warning": "Cannot claim subject-independent results from recording-only IDs. Do not auto-split if subjects overlap."
+}

@@ -1,0 +1,128 @@
+{
+  "date_IST": "2026-10-21",
+  "kind": "Deterministic scalar algebra and metadata conformance checks; not a scene simulation, training run or physical validation",
+  "plan_commit": "4d07222",
+  "command": ".venv/bin/python -m unittest discover -s tests -p test_passive_* -v",
+  "exit_code": 0,
+  "tests": {
+    "total": 33,
+    "transfer_reference": 22,
+    "metadata_contract": 11,
+    "failures": 0,
+    "errors": 0
+  },
+  "source_sha256": {
+    "tools/passive_transfer_reference.py": "2b5b2d9e9312f6d658daf33b70e8f5a7a809e370136f25c7a5fd07371c8c2ed5",
+    "tools/passive_control_manifest.py": "da46540918388de76bb7102021bdea5787d20713259c11f34fc5f85594809bc6",
+    "tests/test_passive_transfer_reference.py": "e573da5b0cd229fe2a486f77752791a2958bcb147b419eeeb6ba7256da141e38",
+    "tests/test_passive_control_manifest.py": "85fda899b036f56b7df9aeab10eff1ebfe69d6c3a1ab3a734976878a2f3fd55e",
+    "physics/PASSIVE_COMPONENT_VERIFICATION_PLAN_2026-10-21.md": "e18047af6c01cb391df0f4be01bd7c441ac8cc758775bc6b396a508af7925e26",
+    "physics/PASSIVE_COMPONENT_CONTROL_CONTRACT_2026-10-21.md": "ae5acd184da94afc7e94f03644440af5e258ba0e44cebe072087eb7feca84f55"
+  },
+  "test_log_sha256": "e8e270b982a41c4e08cad5247171a166fc05dbf06cfbf8804168322aae03a3e7",
+  "original_study67_inputs": {
+    "checked": 122,
+    "unchanged": true
+  },
+  "near_singular_regressions": [
+    {
+      "tau": 1e-12,
+      "rho": 0.999999999999,
+      "alpha": 0,
+      "object_incident_K": 295.0,
+      "object_leaving_K": 295.0,
+      "exterior_K": 295.0,
+      "exterior_weight_sum": 1.0
+    },
+    {
+      "tau": 1e-12,
+      "rho": 0.9999999999999999,
+      "alpha": 0,
+      "object_incident_K": 295.00000000029496,
+      "object_leaving_K": 295.0,
+      "exterior_K": 295.00000000029496,
+      "exterior_weight_sum": 1.0000000000009999
+    }
+  ],
+  "brightness_unit_examples": [
+    {
+      "frequency_hz": 94000000000.0,
+      "physical_temperature_K": 2.7,
+      "RJ_equivalent_brightness_K": 1.0450847875383968,
+      "physical_minus_RJ_K": 1.6549152124616033
+    },
+    {
+      "frequency_hz": 94000000000.0,
+      "physical_temperature_K": 58.0,
+      "RJ_equivalent_brightness_K": 55.77359379006108,
+      "physical_minus_RJ_K": 2.226406209938922
+    },
+    {
+      "frequency_hz": 94000000000.0,
+      "physical_temperature_K": 280.0,
+      "RJ_equivalent_brightness_K": 277.7504127899762,
+      "physical_minus_RJ_K": 2.249587210023776
+    },
+    {
+      "frequency_hz": 94000000000.0,
+      "physical_temperature_K": 295.0,
+      "RJ_equivalent_brightness_K": 292.7501048076384,
+      "physical_minus_RJ_K": 2.2498951923615778
+    },
+    {
+      "frequency_hz": 94000000000.0,
+      "physical_temperature_K": 301.0,
+      "RJ_equivalent_brightness_K": 298.7499902094596,
+      "physical_minus_RJ_K": 2.250009790540389
+    },
+    {
+      "frequency_hz": 94000000000.0,
+      "physical_temperature_K": 307.0,
+      "RJ_equivalent_brightness_K": 304.7498800906391,
+      "physical_minus_RJ_K": 2.250119909360876
+    },
+    {
+      "frequency_hz": 250000000000.0,
+      "physical_temperature_K": 2.7,
+      "RJ_equivalent_brightness_K": 0.1426768235860102,
+      "physical_minus_RJ_K": 2.55732317641399
+    },
+    {
+      "frequency_hz": 250000000000.0,
+      "physical_temperature_K": 58.0,
+      "RJ_equivalent_brightness_K": 52.20763009855991,
+      "physical_minus_RJ_K": 5.79236990144009
+    },
+    {
+      "frequency_hz": 250000000000.0,
+      "physical_temperature_K": 280.0,
+      "RJ_equivalent_brightness_K": 274.0437884745994,
+      "physical_minus_RJ_K": 5.95621152540059
+    },
+    {
+      "frequency_hz": 250000000000.0,
+      "physical_temperature_K": 295.0,
+      "RJ_equivalent_brightness_K": 289.0416101750636,
+      "physical_minus_RJ_K": 5.958389824936376
+    },
+    {
+      "frequency_hz": 250000000000.0,
+      "physical_temperature_K": 301.0,
+      "RJ_equivalent_brightness_K": 295.0407996400212,
+      "physical_minus_RJ_K": 5.959200359978809
+    },
+    {
+      "frequency_hz": 250000000000.0,
+      "physical_temperature_K": 307.0,
+      "RJ_equivalent_brightness_K": 301.040020784662,
+      "physical_minus_RJ_K": 5.9599792153380236
+    }
+  ],
+  "limitations": [
+    "Closed scalar paths only; no validated draped-garment geometry or scene solver",
+    "Metadata checks verify declarations, not pixels, physical identities or complete nuisance independence",
+    "No corrected Study7 classification result",
+    "No Study7 simulation/training on laptop; no pod operation or paid compute",
+    "No measured temperature distributions or instrument specification inferred from these checks"
+  ]
+}

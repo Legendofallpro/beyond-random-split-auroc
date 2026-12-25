@@ -1,0 +1,184 @@
+{
+ "status": "EXPLORATORY_SAME_PERSON_SAME_ROOM",
+ "preregistration": "research/preregistration_uclm_exploratory_v1.md",
+ "device": "mps",
+ "torch": "2.9.0",
+ "train_seconds": 50.3,
+ "frames": {
+  "train": 5131,
+  "val": 1009,
+  "test": 905
+ },
+ "positive_frames": {
+  "train": 2414,
+  "val": 580,
+  "test": 402
+ },
+ "selected_epoch": 1,
+ "val_auroc": 1.0,
+ "threshold_val_fpr_le_0.05": 0.06815636157989502,
+ "cnn_test": {
+  "auroc": 0.9509262830974353,
+  "auroc_95ci_recording_bootstrap": [
+   0.8462527038160558,
+   1.0
+  ],
+  "sensitivity": 0.7786069651741293,
+  "fpr": 0.0775347912524851,
+  "tp": 313,
+  "pos": 402,
+  "fp": 39,
+  "neg": 503,
+  "shortcut_check_auroc_within_handgun_recordings": 0.8663277021485977
+ },
+ "logreg_test": {
+  "auroc": 0.8043134229449176,
+  "auroc_95ci_recording_bootstrap": [
+   0.4313746318433819,
+   1.0
+  ],
+  "threshold": 0.7995239596953092,
+  "sensitivity": 0.6567164179104478,
+  "fpr": 0.0,
+  "shortcut_check_auroc_within_handgun_recordings": 0.8048220436280138
+ },
+ "majority_test": {
+  "auroc": 0.5,
+  "accuracy": 0.5558011049723757
+ },
+ "history": [
+  {
+   "epoch": 1,
+   "train_loss": 0.344853978295513,
+   "val_auroc": 1.0
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.0973516222553466,
+   "val_auroc": 1.0
+  },
+  {
+   "epoch": 3,
+   "train_loss": 0.05921164352705989,
+   "val_auroc": 1.0
+  },
+  {
+   "epoch": 4,
+   "train_loss": 0.0391632692198282,
+   "val_auroc": 1.0
+  },
+  {
+   "epoch": 5,
+   "train_loss": 0.03072502123545169,
+   "val_auroc": 1.0
+  },
+  {
+   "epoch": 6,
+   "train_loss": 0.036547685181785576,
+   "val_auroc": 0.999847279157624
+  },
+  {
+   "epoch": 7,
+   "train_loss": 0.0243654768079769,
+   "val_auroc": 1.0
+  },
+  {
+   "epoch": 8,
+   "train_loss": 0.0164695708986856,
+   "val_auroc": 1.0
+  },
+  {
+   "epoch": 9,
+   "train_loss": 0.016037410874042427,
+   "val_auroc": 1.0
+  },
+  {
+   "epoch": 10,
+   "train_loss": 0.02846242446790712,
+   "val_auroc": 0.9999356964874206
+  },
+  {
+   "epoch": 11,
+   "train_loss": 0.019069274683608004,
+   "val_auroc": 1.0
+  },
+  {
+   "epoch": 12,
+   "train_loss": 0.011503629352324019,
+   "val_auroc": 1.0
+  },
+  {
+   "epoch": 13,
+   "train_loss": 0.008905424889452252,
+   "val_auroc": 1.0
+  },
+  {
+   "epoch": 14,
+   "train_loss": 0.010156201845413585,
+   "val_auroc": 1.0
+  },
+  {
+   "epoch": 15,
+   "train_loss": 0.013781215350580685,
+   "val_auroc": 1.0
+  }
+ ],
+ "per_test_recording": [
+  {
+   "recording_id": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_T0_V0_PL_1",
+   "label": "Handgun",
+   "frames": 156,
+   "gun_frames": 65,
+   "frac_over_threshold": 0.5961538461538461
+  },
+  {
+   "recording_id": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_NM_C_AP_TX_PC_3",
+   "label": "Handgun",
+   "frames": 112,
+   "gun_frames": 112,
+   "frac_over_threshold": 0.20535714285714285
+  },
+  {
+   "recording_id": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_NM_C_DP_T0_PC_1",
+   "label": "Handgun",
+   "frames": 113,
+   "gun_frames": 113,
+   "frac_over_threshold": 1.0
+  },
+  {
+   "recording_id": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_NM_NC_BDP_TX_PC_6",
+   "label": "Handgun",
+   "frames": 112,
+   "gun_frames": 112,
+   "frac_over_threshold": 1.0
+  },
+  {
+   "recording_id": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_NM_C_O1_BDP_T0_PC_2",
+   "label": "No_Gun",
+   "frames": 91,
+   "gun_frames": 0,
+   "frac_over_threshold": 0.0
+  },
+  {
+   "recording_id": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_NM_C_O1_BDP_TX_PL_1",
+   "label": "No_Gun",
+   "frames": 121,
+   "gun_frames": 0,
+   "frac_over_threshold": 0.09090909090909091
+  },
+  {
+   "recording_id": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_NM_NC_O1_BDP_TX_PC_3",
+   "label": "No_Gun",
+   "frames": 100,
+   "gun_frames": 0,
+   "frac_over_threshold": 0.0
+  },
+  {
+   "recording_id": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_NM_NC_O2_BDP_T0_PC_2",
+   "label": "No_Gun",
+   "frames": 100,
+   "gun_frames": 0,
+   "frac_over_threshold": 0.0
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "run": "C1_78G_D1@10m",
+ "system": "C1_78G_D1",
+ "range_m": 10,
+ "snr_db": 41.31788626737652,
+ "aperture_m": [
+  1.0,
+  1.0
+ ],
+ "n_elements": 324,
+ "res_cross_m": [
+  0.019217465256410257,
+  0.019217465256410257
+ ],
+ "a_anomaly": {
+  "L1_logreg_features": {
+   "auroc": 0.8754,
+   "ci95": [
+    0.8417473104330981,
+    0.9048586579506656
+   ],
+   "leakage_masked_auroc": 0.6208333333333333
+  },
+  "L2_cnn": {
+   "auroc": 0.8110333333333334,
+   "ci95": [
+    0.7642696868328408,
+    0.8507229631927212
+   ],
+   "leakage_masked_auroc": 0.6175
+  },
+  "bound": {
+   "learner": "L1_logreg_features",
+   "auroc": 0.8754,
+   "ci95": [
+    0.8417473104330981,
+    0.9048586579506656
+   ],
+   "leakage_masked_auroc": 0.6208333333333333,
+   "decision": "FLAGGED_LEAKAGE"
+  }
+ },
+ "b_weapon_vs_benign": {
+  "L1_logreg_features": {
+   "auroc": 0.6434,
+   "ci95": [
+    0.5849479206193811,
+    0.7027973799432562
+   ],
+   "leakage_masked_auroc": 0.5855,
+   "pairwise": {
+    "vs_none": 0.7495,
+    "vs_phone": 0.5112,
+    "vs_keys": 0.6695
+   }
+  },
+  "L2_cnn": {
+   "auroc": 0.7037,
+   "ci95": [
+    0.6482507754066997,
+    0.7593102398965071
+   ],
+   "leakage_masked_auroc": 0.5490666666666667,
+   "pairwise": {
+    "vs_none": 0.85,
+    "vs_phone": 0.4567,
+    "vs_keys": 0.8044
+   }
+  },
+  "bound": {
+   "learner": "L2_cnn",
+   "auroc": 0.7037,
+   "ci95": [
+    0.6482507754066997,
+    0.7593102398965071
+   ],
+   "leakage_masked_auroc": 0.5490666666666667,
+   "decision": "uncertain"
+  }
+ }
+}

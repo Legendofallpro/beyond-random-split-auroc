@@ -1,0 +1,35 @@
+{
+  "rows": 60,
+  "required_group_columns": [
+    "subject_id",
+    "session_id",
+    "recording_id"
+  ],
+  "missing_group_rows": {
+    "subject_id": 60,
+    "session_id": 60,
+    "recording_id": 0
+  },
+  "frozen_assignments": 0,
+  "known_train_val_test_overlap": "not applicable: no partitions assigned",
+  "near_duplicate_clearance": "not cleared: heuristic candidates require review",
+  "subject_disjoint_claim": false,
+  "session_disjoint_claim": false,
+  "recording_disjoint_experiment_run": false,
+  "reported_cohort_splitter_rejection": "Only 1 independent components; cannot make 3 disjoint splits. Collect more groups or revise protocol.",
+  "reported_cohort_components": 1,
+  "status": "blocked",
+  "blockers": [
+    "subject_id missing for 60/60 recordings",
+    "session_id missing for 60/60 recordings",
+    "Published UCLM study reports the same individual and room; no independent-subject holdout established"
+  ],
+  "allowed_future_scope": "A separately preregistered within-subject recording-held-out exploratory study is possible; it does not establish independent-person screening",
+  "source_manifest": "results/uclm_audit/recording_manifest.csv",
+  "source_manifest_sha256": "4fc584fb82c4b5ba7dd4a0868ea1d26ff4bd49cd258ee5f49aae667e31455103",
+  "policy": "configs/uclm_split_policy.json",
+  "policy_sha256": "6082c3055c518715ade0da83055cf4176df42e8bcc89d5a81b327bd5c870cc05",
+  "cohort_evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11942835/",
+  "cohort_evidence_locator": "Section 4.1: authors describe the same individual and room throughout UCLM",
+  "output_manifest_sha256": "2cc1e88002d2bea499de0e7716c91a3d5bd6071d9bf96d0b8c8e139279c257cc"
+}

@@ -1,0 +1,37 @@
+{
+ "meta": {
+  "version": "S10-1",
+  "preregistration": "physics/PREREGISTRATION_STUDY10.md"
+ },
+ "partB_10class_detectable_stages": {
+  "S10_D0.5_clear": [
+   "single_look:8",
+   "cumulative:25+15+8"
+  ],
+  "S10_D1_overcast": [],
+  "S10_D1_heavycloud": [],
+  "S10_D1_canopy": [],
+  "S10_D1_gait_crowd": [],
+  "S10_D1_thermal_wrinkle": [
+   "single_look:15",
+   "single_look:8"
+  ],
+  "S10_D1_realism_all": []
+ },
+ "partB_12class_detectable_stages": {
+  "S10_D0.5_clear": [
+   "single_look:8",
+   "cumulative:25+15+8"
+  ],
+  "S10_D1_overcast": [],
+  "S10_D1_heavycloud": [],
+  "S10_D1_canopy": [],
+  "S10_D1_gait_crowd": [],
+  "S10_D1_thermal_wrinkle": [
+   "single_look:8",
+   "cumulative:25+15",
+   "cumulative:25+15+8"
+  ],
+  "S10_D1_realism_all": []
+ }
+}

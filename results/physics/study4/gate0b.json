@@ -1,0 +1,22 @@
+{
+ "n_train_per_class": 300,
+ "n_test_per_class": 100,
+ "seconds": 611.0134720802307,
+ "T1_image_bound_metal": {
+  "learner": "image_L2",
+  "auroc": 0.8834722222222222,
+  "mean_benign_false_alarm": 0.4166666666666667,
+  "max_benign_false_alarm": 0.55,
+  "leakage_masked_auroc": 0.5077666666666667
+ },
+ "T1_image_bound_stored": {
+  "learner": "image_L2",
+  "auroc": 0.8918722222222222,
+  "mean_benign_false_alarm": 0.365
+ },
+ "d_auroc": -0.008399999999999963,
+ "d_mean_benign_FA_pp": 5.16666666666667,
+ "pass_auroc_within_0p02": true,
+ "pass_mean_FA_within_5pp": false,
+ "gate0b_pass": false
+}

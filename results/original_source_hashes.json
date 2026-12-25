@@ -1,0 +1,20 @@
+{
+  "research/2026_evidence_review.md": "72284fb0241e1dd5f521bcc4f33cbe570e5e1172030494e0d107c21789891cce",
+  "research/data_access_log_v02.md": "9f6e8631f7de5f910e9ae49494adccf7da29e4928e4c1fd23ed0a68e4a8fa34c",
+  "research/decision_log.md": "6fb42ad30394ca465e707acd84d804cece201d2da38f3a2593ae7f803996796d",
+  "research/dual_mode_research_plan_v02.md": "69ca4b80f78d1d835a7df0b45a8032dec93b238b212f431c45ae1e10a3a56806",
+  "research/experimental_protocol.md": "8b0cd762fa27558ad76e20bdd97ebd138d2b63164a97a7fb8d05b1d15625140e",
+  "research/hardware_trade_study_v02.md": "3dc123b355899a22f8dfcccd3e427ee17a3b91f672074db76272edb6021e8d76",
+  "research/requirements_v02.md": "2c12f96a0c9362729068dea2a0a33e6f8aca11a310e442612350cb672ec651ad",
+  "research/source_register.csv": "7567b2c13972ce3a7ac218133d600bf9ea359d52386b948e97613b8b3dcc6e47",
+  "tests/test_continuous_alerts.py": "2a37672ac0687b51e9058b8b94fd82a17db5eaf4c28b8095ea689a4c91b4b070",
+  "tests/test_dual_mode.py": "aa99d0f10679eb64a6106bb28c2ce64a5038eb435254f562f0f0a55e4cc59b44",
+  "tests/test_tools.py": "ee98c1ed47727c798bc50a00083779e7be36977cdd2d693ac1da68c511111f3c",
+  "tools/continuous_alerts.py": "fcc9bf518b06f14d2df0eb107c639882c5af7564d154e6cf6945417273525b52",
+  "tools/dataset_audit.py": "714d40e86b2ffeefcdcb393a689466f4f6c3242b02286d013e91da182dd8b109",
+  "tools/event_metrics.py": "b51080903992dcabe32f1bd8bd6a339fa9607de733c92c094f9c5fb2d9dd8597",
+  "tools/fetch_uclm.py": "fb7e49e4eace8d2fdcf4418be50081aedc1ad3af504dd2ea81f0e2bc9e823525",
+  "tools/group_split.py": "6c138ede731f9964f103db78bbe560555d0b5e98e9cc82469a912a3ca24298e5",
+  "tools/screening_eval.py": "78353f29f0b56be162ed145c2f93177a115661f54e3cfee3767e9371e25fac9b",
+  "tools/uclm_manifest.py": "557217fbc3821196713132790019a5ac8f8a109af8d17b2079011608543add6a"
+}

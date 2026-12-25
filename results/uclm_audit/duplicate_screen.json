@@ -1,0 +1,581 @@
+{
+  "all_decoded_frame_hash_count": 7045,
+  "within_recording_repeated_rgb_hashes": 0,
+  "cross_recording_exact_rgb_groups": 0,
+  "exact_cross_recording_examples": [],
+  "near_duplicate_sample_count": 720,
+  "sampling": "12 evenly spaced decode indices per video (or all if fewer)",
+  "candidate_definition": "64bit dHash hamming <=4 AND mean absolute 32x32 grayscale difference <=3/255",
+  "near_duplicate_cross_recording_candidates": 71,
+  "candidate_examples": [
+    {
+      "recording_a": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_T0_VX_PC_2",
+      "recording_b": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_T0_VX_PL_2",
+      "index_a": 0,
+      "index_b": 0,
+      "hamming_distance": 3,
+      "gray32_mae": 2.6533203125
+    },
+    {
+      "recording_a": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_T0_VX_PC_2",
+      "recording_b": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_T0_VX_PL_2",
+      "index_a": 0,
+      "index_b": 9,
+      "hamming_distance": 2,
+      "gray32_mae": 2.537109375
+    },
+    {
+      "recording_a": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_T0_VX_PC_2",
+      "recording_b": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_T0_VX_PL_2",
+      "index_a": 0,
+      "index_b": 63,
+      "hamming_distance": 3,
+      "gray32_mae": 2.98046875
+    },
+    {
+      "recording_a": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_T0_VX_PC_2",
+      "recording_b": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_T0_VX_PL_2",
+      "index_a": 0,
+      "index_b": 72,
+      "hamming_distance": 3,
+      "gray32_mae": 2.6630859375
+    },
+    {
+      "recording_a": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_T0_VX_PC_2",
+      "recording_b": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_T0_VX_PL_2",
+      "index_a": 0,
+      "index_b": 81,
+      "hamming_distance": 3,
+      "gray32_mae": 2.6240234375
+    },
+    {
+      "recording_a": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_T0_VX_PC_2",
+      "recording_b": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_T0_VX_PL_2",
+      "index_a": 0,
+      "index_b": 90,
+      "hamming_distance": 3,
+      "gray32_mae": 2.91796875
+    },
+    {
+      "recording_a": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_T0_VX_PC_2",
+      "recording_b": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_T0_VX_PL_2",
+      "index_a": 0,
+      "index_b": 99,
+      "hamming_distance": 3,
+      "gray32_mae": 2.638671875
+    },
+    {
+      "recording_a": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_T0_VX_PC_2",
+      "recording_b": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_T0_VX_PL_2",
+      "index_a": 7,
+      "index_b": 0,
+      "hamming_distance": 3,
+      "gray32_mae": 2.6318359375
+    },
+    {
+      "recording_a": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_T0_VX_PC_2",
+      "recording_b": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_T0_VX_PL_2",
+      "index_a": 7,
+      "index_b": 9,
+      "hamming_distance": 2,
+      "gray32_mae": 2.646484375
+    },
+    {
+      "recording_a": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_T0_VX_PC_2",
+      "recording_b": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_T0_VX_PL_2",
+      "index_a": 7,
+      "index_b": 72,
+      "hamming_distance": 3,
+      "gray32_mae": 2.6728515625
+    },
+    {
+      "recording_a": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_T0_VX_PC_2",
+      "recording_b": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_T0_VX_PL_2",
+      "index_a": 7,
+      "index_b": 81,
+      "hamming_distance": 3,
+      "gray32_mae": 2.5830078125
+    },
+    {
+      "recording_a": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_T0_VX_PC_2",
+      "recording_b": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_T0_VX_PL_2",
+      "index_a": 7,
+      "index_b": 90,
+      "hamming_distance": 3,
+      "gray32_mae": 2.703125
+    },
+    {
+      "recording_a": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_T0_VX_PC_2",
+      "recording_b": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_T0_VX_PL_2",
+      "index_a": 7,
+      "index_b": 99,
+      "hamming_distance": 3,
+      "gray32_mae": 2.53515625
+    },
+    {
+      "recording_a": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_T0_VX_PC_2",
+      "recording_b": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_T0_VX_PL_2",
+      "index_a": 71,
+      "index_b": 0,
+      "hamming_distance": 3,
+      "gray32_mae": 2.5166015625
+    },
+    {
+      "recording_a": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_T0_VX_PC_2",
+      "recording_b": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_T0_VX_PL_2",
+      "index_a": 71,
+      "index_b": 9,
+      "hamming_distance": 2,
+      "gray32_mae": 2.4765625
+    },
+    {
+      "recording_a": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_T0_VX_PC_2",
+      "recording_b": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_T0_VX_PL_2",
+      "index_a": 71,
+      "index_b": 63,
+      "hamming_distance": 3,
+      "gray32_mae": 2.623046875
+    },
+    {
+      "recording_a": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_T0_VX_PC_2",
+      "recording_b": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_T0_VX_PL_2",
+      "index_a": 71,
+      "index_b": 72,
+      "hamming_distance": 3,
+      "gray32_mae": 2.3642578125
+    },
+    {
+      "recording_a": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_T0_VX_PC_2",
+      "recording_b": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_T0_VX_PL_2",
+      "index_a": 71,
+      "index_b": 81,
+      "hamming_distance": 3,
+      "gray32_mae": 2.4775390625
+    },
+    {
+      "recording_a": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_T0_VX_PC_2",
+      "recording_b": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_T0_VX_PL_2",
+      "index_a": 71,
+      "index_b": 90,
+      "hamming_distance": 3,
+      "gray32_mae": 2.95703125
+    },
+    {
+      "recording_a": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_T0_VX_PC_2",
+      "recording_b": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_T0_VX_PL_2",
+      "index_a": 71,
+      "index_b": 99,
+      "hamming_distance": 3,
+      "gray32_mae": 2.6328125
+    },
+    {
+      "recording_a": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_T0_VX_PC_2",
+      "recording_b": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_T0_VX_PL_2",
+      "index_a": 79,
+      "index_b": 0,
+      "hamming_distance": 3,
+      "gray32_mae": 2.4482421875
+    },
+    {
+      "recording_a": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_T0_VX_PC_2",
+      "recording_b": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_T0_VX_PL_2",
+      "index_a": 79,
+      "index_b": 9,
+      "hamming_distance": 2,
+      "gray32_mae": 2.6171875
+    },
+    {
+      "recording_a": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_T0_VX_PC_2",
+      "recording_b": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_T0_VX_PL_2",
+      "index_a": 79,
+      "index_b": 72,
+      "hamming_distance": 3,
+      "gray32_mae": 2.3994140625
+    },
+    {
+      "recording_a": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_T0_VX_PC_2",
+      "recording_b": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_T0_VX_PL_2",
+      "index_a": 79,
+      "index_b": 81,
+      "hamming_distance": 3,
+      "gray32_mae": 2.3251953125
+    },
+    {
+      "recording_a": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_T0_VX_PC_2",
+      "recording_b": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_T0_VX_PL_2",
+      "index_a": 79,
+      "index_b": 90,
+      "hamming_distance": 3,
+      "gray32_mae": 2.306640625
+    },
+    {
+      "recording_a": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_T0_VX_PC_2",
+      "recording_b": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_T0_VX_PL_2",
+      "index_a": 79,
+      "index_b": 99,
+      "hamming_distance": 3,
+      "gray32_mae": 2.26953125
+    },
+    {
+      "recording_a": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_TX_V0_PC_2",
+      "recording_b": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_TX_VX_PC_2",
+      "index_a": 0,
+      "index_b": 0,
+      "hamming_distance": 2,
+      "gray32_mae": 0.734375
+    },
+    {
+      "recording_a": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_TX_V0_PC_2",
+      "recording_b": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_TX_VX_PC_2",
+      "index_a": 0,
+      "index_b": 11,
+      "hamming_distance": 1,
+      "gray32_mae": 0.4501953125
+    },
+    {
+      "recording_a": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_TX_V0_PC_2",
+      "recording_b": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_TX_VX_PC_2",
+      "index_a": 0,
+      "index_b": 22,
+      "hamming_distance": 1,
+      "gray32_mae": 0.4267578125
+    },
+    {
+      "recording_a": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_TX_V0_PC_2",
+      "recording_b": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_TX_VX_PC_2",
+      "index_a": 0,
+      "index_b": 33,
+      "hamming_distance": 2,
+      "gray32_mae": 0.4970703125
+    },
+    {
+      "recording_a": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_TX_V0_PC_2",
+      "recording_b": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_TX_VX_PC_2",
+      "index_a": 0,
+      "index_b": 101,
+      "hamming_distance": 2,
+      "gray32_mae": 1.4384765625
+    },
+    {
+      "recording_a": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_TX_V0_PC_2",
+      "recording_b": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_TX_VX_PC_2",
+      "index_a": 15,
+      "index_b": 0,
+      "hamming_distance": 0,
+      "gray32_mae": 1.322265625
+    },
+    {
+      "recording_a": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_TX_V0_PC_2",
+      "recording_b": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_TX_VX_PC_2",
+      "index_a": 15,
+      "index_b": 11,
+      "hamming_distance": 1,
+      "gray32_mae": 0.6572265625
+    },
+    {
+      "recording_a": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_TX_V0_PC_2",
+      "recording_b": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_TX_VX_PC_2",
+      "index_a": 15,
+      "index_b": 22,
+      "hamming_distance": 1,
+      "gray32_mae": 0.9853515625
+    },
+    {
+      "recording_a": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_TX_V0_PC_2",
+      "recording_b": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_TX_VX_PC_2",
+      "index_a": 15,
+      "index_b": 33,
+      "hamming_distance": 2,
+      "gray32_mae": 0.9248046875
+    },
+    {
+      "recording_a": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_TX_V0_PC_2",
+      "recording_b": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_TX_VX_PC_2",
+      "index_a": 15,
+      "index_b": 101,
+      "hamming_distance": 2,
+      "gray32_mae": 1.0302734375
+    },
+    {
+      "recording_a": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_TX_V0_PC_2",
+      "recording_b": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_TX_VX_PC_2",
+      "index_a": 125,
+      "index_b": 90,
+      "hamming_distance": 2,
+      "gray32_mae": 0.6904296875
+    },
+    {
+      "recording_a": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_TX_V0_PC_2",
+      "recording_b": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_TX_VX_PC_2",
+      "index_a": 140,
+      "index_b": 0,
+      "hamming_distance": 2,
+      "gray32_mae": 1.412109375
+    },
+    {
+      "recording_a": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_TX_V0_PC_2",
+      "recording_b": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_TX_VX_PC_2",
+      "index_a": 140,
+      "index_b": 11,
+      "hamming_distance": 1,
+      "gray32_mae": 0.8037109375
+    },
+    {
+      "recording_a": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_TX_V0_PC_2",
+      "recording_b": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_TX_VX_PC_2",
+      "index_a": 140,
+      "index_b": 22,
+      "hamming_distance": 1,
+      "gray32_mae": 1.0849609375
+    },
+    {
+      "recording_a": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_TX_V0_PC_2",
+      "recording_b": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_TX_VX_PC_2",
+      "index_a": 140,
+      "index_b": 33,
+      "hamming_distance": 2,
+      "gray32_mae": 1.0966796875
+    },
+    {
+      "recording_a": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_TX_V0_PC_2",
+      "recording_b": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_TX_VX_PC_2",
+      "index_a": 140,
+      "index_b": 101,
+      "hamming_distance": 2,
+      "gray32_mae": 0.7099609375
+    },
+    {
+      "recording_a": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_TX_V0_PC_2",
+      "recording_b": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_TX_VX_PC_2",
+      "index_a": 156,
+      "index_b": 0,
+      "hamming_distance": 1,
+      "gray32_mae": 1.2646484375
+    },
+    {
+      "recording_a": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_TX_V0_PC_2",
+      "recording_b": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_TX_VX_PC_2",
+      "index_a": 156,
+      "index_b": 11,
+      "hamming_distance": 0,
+      "gray32_mae": 0.66796875
+    },
+    {
+      "recording_a": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_TX_V0_PC_2",
+      "recording_b": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_TX_VX_PC_2",
+      "index_a": 156,
+      "index_b": 22,
+      "hamming_distance": 2,
+      "gray32_mae": 0.923828125
+    },
+    {
+      "recording_a": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_TX_V0_PC_2",
+      "recording_b": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_TX_VX_PC_2",
+      "index_a": 156,
+      "index_b": 33,
+      "hamming_distance": 3,
+      "gray32_mae": 0.927734375
+    },
+    {
+      "recording_a": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_TX_V0_PC_2",
+      "recording_b": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_TX_VX_PC_2",
+      "index_a": 156,
+      "index_b": 101,
+      "hamming_distance": 3,
+      "gray32_mae": 0.900390625
+    },
+    {
+      "recording_a": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_TX_V0_PC_2",
+      "recording_b": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_TX_VX_PC_2",
+      "index_a": 172,
+      "index_b": 0,
+      "hamming_distance": 3,
+      "gray32_mae": 1.33984375
+    },
+    {
+      "recording_a": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_TX_V0_PC_2",
+      "recording_b": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_TX_VX_PC_2",
+      "index_a": 172,
+      "index_b": 11,
+      "hamming_distance": 2,
+      "gray32_mae": 0.9150390625
+    },
+    {
+      "recording_a": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_TX_V0_PC_2",
+      "recording_b": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_TX_VX_PC_2",
+      "index_a": 172,
+      "index_b": 22,
+      "hamming_distance": 2,
+      "gray32_mae": 1.0439453125
+    },
+    {
+      "recording_a": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_TX_V0_PC_2",
+      "recording_b": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_TX_VX_PC_2",
+      "index_a": 172,
+      "index_b": 33,
+      "hamming_distance": 3,
+      "gray32_mae": 1.1025390625
+    },
+    {
+      "recording_a": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_TX_V0_PC_2",
+      "recording_b": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_TX_VX_PC_2",
+      "index_a": 172,
+      "index_b": 101,
+      "hamming_distance": 3,
+      "gray32_mae": 1.2666015625
+    },
+    {
+      "recording_a": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_TX_V0_PL_1",
+      "recording_b": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_TX_VX_PL_1",
+      "index_a": 124,
+      "index_b": 85,
+      "hamming_distance": 4,
+      "gray32_mae": 2.5849609375
+    },
+    {
+      "recording_a": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_NM_C_AP_TX_PL_1",
+      "recording_b": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_NM_C_AP_TX_PL_2",
+      "index_a": 24,
+      "index_b": 49,
+      "hamming_distance": 2,
+      "gray32_mae": 2.56640625
+    },
+    {
+      "recording_a": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_NM_C_AP_TX_PL_1",
+      "recording_b": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_NM_C_AP_TX_PL_2",
+      "index_a": 82,
+      "index_b": 19,
+      "hamming_distance": 0,
+      "gray32_mae": 2.396484375
+    },
+    {
+      "recording_a": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_NM_C_AP_TX_PL_1",
+      "recording_b": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_NM_C_AP_TX_PL_2",
+      "index_a": 82,
+      "index_b": 29,
+      "hamming_distance": 1,
+      "gray32_mae": 2.1875
+    },
+    {
+      "recording_a": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_NM_C_AP_TX_PL_1",
+      "recording_b": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_NM_C_AP_TX_PL_2",
+      "index_a": 82,
+      "index_b": 39,
+      "hamming_distance": 1,
+      "gray32_mae": 2.5693359375
+    },
+    {
+      "recording_a": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_NM_C_BDP_T0_PL_1",
+      "recording_b": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_NM_C_BDP_T0_PL_3",
+      "index_a": 0,
+      "index_b": 41,
+      "hamming_distance": 1,
+      "gray32_mae": 2.8193359375
+    },
+    {
+      "recording_a": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_M_NC_O_V0_PC_1",
+      "recording_b": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_M_NC_O_VX_PC_1",
+      "index_a": 0,
+      "index_b": 0,
+      "hamming_distance": 1,
+      "gray32_mae": 2.876953125
+    },
+    {
+      "recording_a": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_M_NC_O_V0_PC_1",
+      "recording_b": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_M_NC_O_VX_PC_1",
+      "index_a": 0,
+      "index_b": 16,
+      "hamming_distance": 1,
+      "gray32_mae": 2.94921875
+    },
+    {
+      "recording_a": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_M_NC_O_V0_PC_1",
+      "recording_b": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_M_NC_O_VX_PC_1",
+      "index_a": 9,
+      "index_b": 0,
+      "hamming_distance": 2,
+      "gray32_mae": 2.7294921875
+    },
+    {
+      "recording_a": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_M_NC_O_V0_PC_1",
+      "recording_b": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_M_NC_O_VX_PC_1",
+      "index_a": 9,
+      "index_b": 8,
+      "hamming_distance": 1,
+      "gray32_mae": 2.8857421875
+    },
+    {
+      "recording_a": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_M_NC_O_V0_PC_1",
+      "recording_b": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_M_NC_O_VX_PC_1",
+      "index_a": 9,
+      "index_b": 16,
+      "hamming_distance": 2,
+      "gray32_mae": 2.7919921875
+    },
+    {
+      "recording_a": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_M_NC_O_V0_PC_1",
+      "recording_b": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_M_NC_O_VX_PC_1",
+      "index_a": 19,
+      "index_b": 0,
+      "hamming_distance": 0,
+      "gray32_mae": 2.89453125
+    },
+    {
+      "recording_a": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_M_NC_O_V0_PC_1",
+      "recording_b": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_M_NC_O_VX_PC_1",
+      "index_a": 99,
+      "index_b": 57,
+      "hamming_distance": 0,
+      "gray32_mae": 1.9970703125
+    },
+    {
+      "recording_a": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_M_NC_O_V0_PC_1",
+      "recording_b": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_M_NC_O_VX_PC_1",
+      "index_a": 109,
+      "index_b": 65,
+      "hamming_distance": 3,
+      "gray32_mae": 2.6513671875
+    },
+    {
+      "recording_a": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_M_NC_O_V0_PL_2",
+      "recording_b": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_M_NC_O_VX_PL_2",
+      "index_a": 11,
+      "index_b": 104,
+      "hamming_distance": 4,
+      "gray32_mae": 2.2236328125
+    },
+    {
+      "recording_a": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_M_NC_O_V0_PL_2",
+      "recording_b": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_M_NC_O_VX_PL_2",
+      "index_a": 113,
+      "index_b": 104,
+      "hamming_distance": 4,
+      "gray32_mae": 2.4072265625
+    },
+    {
+      "recording_a": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_M_NC_O_V0_PL_2",
+      "recording_b": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_M_NC_O_VX_PL_2",
+      "index_a": 125,
+      "index_b": 104,
+      "hamming_distance": 4,
+      "gray32_mae": 2.4951171875
+    },
+    {
+      "recording_a": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_NM_C_O1_BAP_TX_PL_1",
+      "recording_b": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_NM_C_O1_BAP_TX_PL_3",
+      "index_a": 105,
+      "index_b": 95,
+      "hamming_distance": 1,
+      "gray32_mae": 2.306640625
+    },
+    {
+      "recording_a": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_NM_C_O1_BDP_T0_PL_1",
+      "recording_b": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_NM_C_O1_BDP_T0_PL_2",
+      "index_a": 0,
+      "index_b": 92,
+      "hamming_distance": 0,
+      "gray32_mae": 2.201171875
+    }
+  ],
+  "limitations": "Screening heuristic; similar thermal subjects/background can match. Candidate absence does not establish independent subjects/sessions or eliminate unsampled near duplicates."
+}

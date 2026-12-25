@@ -1,0 +1,2306 @@
+{
+  "preregistration": "research/preregistration_oviedo_v1.md",
+  "epochs": 10,
+  "folds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "full_run": true,
+  "seed_rule": "2026 + fold",
+  "n_unique_frames": 130127,
+  "unique_frames_per_class": {
+    "Ceramic_Knife": 20179,
+    "Flour": 23471,
+    "Gun": 29002,
+    "Metal_Knife": 21760,
+    "NoObject": 14685,
+    "Synthetic_Bomb": 21030
+  },
+  "device": "mps",
+  "torch": "2.9.0",
+  "models": {
+    "M0": {
+      "folds": {
+        "0": {
+          "best_epoch": 0,
+          "val_curve": [],
+          "auroc_T1": 0.8806945716100718,
+          "auroc_T2": 0.9099703286396112,
+          "auroc_T3": 0.8219174656844935,
+          "val_auroc_T1": 0.8847587359697128,
+          "acc_T4_frame": 0.5675029429075927,
+          "majority_vote_acc_T4": 0.68,
+          "majority_vote_windows": 300,
+          "op_threshold": 0.43927663564682007,
+          "op_val_sensitivity": 0.900061775001716,
+          "op_test_sensitivity": 0.8891033254156769,
+          "op_far_flour": 0.22302158273381295,
+          "op_far_noobject": 0.5755530558680165,
+          "alarm_fraction_per_recording": {
+            "Ceramic_Knife|block0": 0.904226618705036,
+            "Flour|block0": 0.22302158273381295,
+            "Gun|block0": 0.9126667821867961,
+            "Metal_Knife|block0": 0.959244718638998,
+            "NoObject|block0": 0.5755530558680165,
+            "Synthetic_Bomb|block0": 0.7644396551724137
+          }
+        },
+        "1": {
+          "best_epoch": 0,
+          "val_curve": [],
+          "auroc_T1": 0.9069991025147566,
+          "auroc_T2": 0.9303667883827595,
+          "auroc_T3": 0.8915917068605572,
+          "val_auroc_T1": 0.9339851504876988,
+          "acc_T4_frame": 0.612332675005486,
+          "majority_vote_acc_T4": 0.7666666666666667,
+          "majority_vote_windows": 300,
+          "op_threshold": 0.5083745121955872,
+          "op_val_sensitivity": 0.9000106769165065,
+          "op_test_sensitivity": 0.8787837188551033,
+          "op_far_flour": 0.21455020692659552,
+          "op_far_noobject": 0.43089655172413793,
+          "alarm_fraction_per_recording": {
+            "Ceramic_Knife|block1": 0.8951354500436935,
+            "Flour|block1": 0.21455020692659552,
+            "Gun|block1": 0.8823142669296515,
+            "Metal_Knife|block1": 0.9520431328036323,
+            "NoObject|block1": 0.43089655172413793,
+            "Synthetic_Bomb|block1": 0.7704165300098393
+          }
+        },
+        "2": {
+          "best_epoch": 0,
+          "val_curve": [],
+          "auroc_T1": 0.9199316902894691,
+          "auroc_T2": 0.9551591730382981,
+          "auroc_T3": 0.8430274516334971,
+          "val_auroc_T1": 0.9310634476046438,
+          "acc_T4_frame": 0.5802930402930403,
+          "majority_vote_acc_T4": 0.7766666666666666,
+          "majority_vote_windows": 300,
+          "op_threshold": 0.5021207928657532,
+          "op_val_sensitivity": 0.9,
+          "op_test_sensitivity": 0.8785500747384155,
+          "op_far_flour": 0.21547483919788119,
+          "op_far_noobject": 0.3171846435100548,
+          "alarm_fraction_per_recording": {
+            "Ceramic_Knife|block2": 0.912747102931152,
+            "Flour|block2": 0.21547483919788119,
+            "Gun|block2": 0.8969355084616557,
+            "Metal_Knife|block2": 0.9216041397153946,
+            "NoObject|block2": 0.3171846435100548,
+            "Synthetic_Bomb|block2": 0.7665728180189404
+          }
+        },
+        "3": {
+          "best_epoch": 0,
+          "val_curve": [],
+          "auroc_T1": 0.9349106300033387,
+          "auroc_T2": 0.9422845758070032,
+          "auroc_T3": 0.8546958915115846,
+          "val_auroc_T1": 0.9295424721228093,
+          "acc_T4_frame": 0.5807316811500912,
+          "majority_vote_acc_T4": 0.7166666666666667,
+          "majority_vote_windows": 300,
+          "op_threshold": 0.4814818203449249,
+          "op_val_sensitivity": 0.9000113173381621,
+          "op_test_sensitivity": 0.9036556036556036,
+          "op_far_flour": 0.16297322253000923,
+          "op_far_noobject": 0.33755719816965857,
+          "alarm_fraction_per_recording": {
+            "Ceramic_Knife|block3": 0.96355165798849,
+            "Flour|block3": 0.16297322253000923,
+            "Gun|block3": 0.9412823708627613,
+            "Metal_Knife|block3": 0.8814900598340089,
+            "NoObject|block3": 0.33755719816965857,
+            "Synthetic_Bomb|block3": 0.8244355349229795
+          }
+        },
+        "4": {
+          "best_epoch": 0,
+          "val_curve": [],
+          "auroc_T1": 0.9235585607930804,
+          "auroc_T2": 0.914169298716983,
+          "auroc_T3": 0.8444840460486285,
+          "val_auroc_T1": 0.8946893676180566,
+          "acc_T4_frame": 0.5870255071299457,
+          "majority_vote_acc_T4": 0.7066666666666667,
+          "majority_vote_windows": 300,
+          "op_threshold": 0.4094039499759674,
+          "op_val_sensitivity": 0.9000395882818686,
+          "op_test_sensitivity": 0.9277387958352196,
+          "op_far_flour": 0.3539269129820311,
+          "op_far_noobject": 0.38898678414096916,
+          "alarm_fraction_per_recording": {
+            "Ceramic_Knife|block4": 0.9583333333333334,
+            "Flour|block4": 0.3539269129820311,
+            "Gun|block4": 0.9263502454991817,
+            "Metal_Knife|block4": 0.9500130174433741,
+            "NoObject|block4": 0.38898678414096916,
+            "Synthetic_Bomb|block4": 0.8832800851970181
+          }
+        }
+      },
+      "mean_fold": {
+        "auroc_T1": 0.9132189110421434,
+        "auroc_T2": 0.9303900329169311,
+        "auroc_T3": 0.8511433123477522,
+        "val_auroc_T1": 0.9148078347605842,
+        "acc_T4_frame": 0.5855771692972311,
+        "majority_vote_acc_T4": 0.7293333333333334,
+        "op_test_sensitivity": 0.8955663037000038,
+        "op_far_flour": 0.23398935287406603,
+        "op_far_noobject": 0.4100356466825675
+      },
+      "band": {
+        "T1": "promising",
+        "T2": "promising",
+        "T3": "uncertain"
+      },
+      "pooled": {
+        "T1": {
+          "auroc": 0.9129018794523339,
+          "ci95_cluster_bootstrap": [
+            0.8819430614214244,
+            0.9382665570036743
+          ],
+          "n_frames": 130127,
+          "n_clusters": 30
+        },
+        "T2": {
+          "auroc": 0.9303231277414867,
+          "ci95_cluster_bootstrap": [
+            0.91042392739352,
+            0.9480764487197224
+          ],
+          "n_frames": 58335,
+          "n_clusters": 15
+        },
+        "T3": {
+          "auroc": 0.850712036142864,
+          "ci95_cluster_bootstrap": [
+            0.7993457683349264,
+            0.8932892055091141
+          ],
+          "n_frames": 130127,
+          "n_clusters": 30
+        },
+        "T4_frame_accuracy": 0.5846134929722502
+      },
+      "recording_level": {
+        "T1": {
+          "auroc": 1.0,
+          "n_pos": 20,
+          "n_neg": 10
+        },
+        "mean_score_table": {
+          "T1": {
+            "Ceramic_Knife|block0": 0.8323947635961683,
+            "Ceramic_Knife|block1": 0.8601284038168051,
+            "Ceramic_Knife|block2": 0.8693197419279897,
+            "Ceramic_Knife|block3": 0.9229835787321989,
+            "Ceramic_Knife|block4": 0.9123305989439878,
+            "Flour|block0": 0.35373654412432043,
+            "Flour|block1": 0.3769535631399039,
+            "Flour|block2": 0.4005240644862142,
+            "Flour|block3": 0.33957428510781523,
+            "Flour|block4": 0.3804946334349274,
+            "Gun|block0": 0.8574974041239547,
+            "Gun|block1": 0.8404635687505836,
+            "Gun|block2": 0.8934632860968109,
+            "Gun|block3": 0.911008976911668,
+            "Gun|block4": 0.8645791295342721,
+            "Metal_Knife|block0": 0.9197704202954647,
+            "Metal_Knife|block1": 0.946991074365161,
+            "Metal_Knife|block2": 0.92967458501516,
+            "Metal_Knife|block3": 0.8657943832065534,
+            "Metal_Knife|block4": 0.9311687959703857,
+            "NoObject|block0": 0.536452857234816,
+            "NoObject|block1": 0.49737961949562204,
+            "NoObject|block2": 0.4217030473863893,
+            "NoObject|block3": 0.4227878512425852,
+            "NoObject|block4": 0.3997554328243375,
+            "Synthetic_Bomb|block0": 0.6346543425694108,
+            "Synthetic_Bomb|block1": 0.7120308355156731,
+            "Synthetic_Bomb|block2": 0.6584303773804214,
+            "Synthetic_Bomb|block3": 0.6767306671530718,
+            "Synthetic_Bomb|block4": 0.6955712277700091
+          },
+          "T2": {
+            "Ceramic_Knife|block0": 0.4487254782215518,
+            "Ceramic_Knife|block1": 0.4637918538387356,
+            "Ceramic_Knife|block2": 0.5238506504973802,
+            "Ceramic_Knife|block3": 0.565873716569731,
+            "Ceramic_Knife|block4": 0.547686505718224,
+            "Flour|block0": 0.04866548132397326,
+            "Flour|block1": 0.05500207991622542,
+            "Flour|block2": 0.04008132358782274,
+            "Flour|block3": 0.043278615066651184,
+            "Flour|block4": 0.05567469840880401,
+            "NoObject|block0": 0.10581365679759137,
+            "NoObject|block1": 0.07916879327993455,
+            "NoObject|block2": 0.07311535600862551,
+            "NoObject|block3": 0.08836828946530627,
+            "NoObject|block4": 0.06543302126249323
+          },
+          "T3": {
+            "Ceramic_Knife|block0": 0.8892325593440009,
+            "Ceramic_Knife|block1": 0.9089167706045506,
+            "Ceramic_Knife|block2": 0.9347201276099077,
+            "Ceramic_Knife|block3": 0.9598527959958597,
+            "Ceramic_Knife|block4": 0.9497872188953917,
+            "Flour|block0": 0.8586494142825489,
+            "Flour|block1": 0.8832231987486008,
+            "Flour|block2": 0.867268009609541,
+            "Flour|block3": 0.9110244206829634,
+            "Flour|block4": 0.8554380992230035,
+            "Gun|block0": 0.9553695526461402,
+            "Gun|block1": 0.9519155239121004,
+            "Gun|block2": 0.9738400658695667,
+            "Gun|block3": 0.9750106885333815,
+            "Gun|block4": 0.9588644329745036,
+            "Metal_Knife|block0": 0.9713632330928011,
+            "Metal_Knife|block1": 0.9831361421526629,
+            "Metal_Knife|block2": 0.9707737353378557,
+            "Metal_Knife|block3": 0.964165163598703,
+            "Metal_Knife|block4": 0.9780986022084867,
+            "NoObject|block0": 0.6923186507314879,
+            "NoObject|block1": 0.6542261315450586,
+            "NoObject|block2": 0.6371097065778512,
+            "NoObject|block3": 0.6811213179457696,
+            "NoObject|block4": 0.6664501658423356,
+            "Synthetic_Bomb|block0": 0.8195081279099244,
+            "Synthetic_Bomb|block1": 0.851243824397161,
+            "Synthetic_Bomb|block2": 0.8218631776498351,
+            "Synthetic_Bomb|block3": 0.8031982504181984,
+            "Synthetic_Bomb|block4": 0.8229209106633711
+          }
+        },
+        "T2": {
+          "auroc": 1.0,
+          "n_pos": 5,
+          "n_neg": 10
+        },
+        "T3": {
+          "auroc": 1.0,
+          "n_pos": 25,
+          "n_neg": 5
+        }
+      }
+    },
+    "M1_complex": {
+      "folds": {
+        "0": {
+          "best_epoch": 8,
+          "val_curve": [
+            0.9265399080011627,
+            0.96369979294046,
+            0.9656707257737297,
+            0.9569968451841464,
+            0.9465526225703788,
+            0.9582526085618963,
+            0.9721212109009787,
+            0.9779512809908435,
+            0.9760902614446662,
+            0.9606845522996601
+          ],
+          "auroc_T1": 0.9677464496813416,
+          "auroc_T2": 0.923007479910567,
+          "auroc_T3": 0.9687344497567775,
+          "val_auroc_T1": 0.9779512809908435,
+          "acc_T4_frame": 0.7395526780459094,
+          "majority_vote_acc_T4": 0.9166666666666666,
+          "majority_vote_windows": 300,
+          "op_threshold": 0.6518199443817139,
+          "op_val_sensitivity": 0.900061775001716,
+          "op_test_sensitivity": 0.8929136975455265,
+          "op_far_flour": 0.0786725458343003,
+          "op_far_noobject": 0.24821897262842144,
+          "alarm_fraction_per_recording": {
+            "Ceramic_Knife|block0": 0.9019784172661871,
+            "Flour|block0": 0.0786725458343003,
+            "Gun|block0": 0.8461271876624502,
+            "Metal_Knife|block0": 0.9042811740512245,
+            "NoObject|block0": 0.24821897262842144,
+            "Synthetic_Bomb|block0": 0.9293103448275862
+          }
+        },
+        "1": {
+          "best_epoch": 7,
+          "val_curve": [
+            0.9640975286477321,
+            0.9703761580616302,
+            0.9611834145716084,
+            0.974753525600574,
+            0.9613371288973985,
+            0.9454147036243495,
+            0.9753660432782979,
+            0.9652730050665009,
+            0.9698365799982175,
+            0.969511780172956
+          ],
+          "auroc_T1": 0.9808563159442129,
+          "auroc_T2": 0.8744421129077959,
+          "auroc_T3": 0.9860374055143618,
+          "val_auroc_T1": 0.9753660432782979,
+          "acc_T4_frame": 0.7706385780118499,
+          "majority_vote_acc_T4": 0.87,
+          "majority_vote_windows": 300,
+          "op_threshold": 0.6851867437362671,
+          "op_val_sensitivity": 0.9000106769165065,
+          "op_test_sensitivity": 0.900199052783307,
+          "op_far_flour": 0.06970159006752341,
+          "op_far_noobject": 0.10179310344827586,
+          "alarm_fraction_per_recording": {
+            "Ceramic_Knife|block1": 0.9178561025342267,
+            "Flour|block1": 0.06970159006752341,
+            "Gun|block1": 0.8496603111987727,
+            "Metal_Knife|block1": 0.9452326901248581,
+            "NoObject|block1": 0.10179310344827586,
+            "Synthetic_Bomb|block1": 0.9039029189898328
+          }
+        },
+        "2": {
+          "best_epoch": 6,
+          "val_curve": [
+            0.9663051719722568,
+            0.9562067703919092,
+            0.95728595696531,
+            0.9568088189724883,
+            0.9666656373403899,
+            0.9716241199511798,
+            0.970112602930113,
+            0.9622809488068097,
+            0.9434571428437314,
+            0.9636910084560998
+          ],
+          "auroc_T1": 0.9624339864246645,
+          "auroc_T2": 0.9620624058151626,
+          "auroc_T3": 0.966691521070755,
+          "val_auroc_T1": 0.9716241199511798,
+          "acc_T4_frame": 0.7141391941391941,
+          "majority_vote_acc_T4": 0.8933333333333333,
+          "majority_vote_windows": 300,
+          "op_threshold": 0.6634323596954346,
+          "op_val_sensitivity": 0.9,
+          "op_test_sensitivity": 0.8847960708947256,
+          "op_far_flour": 0.23117669315172154,
+          "op_far_noobject": 0.038086532602071906,
+          "alarm_fraction_per_recording": {
+            "Ceramic_Knife|block2": 0.8709384230856624,
+            "Flour|block2": 0.23117669315172154,
+            "Gun|block2": 0.88565330080805,
+            "Metal_Knife|block2": 0.9668822768434671,
+            "NoObject|block2": 0.038086532602071906,
+            "Synthetic_Bomb|block2": 0.8177629895060149
+          }
+        },
+        "3": {
+          "best_epoch": 10,
+          "val_curve": [
+            0.9582025263908794,
+            0.9591634895181361,
+            0.9656921975766889,
+            0.9691593682396414,
+            0.9711167522489116,
+            0.905418123547415,
+            0.9742773574831719,
+            0.9725272086170085,
+            0.9743167676102827,
+            0.9778558761506222
+          ],
+          "auroc_T1": 0.9775183640860484,
+          "auroc_T2": 0.9392417219394446,
+          "auroc_T3": 0.9765136769663654,
+          "val_auroc_T1": 0.9778558761506222,
+          "acc_T4_frame": 0.7949075564138326,
+          "majority_vote_acc_T4": 0.9033333333333333,
+          "majority_vote_windows": 300,
+          "op_threshold": 0.665235698223114,
+          "op_val_sensitivity": 0.9000113173381621,
+          "op_test_sensitivity": 0.9057239057239057,
+          "op_far_flour": 0.08748845798707294,
+          "op_far_noobject": 0.11897219288982752,
+          "alarm_fraction_per_recording": {
+            "Ceramic_Knife|block3": 0.923266648396821,
+            "Flour|block3": 0.08748845798707294,
+            "Gun|block3": 0.9146932557817476,
+            "Metal_Knife|block3": 0.8967380814514573,
+            "NoObject|block3": 0.11897219288982752,
+            "Synthetic_Bomb|block3": 0.8883730744882886
+          }
+        },
+        "4": {
+          "best_epoch": 10,
+          "val_curve": [
+            0.9560864280689544,
+            0.9737927319069748,
+            0.9703171591140215,
+            0.9772841377427052,
+            0.9680409357646077,
+            0.9780721189139826,
+            0.9747646728893362,
+            0.9736467834577731,
+            0.9739588972790774,
+            0.9797818286154271
+          ],
+          "auroc_T1": 0.9856933639378308,
+          "auroc_T2": 0.9790044774839112,
+          "auroc_T3": 0.9907613210991311,
+          "val_auroc_T1": 0.9797818286154271,
+          "acc_T4_frame": 0.8338220526210083,
+          "majority_vote_acc_T4": 0.9633333333333334,
+          "majority_vote_windows": 300,
+          "op_threshold": 0.6675834059715271,
+          "op_val_sensitivity": 0.9000395882818686,
+          "op_test_sensitivity": 0.9481100045269353,
+          "op_far_flour": 0.134867756915001,
+          "op_far_noobject": 0.05418502202643172,
+          "alarm_fraction_per_recording": {
+            "Ceramic_Knife|block4": 0.972693032015066,
+            "Flour|block4": 0.134867756915001,
+            "Gun|block4": 0.929214402618658,
+            "Metal_Knife|block4": 0.9770892996615465,
+            "NoObject|block4": 0.05418502202643172,
+            "Synthetic_Bomb|block4": 0.9218317358892438
+          }
+        }
+      },
+      "mean_fold": {
+        "auroc_T1": 0.9748496960148195,
+        "auroc_T2": 0.9355516396113762,
+        "auroc_T3": 0.9777476748814781,
+        "val_auroc_T1": 0.9765158297972741,
+        "acc_T4_frame": 0.770612011846359,
+        "majority_vote_acc_T4": 0.9093333333333333,
+        "op_test_sensitivity": 0.9063485462948799,
+        "op_far_flour": 0.12038140879112384,
+        "op_far_noobject": 0.11225116471900569
+      },
+      "band": {
+        "T1": "promising",
+        "T2": "promising",
+        "T3": "promising"
+      },
+      "pooled": {
+        "T1": {
+          "auroc": 0.9739236973800119,
+          "ci95_cluster_bootstrap": [
+            0.9647078210198209,
+            0.9817633395261772
+          ],
+          "n_frames": 130127,
+          "n_clusters": 30
+        },
+        "T2": {
+          "auroc": 0.9374516387380019,
+          "ci95_cluster_bootstrap": [
+            0.8953808057077237,
+            0.9688257724816876
+          ],
+          "n_frames": 58335,
+          "n_clusters": 15
+        },
+        "T3": {
+          "auroc": 0.9766909922330349,
+          "ci95_cluster_bootstrap": [
+            0.9669824351601893,
+            0.9863540634735825
+          ],
+          "n_frames": 130127,
+          "n_clusters": 30
+        },
+        "T4_frame_accuracy": 0.7695943193956674
+      },
+      "recording_level": {
+        "T1": {
+          "auroc": 1.0,
+          "n_pos": 20,
+          "n_neg": 10
+        },
+        "mean_score_table": {
+          "T1": {
+            "Ceramic_Knife|block0": 0.9149986518255482,
+            "Ceramic_Knife|block1": 0.9576918694817079,
+            "Ceramic_Knife|block2": 0.9207366151068649,
+            "Ceramic_Knife|block3": 0.9384294924827307,
+            "Ceramic_Knife|block4": 0.9729669425599698,
+            "Flour|block0": 0.15910961017821568,
+            "Flour|block1": 0.18629389061039223,
+            "Flour|block2": 0.32164243932493997,
+            "Flour|block3": 0.16117580025728204,
+            "Flour|block4": 0.20248484059437208,
+            "Gun|block0": 0.9073773678360703,
+            "Gun|block1": 0.9189454739264908,
+            "Gun|block2": 0.935032582196462,
+            "Gun|block3": 0.9424924346378148,
+            "Gun|block4": 0.936627671892302,
+            "Metal_Knife|block0": 0.9408863632042037,
+            "Metal_Knife|block1": 0.9685190466177628,
+            "Metal_Knife|block2": 0.9631066885120193,
+            "Metal_Knife|block3": 0.9164111359216398,
+            "Metal_Knife|block4": 0.9692027766788046,
+            "NoObject|block0": 0.3657739946264967,
+            "NoObject|block1": 0.28297506752676044,
+            "NoObject|block2": 0.22171574857663368,
+            "NoObject|block3": 0.19613701851641677,
+            "NoObject|block4": 0.19794040447851544,
+            "Synthetic_Bomb|block0": 0.9496829474441193,
+            "Synthetic_Bomb|block1": 0.9429340054531221,
+            "Synthetic_Bomb|block2": 0.8758966965221359,
+            "Synthetic_Bomb|block3": 0.9058218589792786,
+            "Synthetic_Bomb|block4": 0.9251447141819155
+          },
+          "T2": {
+            "Ceramic_Knife|block0": 0.6588705293943087,
+            "Ceramic_Knife|block1": 0.4517072494205168,
+            "Ceramic_Knife|block2": 0.7493802188323534,
+            "Ceramic_Knife|block3": 0.601801994936424,
+            "Ceramic_Knife|block4": 0.8539055257527429,
+            "Flour|block0": 0.020279654892308874,
+            "Flour|block1": 0.03678905352158541,
+            "Flour|block2": 0.037152714165384834,
+            "Flour|block3": 0.025839243343702047,
+            "Flour|block4": 0.044643850572285475,
+            "NoObject|block0": 0.18978938284828403,
+            "NoObject|block1": 0.11767805568087075,
+            "NoObject|block2": 0.0822936859004895,
+            "NoObject|block3": 0.06461191931434863,
+            "NoObject|block4": 0.09921822823335479
+          },
+          "T3": {
+            "Ceramic_Knife|block0": 0.9410370879483295,
+            "Ceramic_Knife|block1": 0.9792676603255,
+            "Ceramic_Knife|block2": 0.9619084166001177,
+            "Ceramic_Knife|block3": 0.9594395092027296,
+            "Ceramic_Knife|block4": 0.982654916009429,
+            "Flour|block0": 0.9649306012848796,
+            "Flour|block1": 0.9722436026949375,
+            "Flour|block2": 0.9545073169235998,
+            "Flour|block3": 0.9564383223872986,
+            "Flour|block4": 0.9401041869560733,
+            "Gun|block0": 0.9729670605607224,
+            "Gun|block1": 0.9718662176755549,
+            "Gun|block2": 0.9823788665462229,
+            "Gun|block3": 0.9763079687595478,
+            "Gun|block4": 0.9668799582182898,
+            "Metal_Knife|block0": 0.9722065358644862,
+            "Metal_Knife|block1": 0.9872618503186738,
+            "Metal_Knife|block2": 0.9847925811408408,
+            "Metal_Knife|block3": 0.9536424363511935,
+            "Metal_Knife|block4": 0.9775954678201739,
+            "NoObject|block0": 0.3854835869400379,
+            "NoObject|block1": 0.33201402722869133,
+            "NoObject|block2": 0.30413283142480263,
+            "NoObject|block3": 0.2533006070716632,
+            "NoObject|block4": 0.2180534896870951,
+            "Synthetic_Bomb|block0": 0.9871712731004789,
+            "Synthetic_Bomb|block1": 0.9742631914381826,
+            "Synthetic_Bomb|block2": 0.9716951400785303,
+            "Synthetic_Bomb|block3": 0.9784099127862255,
+            "Synthetic_Bomb|block4": 0.9687264398089486
+          }
+        },
+        "T2": {
+          "auroc": 1.0,
+          "n_pos": 5,
+          "n_neg": 10
+        },
+        "T3": {
+          "auroc": 1.0,
+          "n_pos": 25,
+          "n_neg": 5
+        }
+      }
+    },
+    "M1_magnitude": {
+      "folds": {
+        "0": {
+          "best_epoch": 6,
+          "val_curve": [
+            0.9569249147009734,
+            0.9710748521139342,
+            0.970654259290461,
+            0.9615935915336368,
+            0.9741708871452992,
+            0.9780582660974072,
+            0.9761784243237516,
+            0.9738574298057064,
+            0.9780242223437567,
+            0.9744932710494993
+          ],
+          "auroc_T1": 0.9733367941867876,
+          "auroc_T2": 0.9592568598504224,
+          "auroc_T3": 0.9750529384055406,
+          "val_auroc_T1": 0.9780582660974072,
+          "acc_T4_frame": 0.826074161271336,
+          "majority_vote_acc_T4": 0.95,
+          "majority_vote_windows": 300,
+          "op_threshold": 0.6445848345756531,
+          "op_val_sensitivity": 0.900061775001716,
+          "op_test_sensitivity": 0.8796021377672208,
+          "op_far_flour": 0.09816662798793223,
+          "op_far_noobject": 0.08736407949006374,
+          "alarm_fraction_per_recording": {
+            "Ceramic_Knife|block0": 0.7371852517985612,
+            "Flour|block0": 0.09816662798793223,
+            "Gun|block0": 0.9107607000519841,
+            "Metal_Knife|block0": 0.911198354832679,
+            "NoObject|block0": 0.08736407949006374,
+            "Synthetic_Bomb|block0": 0.940948275862069
+          }
+        },
+        "1": {
+          "best_epoch": 7,
+          "val_curve": [
+            0.9755686373951673,
+            0.9772885518183357,
+            0.9745428565048341,
+            0.9759779472327047,
+            0.9816945307021663,
+            0.9806055145027618,
+            0.9842075314181478,
+            0.9785245407330845,
+            0.982359566896016,
+            0.9781220472743158
+          ],
+          "auroc_T1": 0.978476753638446,
+          "auroc_T2": 0.9787555120400512,
+          "auroc_T3": 0.9882281693182636,
+          "val_auroc_T1": 0.9842075314181478,
+          "acc_T4_frame": 0.8469168312486285,
+          "majority_vote_acc_T4": 0.9533333333333334,
+          "majority_vote_windows": 300,
+          "op_threshold": 0.6455158591270447,
+          "op_val_sensitivity": 0.9000106769165065,
+          "op_test_sensitivity": 0.8967671082435308,
+          "op_far_flour": 0.1411457198867349,
+          "op_far_noobject": 0.08055172413793103,
+          "alarm_fraction_per_recording": {
+            "Ceramic_Knife|block1": 0.9236819108651325,
+            "Flour|block1": 0.1411457198867349,
+            "Gun|block1": 0.8669734823580978,
+            "Metal_Knife|block1": 0.9353007945516458,
+            "NoObject|block1": 0.08055172413793103,
+            "Synthetic_Bomb|block1": 0.8665136110200066
+          }
+        },
+        "2": {
+          "best_epoch": 10,
+          "val_curve": [
+            0.9742264545972896,
+            0.9746517675208599,
+            0.9681567589486173,
+            0.9824499836280124,
+            0.9826258978357124,
+            0.9719813531677466,
+            0.9824312244080821,
+            0.9790662964579039,
+            0.9843649160810739,
+            0.9845317909935225
+          ],
+          "auroc_T1": 0.9760253628107944,
+          "auroc_T2": 0.9798169968585784,
+          "auroc_T3": 0.971334557684215,
+          "val_auroc_T1": 0.9845317909935225,
+          "acc_T4_frame": 0.8186813186813187,
+          "majority_vote_acc_T4": 0.9533333333333334,
+          "majority_vote_windows": 300,
+          "op_threshold": 0.7088974714279175,
+          "op_val_sensitivity": 0.9,
+          "op_test_sensitivity": 0.864029468289558,
+          "op_far_flour": 0.10348089292470677,
+          "op_far_noobject": 0.012797074954296161,
+          "alarm_fraction_per_recording": {
+            "Ceramic_Knife|block2": 0.80595319245626,
+            "Flour|block2": 0.10348089292470677,
+            "Gun|block2": 0.8690349138588199,
+            "Metal_Knife|block2": 0.9508408796895214,
+            "NoObject|block2": 0.012797074954296161,
+            "Synthetic_Bomb|block2": 0.8351676478116201
+          }
+        },
+        "3": {
+          "best_epoch": 7,
+          "val_curve": [
+            0.9724579735512413,
+            0.9779096660189738,
+            0.971793567615447,
+            0.9784405765634614,
+            0.9747993369979594,
+            0.9649739978554247,
+            0.982889212550798,
+            0.9702767967398546,
+            0.9804340881547158,
+            0.9816503102953087
+          ],
+          "auroc_T1": 0.9828041456300204,
+          "auroc_T2": 0.9642312183064311,
+          "auroc_T3": 0.9817459680952657,
+          "val_auroc_T1": 0.982889212550798,
+          "acc_T4_frame": 0.8242677824267782,
+          "majority_vote_acc_T4": 0.93,
+          "majority_vote_windows": 300,
+          "op_threshold": 0.7101727724075317,
+          "op_val_sensitivity": 0.9000113173381621,
+          "op_test_sensitivity": 0.8890331890331891,
+          "op_far_flour": 0.055401662049861494,
+          "op_far_noobject": 0.08764519535374868,
+          "alarm_fraction_per_recording": {
+            "Ceramic_Knife|block3": 0.9221704576596328,
+            "Flour|block3": 0.055401662049861494,
+            "Gun|block3": 0.897521118958593,
+            "Metal_Knife|block3": 0.8635398571704305,
+            "NoObject|block3": 0.08764519535374868,
+            "Synthetic_Bomb|block3": 0.8784553703312935
+          }
+        },
+        "4": {
+          "best_epoch": 8,
+          "val_curve": [
+            0.9732226785240835,
+            0.9789755209808814,
+            0.9757541068302498,
+            0.9793449373647097,
+            0.978136270402493,
+            0.9825455529125535,
+            0.9826894406543507,
+            0.9830462941713519,
+            0.9712957220253401,
+            0.9821063420359454
+          ],
+          "auroc_T1": 0.986129640821562,
+          "auroc_T2": 0.985219975006603,
+          "auroc_T3": 0.9899101613649086,
+          "val_auroc_T1": 0.9830462941713519,
+          "acc_T4_frame": 0.8498895360514159,
+          "majority_vote_acc_T4": 0.97,
+          "majority_vote_windows": 300,
+          "op_threshold": 0.6649289131164551,
+          "op_val_sensitivity": 0.9000395882818686,
+          "op_test_sensitivity": 0.9508261656858307,
+          "op_far_flour": 0.13062790228144558,
+          "op_far_noobject": 0.0947136563876652,
+          "alarm_fraction_per_recording": {
+            "Ceramic_Knife|block4": 0.9653954802259888,
+            "Flour|block4": 0.13062790228144558,
+            "Gun|block4": 0.9414893617021277,
+            "Metal_Knife|block4": 0.9901067430356678,
+            "NoObject|block4": 0.0947136563876652,
+            "Synthetic_Bomb|block4": 0.9152289669861555
+          }
+        }
+      },
+      "mean_fold": {
+        "auroc_T1": 0.979354539417522,
+        "auroc_T2": 0.9734561124124171,
+        "auroc_T3": 0.9812543589736388,
+        "val_auroc_T1": 0.9825466190462453,
+        "acc_T4_frame": 0.8331659259358954,
+        "majority_vote_acc_T4": 0.9513333333333334,
+        "op_test_sensitivity": 0.896051613803866,
+        "op_far_flour": 0.10576456102613621,
+        "op_far_noobject": 0.07261434606474096
+      },
+      "band": {
+        "T1": "promising",
+        "T2": "promising",
+        "T3": "promising"
+      },
+      "pooled": {
+        "T1": {
+          "auroc": 0.978248199357371,
+          "ci95_cluster_bootstrap": [
+            0.9695225814628919,
+            0.9848456064711906
+          ],
+          "n_frames": 130127,
+          "n_clusters": 30
+        },
+        "T2": {
+          "auroc": 0.9700350239920278,
+          "ci95_cluster_bootstrap": [
+            0.9509083344272581,
+            0.9859307225797584
+          ],
+          "n_frames": 58335,
+          "n_clusters": 15
+        },
+        "T3": {
+          "auroc": 0.9790609153277483,
+          "ci95_cluster_bootstrap": [
+            0.9686085238056051,
+            0.9875595502351875
+          ],
+          "n_frames": 130127,
+          "n_clusters": 30
+        },
+        "T4_frame_accuracy": 0.8323407133031577
+      },
+      "recording_level": {
+        "T1": {
+          "auroc": 1.0,
+          "n_pos": 20,
+          "n_neg": 10
+        },
+        "mean_score_table": {
+          "T1": {
+            "Ceramic_Knife|block0": 0.7661052445845788,
+            "Ceramic_Knife|block1": 0.94398316589938,
+            "Ceramic_Knife|block2": 0.8808249487376972,
+            "Ceramic_Knife|block3": 0.9590741842378352,
+            "Ceramic_Knife|block4": 0.96455814413465,
+            "Flour|block0": 0.13771463040690152,
+            "Flour|block1": 0.15833192381466876,
+            "Flour|block2": 0.15125351789567543,
+            "Flour|block3": 0.1727106697962238,
+            "Flour|block4": 0.17719599819699555,
+            "Gun|block0": 0.9088749534661394,
+            "Gun|block1": 0.9070700463981183,
+            "Gun|block2": 0.9347286265234351,
+            "Gun|block3": 0.955981869512555,
+            "Gun|block4": 0.9450289543791264,
+            "Metal_Knife|block0": 0.9184746738708195,
+            "Metal_Knife|block1": 0.9603135193596096,
+            "Metal_Knife|block2": 0.9548506259161589,
+            "Metal_Knife|block3": 0.9348823789879608,
+            "Metal_Knife|block4": 0.9790744255763638,
+            "NoObject|block0": 0.12469228733849778,
+            "NoObject|block1": 0.18038984093105656,
+            "NoObject|block2": 0.14097119987632234,
+            "NoObject|block3": 0.24349694539653022,
+            "NoObject|block4": 0.19499226222815116,
+            "Synthetic_Bomb|block0": 0.9643441680626109,
+            "Synthetic_Bomb|block1": 0.9202945065619441,
+            "Synthetic_Bomb|block2": 0.9111044779941488,
+            "Synthetic_Bomb|block3": 0.9491433339542192,
+            "Synthetic_Bomb|block4": 0.9325602386507807
+          },
+          "T2": {
+            "Ceramic_Knife|block0": 0.628047275124458,
+            "Ceramic_Knife|block1": 0.8663655229389292,
+            "Ceramic_Knife|block2": 0.7567819668737996,
+            "Ceramic_Knife|block3": 0.7352550844576047,
+            "Ceramic_Knife|block4": 0.8989848623939207,
+            "Flour|block0": 0.026416772366670206,
+            "Flour|block1": 0.03138457050928732,
+            "Flour|block2": 0.00985598725022656,
+            "Flour|block3": 0.020311066435348902,
+            "Flour|block4": 0.028793906991907255,
+            "NoObject|block0": 0.05298801263175467,
+            "NoObject|block1": 0.09294699978540001,
+            "NoObject|block2": 0.02727930727279798,
+            "NoObject|block3": 0.06879225792573805,
+            "NoObject|block4": 0.07538617955704764
+          },
+          "T3": {
+            "Ceramic_Knife|block0": 0.8008817871192909,
+            "Ceramic_Knife|block1": 0.9724375219967356,
+            "Ceramic_Knife|block2": 0.9186582023707552,
+            "Ceramic_Knife|block3": 0.9792280626078345,
+            "Ceramic_Knife|block4": 0.9764347341272931,
+            "Flour|block0": 0.9697533873532095,
+            "Flour|block1": 0.9731613980832182,
+            "Flour|block2": 0.9718171966445748,
+            "Flour|block3": 0.9776937091329229,
+            "Flour|block4": 0.9622173670061833,
+            "Gun|block0": 0.9778244885311158,
+            "Gun|block1": 0.9734616003328056,
+            "Gun|block2": 0.9756372535583616,
+            "Gun|block3": 0.9852913373717804,
+            "Gun|block4": 0.9800132836356954,
+            "Metal_Knife|block0": 0.95513392116494,
+            "Metal_Knife|block1": 0.9862337892262739,
+            "Metal_Knife|block2": 0.9739616561001516,
+            "Metal_Knife|block3": 0.9743999354145836,
+            "Metal_Knife|block4": 0.9890951092542382,
+            "NoObject|block0": 0.15086852731494466,
+            "NoObject|block1": 0.23161244719582488,
+            "NoObject|block2": 0.22577554325467,
+            "NoObject|block3": 0.31119349937620233,
+            "NoObject|block4": 0.22234997967410539,
+            "Synthetic_Bomb|block0": 0.9911634855229279,
+            "Synthetic_Bomb|block1": 0.9685978550438257,
+            "Synthetic_Bomb|block2": 0.9808379274914301,
+            "Synthetic_Bomb|block3": 0.988333134127238,
+            "Synthetic_Bomb|block4": 0.9774141070723565
+          }
+        },
+        "T2": {
+          "auroc": 1.0,
+          "n_pos": 5,
+          "n_neg": 10
+        },
+        "T3": {
+          "auroc": 1.0,
+          "n_pos": 25,
+          "n_neg": 5
+        }
+      }
+    },
+    "Cstd_complex": {
+      "folds": {
+        "0": {
+          "best_epoch": 9,
+          "val_curve": [
+            0.8821963607954172,
+            0.9491474207650222,
+            0.9515496524512873,
+            0.946438908078891,
+            0.951285101156816,
+            0.9504942417852047,
+            0.9465119079118719,
+            0.9432499148028958,
+            0.9597364776205469,
+            0.9568709584842983
+          ],
+          "auroc_T1": 0.9650191938756656,
+          "auroc_T2": 0.9531230018851891,
+          "auroc_T3": 0.9802370473972599,
+          "val_auroc_T1": 0.9597364776205469,
+          "acc_T4_frame": 0.8039655679811654,
+          "majority_vote_acc_T4": 0.97,
+          "majority_vote_windows": 300,
+          "op_threshold": 0.5402790307998657,
+          "op_val_sensitivity": 0.900061775001716,
+          "op_test_sensitivity": 0.9088974663499604,
+          "op_far_flour": 0.20236713854722674,
+          "op_far_noobject": 0.07424071991001124,
+          "alarm_fraction_per_recording": {
+            "Ceramic_Knife|block0": 0.856339928057554,
+            "Flour|block0": 0.20236713854722674,
+            "Gun|block0": 0.9247963957719633,
+            "Metal_Knife|block0": 0.8960553374462517,
+            "NoObject|block0": 0.07424071991001124,
+            "Synthetic_Bomb|block0": 0.9543103448275863
+          }
+        },
+        "1": {
+          "best_epoch": 6,
+          "val_curve": [
+            0.9552175846671503,
+            0.9457668499637024,
+            0.9600551636947754,
+            0.9671178916260077,
+            0.9639613693010837,
+            0.9742753229842012,
+            0.922701027969733,
+            0.9438830714149138,
+            0.9566426626704494,
+            0.9689541144061012
+          ],
+          "auroc_T1": 0.9739581617221825,
+          "auroc_T2": 0.9794280043259606,
+          "auroc_T3": 0.9845450075588511,
+          "val_auroc_T1": 0.9742753229842012,
+          "acc_T4_frame": 0.8123326750054861,
+          "majority_vote_acc_T4": 0.9466666666666667,
+          "majority_vote_windows": 300,
+          "op_threshold": 0.6336596608161926,
+          "op_val_sensitivity": 0.9000106769165065,
+          "op_test_sensitivity": 0.9086416363511566,
+          "op_far_flour": 0.16249183184491398,
+          "op_far_noobject": 0.08744827586206896,
+          "alarm_fraction_per_recording": {
+            "Ceramic_Knife|block1": 0.9504806291872997,
+            "Flour|block1": 0.16249183184491398,
+            "Gun|block1": 0.883629191321499,
+            "Metal_Knife|block1": 0.9770147559591373,
+            "NoObject|block1": 0.08744827586206896,
+            "Synthetic_Bomb|block1": 0.819940964250574
+          }
+        },
+        "2": {
+          "best_epoch": 7,
+          "val_curve": [
+            0.9627371884586439,
+            0.9553704847027027,
+            0.9685753929863786,
+            0.9694616831449399,
+            0.9690792834038338,
+            0.9490976295521116,
+            0.9751866852522088,
+            0.9205451446076011,
+            0.9700467059312731,
+            0.9627302681673238
+          ],
+          "auroc_T1": 0.966020591719498,
+          "auroc_T2": 0.9508463614181566,
+          "auroc_T3": 0.9672284875821094,
+          "val_auroc_T1": 0.9751866852522088,
+          "acc_T4_frame": 0.7983882783882784,
+          "majority_vote_acc_T4": 0.9666666666666667,
+          "majority_vote_windows": 300,
+          "op_threshold": 0.6708019375801086,
+          "op_val_sensitivity": 0.9,
+          "op_test_sensitivity": 0.8804719197095878,
+          "op_far_flour": 0.0510783200908059,
+          "op_far_noobject": 0.23735527117611213,
+          "alarm_fraction_per_recording": {
+            "Ceramic_Knife|block2": 0.9243353783231084,
+            "Flour|block2": 0.0510783200908059,
+            "Gun|block2": 0.9048635462722976,
+            "Metal_Knife|block2": 0.9216041397153946,
+            "NoObject|block2": 0.23735527117611213,
+            "Synthetic_Bomb|block2": 0.7494241105707704
+          }
+        },
+        "3": {
+          "best_epoch": 5,
+          "val_curve": [
+            0.9365554926866775,
+            0.9628366026751599,
+            0.9218155998389782,
+            0.9499934255086628,
+            0.965885123486684,
+            0.9544414778453744,
+            0.9599177972357931,
+            0.9318817634139522,
+            0.9542273368227232,
+            0.9171034945583706
+          ],
+          "auroc_T1": 0.973760666016347,
+          "auroc_T2": 0.9730405733843193,
+          "auroc_T3": 0.9487488174918646,
+          "val_auroc_T1": 0.965885123486684,
+          "acc_T4_frame": 0.7857168401101455,
+          "majority_vote_acc_T4": 0.9266666666666666,
+          "majority_vote_windows": 300,
+          "op_threshold": 0.5154951810836792,
+          "op_val_sensitivity": 0.9000113173381621,
+          "op_test_sensitivity": 0.9118807118807118,
+          "op_far_flour": 0.06578947368421052,
+          "op_far_noobject": 0.18760999648011265,
+          "alarm_fraction_per_recording": {
+            "Ceramic_Knife|block3": 0.9076459303918882,
+            "Flour|block3": 0.06578947368421052,
+            "Gun|block3": 0.9253565988090292,
+            "Metal_Knife|block3": 0.9133371935919706,
+            "NoObject|block3": 0.18760999648011265,
+            "Synthetic_Bomb|block3": 0.8930154040936906
+          }
+        },
+        "4": {
+          "best_epoch": 5,
+          "val_curve": [
+            0.958199323509129,
+            0.9759525873575366,
+            0.9772760935354878,
+            0.9710714879757404,
+            0.9804738432458396,
+            0.9733673465681681,
+            0.9784531015058074,
+            0.9595369921735964,
+            0.9660986427790883,
+            0.9682855959999945
+          ],
+          "auroc_T1": 0.9667530785572745,
+          "auroc_T2": 0.9720507283048788,
+          "auroc_T3": 0.9784023754472218,
+          "val_auroc_T1": 0.9804738432458396,
+          "acc_T4_frame": 0.814581241213095,
+          "majority_vote_acc_T4": 0.9866666666666667,
+          "majority_vote_windows": 300,
+          "op_threshold": 0.6373378038406372,
+          "op_val_sensitivity": 0.9000395882818686,
+          "op_test_sensitivity": 0.892428700769579,
+          "op_far_flour": 0.10216030688471633,
+          "op_far_noobject": 0.15198237885462554,
+          "alarm_fraction_per_recording": {
+            "Ceramic_Knife|block4": 0.9380885122410546,
+            "Flour|block4": 0.10216030688471633,
+            "Gun|block4": 0.8541325695581015,
+            "Metal_Knife|block4": 0.9567820879979172,
+            "NoObject|block4": 0.15198237885462554,
+            "Synthetic_Bomb|block4": 0.8383386581469648
+          }
+        }
+      },
+      "mean_fold": {
+        "auroc_T1": 0.9691023383781936,
+        "auroc_T2": 0.9656977338637007,
+        "auroc_T3": 0.9718323470954614,
+        "val_auroc_T1": 0.9711114905178961,
+        "acc_T4_frame": 0.8029969205396341,
+        "majority_vote_acc_T4": 0.9593333333333334,
+        "op_test_sensitivity": 0.900464087012199,
+        "op_far_flour": 0.11677741421037469,
+        "op_far_noobject": 0.1477273284565861
+      },
+      "band": {
+        "T1": "promising",
+        "T2": "promising",
+        "T3": "promising"
+      },
+      "pooled": {
+        "T1": {
+          "auroc": 0.967661054555421,
+          "ci95_cluster_bootstrap": [
+            0.9556393644662036,
+            0.9777666789500236
+          ],
+          "n_frames": 130127,
+          "n_clusters": 30
+        },
+        "T2": {
+          "auroc": 0.9606295941396833,
+          "ci95_cluster_bootstrap": [
+            0.927401807019957,
+            0.9812326495082782
+          ],
+          "n_frames": 58335,
+          "n_clusters": 15
+        },
+        "T3": {
+          "auroc": 0.969627075641361,
+          "ci95_cluster_bootstrap": [
+            0.9487525077478818,
+            0.985191370326981
+          ],
+          "n_frames": 130127,
+          "n_clusters": 30
+        },
+        "T4_frame_accuracy": 0.8023699923920478
+      },
+      "recording_level": {
+        "T1": {
+          "auroc": 1.0,
+          "n_pos": 20,
+          "n_neg": 10
+        },
+        "mean_score_table": {
+          "T1": {
+            "Ceramic_Knife|block0": 0.8157917260589215,
+            "Ceramic_Knife|block1": 0.9292887359778343,
+            "Ceramic_Knife|block2": 0.9425215357235279,
+            "Ceramic_Knife|block3": 0.8421414503400186,
+            "Ceramic_Knife|block4": 0.9424680834956454,
+            "Flour|block0": 0.2290736437726308,
+            "Flour|block1": 0.18875841755985853,
+            "Flour|block2": 0.1495970902240868,
+            "Flour|block3": 0.10548919122826231,
+            "Flour|block4": 0.19237848007287062,
+            "Gun|block0": 0.9126666196656006,
+            "Gun|block1": 0.8857605988472054,
+            "Gun|block2": 0.9322911022381991,
+            "Gun|block3": 0.9140246774704937,
+            "Gun|block4": 0.8840874791617345,
+            "Metal_Knife|block0": 0.8850334747900047,
+            "Metal_Knife|block1": 0.9547244821295616,
+            "Metal_Knife|block2": 0.9495667852610735,
+            "Metal_Knife|block3": 0.8809090645230991,
+            "Metal_Knife|block4": 0.9619953446017481,
+            "NoObject|block0": 0.10607140479246381,
+            "NoObject|block1": 0.13584466344049675,
+            "NoObject|block2": 0.3651137495661133,
+            "NoObject|block3": 0.22817101081763244,
+            "NoObject|block4": 0.3167355725493247,
+            "Synthetic_Bomb|block0": 0.9452286686202318,
+            "Synthetic_Bomb|block1": 0.8652431275402901,
+            "Synthetic_Bomb|block2": 0.8332541621079664,
+            "Synthetic_Bomb|block3": 0.870823906071124,
+            "Synthetic_Bomb|block4": 0.8705466849407076
+          },
+          "T2": {
+            "Ceramic_Knife|block0": 0.6282838325519535,
+            "Ceramic_Knife|block1": 0.7502069197642814,
+            "Ceramic_Knife|block2": 0.751257884041958,
+            "Ceramic_Knife|block3": 0.5482762722769161,
+            "Ceramic_Knife|block4": 0.8181554484912615,
+            "Flour|block0": 0.024417475986728897,
+            "Flour|block1": 0.022655270001010724,
+            "Flour|block2": 0.014157291865469768,
+            "Flour|block3": 0.009328243623069225,
+            "Flour|block4": 0.028541577159753306,
+            "NoObject|block0": 0.05979682317767732,
+            "NoObject|block1": 0.05716392071565998,
+            "NoObject|block2": 0.18017860668948169,
+            "NoObject|block3": 0.03789482958561397,
+            "NoObject|block4": 0.13018628221296497
+          },
+          "T3": {
+            "Ceramic_Knife|block0": 0.8529879310648958,
+            "Ceramic_Knife|block1": 0.9535225367951057,
+            "Ceramic_Knife|block2": 0.9732246504767703,
+            "Ceramic_Knife|block3": 0.88591964087589,
+            "Ceramic_Knife|block4": 0.9638701015074865,
+            "Flour|block0": 0.9586897184296381,
+            "Flour|block1": 0.9816557919171233,
+            "Flour|block2": 0.9738185455475736,
+            "Flour|block3": 0.9929173976898413,
+            "Flour|block4": 0.959659679860701,
+            "Gun|block0": 0.978221671304289,
+            "Gun|block1": 0.9814336422358118,
+            "Gun|block2": 0.9795905575127813,
+            "Gun|block3": 0.9935318587097397,
+            "Gun|block4": 0.9716985717601769,
+            "Metal_Knife|block0": 0.9306779418803449,
+            "Metal_Knife|block1": 0.9822641412799419,
+            "Metal_Knife|block2": 0.982168972688844,
+            "Metal_Knife|block3": 0.9749093647532868,
+            "Metal_Knife|block4": 0.9781708669608938,
+            "NoObject|block0": 0.1403466159630595,
+            "NoObject|block1": 0.18196984319463333,
+            "NoObject|block2": 0.4223420533412539,
+            "NoObject|block3": 0.3913610912588506,
+            "NoObject|block4": 0.39327180899832487,
+            "Synthetic_Bomb|block0": 0.9863157817997552,
+            "Synthetic_Bomb|block1": 0.9700934588824386,
+            "Synthetic_Bomb|block2": 0.9753911969751798,
+            "Synthetic_Bomb|block3": 0.9951915379364447,
+            "Synthetic_Bomb|block4": 0.974188234205571
+          }
+        },
+        "T2": {
+          "auroc": 1.0,
+          "n_pos": 5,
+          "n_neg": 10
+        },
+        "T3": {
+          "auroc": 1.0,
+          "n_pos": 25,
+          "n_neg": 5
+        }
+      }
+    },
+    "Cstd_magnitude": {
+      "folds": {
+        "0": {
+          "best_epoch": 8,
+          "val_curve": [
+            0.8994991257396977,
+            0.9330596126427356,
+            0.9655356618804128,
+            0.9372365180553366,
+            0.9709772739439619,
+            0.9703688682061784,
+            0.9610252028706963,
+            0.9717078361887089,
+            0.958469607207097,
+            0.9698681368043269
+          ],
+          "auroc_T1": 0.9739098765612856,
+          "auroc_T2": 0.9509070764460679,
+          "auroc_T3": 0.9781178365267054,
+          "val_auroc_T1": 0.9717078361887089,
+          "acc_T4_frame": 0.771740729841083,
+          "majority_vote_acc_T4": 0.96,
+          "majority_vote_windows": 300,
+          "op_threshold": 0.5108713507652283,
+          "op_val_sensitivity": 0.900061775001716,
+          "op_test_sensitivity": 0.9129057798891528,
+          "op_far_flour": 0.14388489208633093,
+          "op_far_noobject": 0.11136107986501688,
+          "alarm_fraction_per_recording": {
+            "Ceramic_Knife|block0": 0.9031025179856115,
+            "Flour|block0": 0.14388489208633093,
+            "Gun|block0": 0.9078149367527292,
+            "Metal_Knife|block0": 0.9291456346980744,
+            "NoObject|block0": 0.11136107986501688,
+            "Synthetic_Bomb|block0": 0.9099137931034482
+          }
+        },
+        "1": {
+          "best_epoch": 6,
+          "val_curve": [
+            0.9454671380261123,
+            0.9724500413020215,
+            0.9663479585905115,
+            0.910382560473118,
+            0.9630001259347785,
+            0.9797541556483081,
+            0.9795987341124791,
+            0.9651453848853941,
+            0.9718188253128855,
+            0.9790866676765375
+          ],
+          "auroc_T1": 0.97319517227994,
+          "auroc_T2": 0.9614655325721965,
+          "auroc_T3": 0.9852051328198114,
+          "val_auroc_T1": 0.9797541556483081,
+          "acc_T4_frame": 0.8116304586350669,
+          "majority_vote_acc_T4": 0.96,
+          "majority_vote_windows": 300,
+          "op_threshold": 0.6752277612686157,
+          "op_val_sensitivity": 0.9000106769165065,
+          "op_test_sensitivity": 0.900061775001716,
+          "op_far_flour": 0.13744282291439774,
+          "op_far_noobject": 0.09186206896551724,
+          "alarm_fraction_per_recording": {
+            "Ceramic_Knife|block1": 0.9376638508593067,
+            "Flour|block1": 0.13744282291439774,
+            "Gun|block1": 0.8735481043173351,
+            "Metal_Knife|block1": 0.9758796821793416,
+            "NoObject|block1": 0.09186206896551724,
+            "Synthetic_Bomb|block1": 0.8097736962938669
+          }
+        },
+        "2": {
+          "best_epoch": 9,
+          "val_curve": [
+            0.9659307989643972,
+            0.9300761962967455,
+            0.9713312615375909,
+            0.9795136611043485,
+            0.9343032839129312,
+            0.9768222578831808,
+            0.952726752364282,
+            0.9637163258590834,
+            0.983319023351088,
+            0.9785156471340773
+          ],
+          "auroc_T1": 0.9807755189768982,
+          "auroc_T2": 0.9649119247790005,
+          "auroc_T3": 0.9743404030361345,
+          "val_auroc_T1": 0.983319023351088,
+          "acc_T4_frame": 0.8120146520146521,
+          "majority_vote_acc_T4": 0.9466666666666667,
+          "majority_vote_windows": 300,
+          "op_threshold": 0.6060939431190491,
+          "op_val_sensitivity": 0.9,
+          "op_test_sensitivity": 0.8874119154388213,
+          "op_far_flour": 0.02989027620128642,
+          "op_far_noobject": 0.11669713589274833,
+          "alarm_fraction_per_recording": {
+            "Ceramic_Knife|block2": 0.9066121336059987,
+            "Flour|block2": 0.02989027620128642,
+            "Gun|block2": 0.8812318951059612,
+            "Metal_Knife|block2": 0.9391979301423027,
+            "NoObject|block2": 0.11669713589274833,
+            "Synthetic_Bomb|block2": 0.8249296135142052
+          }
+        },
+        "3": {
+          "best_epoch": 9,
+          "val_curve": [
+            0.9653253516146393,
+            0.960327903852232,
+            0.9688429747611608,
+            0.9397648660436422,
+            0.9700831774999221,
+            0.949599813877341,
+            0.9647592731821485,
+            0.9633298775471218,
+            0.973316080986452,
+            0.9718393352255417
+          ],
+          "auroc_T1": 0.9841715335023574,
+          "auroc_T2": 0.9775134189952983,
+          "auroc_T3": 0.9819931812655683,
+          "val_auroc_T1": 0.973316080986452,
+          "acc_T4_frame": 0.8158280585058828,
+          "majority_vote_acc_T4": 0.9733333333333334,
+          "majority_vote_windows": 300,
+          "op_threshold": 0.6881376504898071,
+          "op_val_sensitivity": 0.9000113173381621,
+          "op_test_sensitivity": 0.8989417989417989,
+          "op_far_flour": 0.034856879039704525,
+          "op_far_noobject": 0.07074973600844774,
+          "alarm_fraction_per_recording": {
+            "Ceramic_Knife|block3": 0.9016168813373527,
+            "Flour|block3": 0.034856879039704525,
+            "Gun|block3": 0.9159396205511702,
+            "Metal_Knife|block3": 0.855819339895773,
+            "NoObject|block3": 0.07074973600844774,
+            "Synthetic_Bomb|block3": 0.9181261869592741
+          }
+        },
+        "4": {
+          "best_epoch": 7,
+          "val_curve": [
+            0.961320107039314,
+            0.9767467364637131,
+            0.9769153349602211,
+            0.9781261477537282,
+            0.9800657841646419,
+            0.9775372500705961,
+            0.9818006550680265,
+            0.9702329254820963,
+            0.9729905350467523,
+            0.9758094018877981
+          ],
+          "auroc_T1": 0.9736099353662947,
+          "auroc_T2": 0.9793825658410189,
+          "auroc_T3": 0.9865415338184828,
+          "val_auroc_T1": 0.9818006550680265,
+          "acc_T4_frame": 0.8171520385619603,
+          "majority_vote_acc_T4": 0.9533333333333334,
+          "majority_vote_windows": 300,
+          "op_threshold": 0.8203613758087158,
+          "op_val_sensitivity": 0.9000395882818686,
+          "op_test_sensitivity": 0.9042553191489362,
+          "op_far_flour": 0.1504138905713709,
+          "op_far_noobject": 0.04889867841409692,
+          "alarm_fraction_per_recording": {
+            "Ceramic_Knife|block4": 0.9159604519774012,
+            "Flour|block4": 0.1504138905713709,
+            "Gun|block4": 0.8797054009819967,
+            "Metal_Knife|block4": 0.9484509242384795,
+            "NoObject|block4": 0.04889867841409692,
+            "Synthetic_Bomb|block4": 0.8830670926517572
+          }
+        }
+      },
+      "mean_fold": {
+        "auroc_T1": 0.9771324073373551,
+        "auroc_T2": 0.9668361037267162,
+        "auroc_T3": 0.9812396174933404,
+        "val_auroc_T1": 0.9779795502485167,
+        "acc_T4_frame": 0.805673187511729,
+        "majority_vote_acc_T4": 0.9586666666666666,
+        "op_test_sensitivity": 0.9007153176840852,
+        "op_far_flour": 0.0992977521626181,
+        "op_far_noobject": 0.08791373982916542
+      },
+      "band": {
+        "T1": "promising",
+        "T2": "promising",
+        "T3": "promising"
+      },
+      "pooled": {
+        "T1": {
+          "auroc": 0.9745326308429499,
+          "ci95_cluster_bootstrap": [
+            0.9624190617634388,
+            0.984131701310321
+          ],
+          "n_frames": 130127,
+          "n_clusters": 30
+        },
+        "T2": {
+          "auroc": 0.9635028589209913,
+          "ci95_cluster_bootstrap": [
+            0.9431425411978183,
+            0.979131882108896
+          ],
+          "n_frames": 58335,
+          "n_clusters": 15
+        },
+        "T3": {
+          "auroc": 0.9780560634454384,
+          "ci95_cluster_bootstrap": [
+            0.969247957720933,
+            0.9861536680965663
+          ],
+          "n_frames": 130127,
+          "n_clusters": 30
+        },
+        "T4_frame_accuracy": 0.8053363252822243
+      },
+      "recording_level": {
+        "T1": {
+          "auroc": 1.0,
+          "n_pos": 20,
+          "n_neg": 10
+        },
+        "mean_score_table": {
+          "T1": {
+            "Ceramic_Knife|block0": 0.8757175450035437,
+            "Ceramic_Knife|block1": 0.9381236549415439,
+            "Ceramic_Knife|block2": 0.9216696534333215,
+            "Ceramic_Knife|block3": 0.9341113400639588,
+            "Ceramic_Knife|block4": 0.9518418087579728,
+            "Flour|block0": 0.13403131588864017,
+            "Flour|block1": 0.18683328561360246,
+            "Flour|block2": 0.09684941887721346,
+            "Flour|block3": 0.13904498856297418,
+            "Flour|block4": 0.33177100420796984,
+            "Gun|block0": 0.8902462232109383,
+            "Gun|block1": 0.9054663424938754,
+            "Gun|block2": 0.9156329673172883,
+            "Gun|block3": 0.94494000299903,
+            "Gun|block4": 0.9524519697718441,
+            "Metal_Knife|block0": 0.9141641275555987,
+            "Metal_Knife|block1": 0.9628368085826389,
+            "Metal_Knife|block2": 0.9394403411515231,
+            "Metal_Knife|block3": 0.9178244390529777,
+            "Metal_Knife|block4": 0.9773869680837708,
+            "NoObject|block0": 0.12064779298517406,
+            "NoObject|block1": 0.19383378137916613,
+            "NoObject|block2": 0.1830214504593658,
+            "NoObject|block3": 0.22635027462136872,
+            "NoObject|block4": 0.21529598300454894,
+            "Synthetic_Bomb|block0": 0.8886926088618629,
+            "Synthetic_Bomb|block1": 0.8639817294411462,
+            "Synthetic_Bomb|block2": 0.8450290113374651,
+            "Synthetic_Bomb|block3": 0.9459320571730285,
+            "Synthetic_Bomb|block4": 0.9560411407480351
+          },
+          "T2": {
+            "Ceramic_Knife|block0": 0.6720331242466586,
+            "Ceramic_Knife|block1": 0.735860211044666,
+            "Ceramic_Knife|block2": 0.6489531989498555,
+            "Ceramic_Knife|block3": 0.7447230428197822,
+            "Ceramic_Knife|block4": 0.8229488712672016,
+            "Flour|block0": 0.033375141741169324,
+            "Flour|block1": 0.02741212505586228,
+            "Flour|block2": 0.018853333711477644,
+            "Flour|block3": 0.018732145604722077,
+            "Flour|block4": 0.04383728805489527,
+            "NoObject|block0": 0.08291427464227112,
+            "NoObject|block1": 0.11247069588766868,
+            "NoObject|block2": 0.08057636948514191,
+            "NoObject|block3": 0.08627278630854175,
+            "NoObject|block4": 0.08511849128796836
+          },
+          "T3": {
+            "Ceramic_Knife|block0": 0.9063689817082227,
+            "Ceramic_Knife|block1": 0.9621375192458229,
+            "Ceramic_Knife|block2": 0.9641598642362535,
+            "Ceramic_Knife|block3": 0.9582491210776377,
+            "Ceramic_Knife|block4": 0.9600481981349751,
+            "Flour|block0": 0.9038308565224955,
+            "Flour|block1": 0.9748159339876639,
+            "Flour|block2": 0.9690717562882993,
+            "Flour|block3": 0.9815128187933595,
+            "Flour|block4": 0.9569165142057112,
+            "Gun|block0": 0.9479021049846816,
+            "Gun|block1": 0.9762456362384102,
+            "Gun|block2": 0.9751535596664359,
+            "Gun|block3": 0.9855682151937663,
+            "Gun|block4": 0.9734284426657248,
+            "Metal_Knife|block0": 0.9434937455442287,
+            "Metal_Knife|block1": 0.9865540114519341,
+            "Metal_Knife|block2": 0.974650893182907,
+            "Metal_Knife|block3": 0.9736630537667069,
+            "Metal_Knife|block4": 0.9808358828736233,
+            "NoObject|block0": 0.13686534633092015,
+            "NoObject|block1": 0.25450155062725965,
+            "NoObject|block2": 0.256083399424309,
+            "NoObject|block3": 0.29769342653756603,
+            "NoObject|block4": 0.23377384217529545,
+            "Synthetic_Bomb|block0": 0.9376530224232581,
+            "Synthetic_Bomb|block1": 0.9628035140096428,
+            "Synthetic_Bomb|block2": 0.9783630813511602,
+            "Synthetic_Bomb|block3": 0.9858539205065733,
+            "Synthetic_Bomb|block4": 0.9754263715439647
+          }
+        },
+        "T2": {
+          "auroc": 1.0,
+          "n_pos": 5,
+          "n_neg": 10
+        },
+        "T3": {
+          "auroc": 1.0,
+          "n_pos": 25,
+          "n_neg": 5
+        }
+      }
+    },
+    "Cshuf_complex": {
+      "folds": {
+        "0": {
+          "best_epoch": 9,
+          "val_curve": [
+            0.8653786880120473,
+            0.8681168584467573,
+            0.8715968736021176,
+            0.9237671800236367,
+            0.901111625884227,
+            0.9309309507127985,
+            0.9156192399221967,
+            0.9134126574793032,
+            0.9423492883443612,
+            0.9357476990766765
+          ],
+          "auroc_T1": 0.9253885096714354,
+          "auroc_T2": 0.9302014344659594,
+          "auroc_T3": 0.8918156068073577,
+          "val_auroc_T1": 0.9423492883443612,
+          "acc_T4_frame": 0.5866318422601531,
+          "majority_vote_acc_T4": 0.7266666666666667,
+          "majority_vote_windows": 300,
+          "op_threshold": 0.49438968300819397,
+          "op_val_sensitivity": 0.900061775001716,
+          "op_test_sensitivity": 0.8527315914489311,
+          "op_far_flour": 0.12972847528428869,
+          "op_far_noobject": 0.2268466441694788,
+          "alarm_fraction_per_recording": {
+            "Ceramic_Knife|block0": 0.872751798561151,
+            "Flour|block0": 0.12972847528428869,
+            "Gun|block0": 0.8712528158031537,
+            "Metal_Knife|block0": 0.9543839970087867,
+            "NoObject|block0": 0.2268466441694788,
+            "Synthetic_Bomb|block0": 0.6933189655172414
+          }
+        },
+        "1": {
+          "best_epoch": 9,
+          "val_curve": [
+            0.9128414133466042,
+            0.9124624438714201,
+            0.9386379396053389,
+            0.9073160841317095,
+            0.9371752126361257,
+            0.943505117542782,
+            0.943344792451111,
+            0.9284874138992917,
+            0.94472444246757,
+            0.9408842043294647
+          ],
+          "auroc_T1": 0.944302660448754,
+          "auroc_T2": 0.9420099847093804,
+          "auroc_T3": 0.9187015765603628,
+          "val_auroc_T1": 0.94472444246757,
+          "acc_T4_frame": 0.6394996708360764,
+          "majority_vote_acc_T4": 0.83,
+          "majority_vote_windows": 300,
+          "op_threshold": 0.5675766468048096,
+          "op_val_sensitivity": 0.9000106769165065,
+          "op_test_sensitivity": 0.892991969249777,
+          "op_far_flour": 0.21781746896101067,
+          "op_far_noobject": 0.15282758620689654,
+          "alarm_fraction_per_recording": {
+            "Ceramic_Knife|block1": 0.8887270608796971,
+            "Flour|block1": 0.21781746896101067,
+            "Gun|block1": 0.9261450799912339,
+            "Metal_Knife|block1": 0.9863791146424518,
+            "NoObject|block1": 0.15282758620689654,
+            "Synthetic_Bomb|block1": 0.7402427025254181
+          }
+        },
+        "2": {
+          "best_epoch": 9,
+          "val_curve": [
+            0.908042387723135,
+            0.9297726959235394,
+            0.9160922858399507,
+            0.9369594050480708,
+            0.931313503479961,
+            0.937865909565338,
+            0.9349796853909499,
+            0.9337165411123309,
+            0.9466498212559833,
+            0.9296477417486758
+          ],
+          "auroc_T1": 0.9400682794293602,
+          "auroc_T2": 0.909809697566825,
+          "auroc_T3": 0.8976421819832566,
+          "val_auroc_T1": 0.9466498212559833,
+          "acc_T4_frame": 0.5908058608058608,
+          "majority_vote_acc_T4": 0.69,
+          "majority_vote_windows": 300,
+          "op_threshold": 0.6279371380805969,
+          "op_val_sensitivity": 0.9,
+          "op_test_sensitivity": 0.8930172966047405,
+          "op_far_flour": 0.17309875141884223,
+          "op_far_noobject": 0.1971358927483242,
+          "alarm_fraction_per_recording": {
+            "Ceramic_Knife|block2": 0.9220631674619405,
+            "Flour|block2": 0.17309875141884223,
+            "Gun|block2": 0.9161457539259034,
+            "Metal_Knife|block2": 0.9808538163001294,
+            "NoObject|block2": 0.1971358927483242,
+            "Synthetic_Bomb|block2": 0.7345789608395188
+          }
+        },
+        "3": {
+          "best_epoch": 8,
+          "val_curve": [
+            0.9201536174712751,
+            0.9141400653074496,
+            0.9371636605551892,
+            0.9260494641476191,
+            0.9445505661426732,
+            0.9508410742380405,
+            0.9496374338813935,
+            0.9515152533839671,
+            0.9457147611181449,
+            0.9507280418726783
+          ],
+          "auroc_T1": 0.9494799454718595,
+          "auroc_T2": 0.9174130005577613,
+          "auroc_T3": 0.9158347041166317,
+          "val_auroc_T1": 0.9515152533839671,
+          "acc_T4_frame": 0.5857740585774058,
+          "majority_vote_acc_T4": 0.7666666666666667,
+          "majority_vote_windows": 300,
+          "op_threshold": 0.6238920092582703,
+          "op_val_sensitivity": 0.9000113173381621,
+          "op_test_sensitivity": 0.8916305916305917,
+          "op_far_flour": 0.1615881809787627,
+          "op_far_noobject": 0.1696585709257304,
+          "alarm_fraction_per_recording": {
+            "Ceramic_Knife|block3": 0.9682104686215401,
+            "Flour|block3": 0.1615881809787627,
+            "Gun|block3": 0.9368508516825924,
+            "Metal_Knife|block3": 0.9268480988226211,
+            "NoObject|block3": 0.1696585709257304,
+            "Synthetic_Bomb|block3": 0.725258493353028
+          }
+        },
+        "4": {
+          "best_epoch": 6,
+          "val_curve": [
+            0.8561875467330133,
+            0.8672716662421822,
+            0.9029182794805581,
+            0.8814760585382209,
+            0.9123305516833645,
+            0.9179310684931755,
+            0.907741615212115,
+            0.9178413337301241,
+            0.9033442784207091,
+            0.908387960877743
+          ],
+          "auroc_T1": 0.9511369380995659,
+          "auroc_T2": 0.93797995157236,
+          "auroc_T3": 0.8900978314308662,
+          "val_auroc_T1": 0.9179310684931755,
+          "acc_T4_frame": 0.5796344647519582,
+          "majority_vote_acc_T4": 0.6966666666666667,
+          "majority_vote_windows": 300,
+          "op_threshold": 0.49028003215789795,
+          "op_val_sensitivity": 0.9000395882818686,
+          "op_test_sensitivity": 0.9373019465821639,
+          "op_far_flour": 0.264486169997981,
+          "op_far_noobject": 0.2911894273127753,
+          "alarm_fraction_per_recording": {
+            "Ceramic_Knife|block4": 0.96939736346516,
+            "Flour|block4": 0.264486169997981,
+            "Gun|block4": 0.9388297872340425,
+            "Metal_Knife|block4": 0.9630304608174954,
+            "NoObject|block4": 0.2911894273127753,
+            "Synthetic_Bomb|block4": 0.8856230031948882
+          }
+        }
+      },
+      "mean_fold": {
+        "auroc_T1": 0.942075266624195,
+        "auroc_T2": 0.9274828137744573,
+        "auroc_T3": 0.9028183801796951,
+        "val_auroc_T1": 0.9406339747890116,
+        "acc_T4_frame": 0.5964691794462909,
+        "majority_vote_acc_T4": 0.742,
+        "op_test_sensitivity": 0.8935346791032408,
+        "op_far_flour": 0.18934380932817707,
+        "op_far_noobject": 0.20753162427264105
+      },
+      "band": {
+        "T1": "promising",
+        "T2": "promising",
+        "T3": "promising"
+      },
+      "pooled": {
+        "T1": {
+          "auroc": 0.9388907718292661,
+          "ci95_cluster_bootstrap": [
+            0.9168787696347764,
+            0.9583265786623382
+          ],
+          "n_frames": 130127,
+          "n_clusters": 30
+        },
+        "T2": {
+          "auroc": 0.9218922554241332,
+          "ci95_cluster_bootstrap": [
+            0.8903037083030664,
+            0.9479925857374304
+          ],
+          "n_frames": 58335,
+          "n_clusters": 15
+        },
+        "T3": {
+          "auroc": 0.9007547374120578,
+          "ci95_cluster_bootstrap": [
+            0.8600615545611628,
+            0.9338860703572988
+          ],
+          "n_frames": 130127,
+          "n_clusters": 30
+        },
+        "T4_frame_accuracy": 0.5952415716953438
+      },
+      "recording_level": {
+        "T1": {
+          "auroc": 1.0,
+          "n_pos": 20,
+          "n_neg": 10
+        },
+        "mean_score_table": {
+          "T1": {
+            "Ceramic_Knife|block0": 0.8012310013035983,
+            "Ceramic_Knife|block1": 0.8605133145125222,
+            "Ceramic_Knife|block2": 0.9069367776375363,
+            "Ceramic_Knife|block3": 0.9374128623849466,
+            "Ceramic_Knife|block4": 0.9325645462979901,
+            "Flour|block0": 0.20713627202115154,
+            "Flour|block1": 0.26610621101983856,
+            "Flour|block2": 0.2786861270942471,
+            "Flour|block3": 0.3005636524263295,
+            "Flour|block4": 0.3250698545387712,
+            "Gun|block0": 0.8560956755087872,
+            "Gun|block1": 0.8789056230523387,
+            "Gun|block2": 0.9164767449636215,
+            "Gun|block3": 0.9332168019772517,
+            "Gun|block4": 0.9023324439222825,
+            "Metal_Knife|block0": 0.9197532112330092,
+            "Metal_Knife|block1": 0.963858058970003,
+            "Metal_Knife|block2": 0.9633082393648399,
+            "Metal_Knife|block3": 0.9035603019436385,
+            "Metal_Knife|block4": 0.9505465558476202,
+            "NoObject|block0": 0.3043984872242558,
+            "NoObject|block1": 0.28074458725249457,
+            "NoObject|block2": 0.3281819273549995,
+            "NoObject|block3": 0.3240397830602911,
+            "NoObject|block4": 0.3695827983623362,
+            "Synthetic_Bomb|block0": 0.6661434980920227,
+            "Synthetic_Bomb|block1": 0.721960235804334,
+            "Synthetic_Bomb|block2": 0.7329098150998903,
+            "Synthetic_Bomb|block3": 0.7496752121137334,
+            "Synthetic_Bomb|block4": 0.7989654781036991
+          },
+          "T2": {
+            "Ceramic_Knife|block0": 0.49257009926983014,
+            "Ceramic_Knife|block1": 0.5784173986621954,
+            "Ceramic_Knife|block2": 0.37006910472552373,
+            "Ceramic_Knife|block3": 0.5209168269082252,
+            "Ceramic_Knife|block4": 0.553492278755002,
+            "Flour|block0": 0.021413266642019046,
+            "Flour|block1": 0.05083624204953824,
+            "Flour|block2": 0.031189248271124816,
+            "Flour|block3": 0.042074192569563545,
+            "Flour|block4": 0.04486967155080496,
+            "NoObject|block0": 0.04306653390610725,
+            "NoObject|block1": 0.07778154411793943,
+            "NoObject|block2": 0.1023671619894819,
+            "NoObject|block3": 0.10480797134780474,
+            "NoObject|block4": 0.06121850188181526
+          },
+          "T3": {
+            "Ceramic_Knife|block0": 0.8777892977567121,
+            "Ceramic_Knife|block1": 0.9047898504565105,
+            "Ceramic_Knife|block2": 0.9683933487211512,
+            "Ceramic_Knife|block3": 0.9693818756160458,
+            "Ceramic_Knife|block4": 0.9588419805980671,
+            "Flour|block0": 0.8646216824059421,
+            "Flour|block1": 0.823356470949599,
+            "Flour|block2": 0.8938553193968172,
+            "Flour|block3": 0.8919477133890433,
+            "Flour|block4": 0.8455591562803697,
+            "Gun|block0": 0.9634295832736924,
+            "Gun|block1": 0.9674140352583522,
+            "Gun|block2": 0.986269719238724,
+            "Gun|block3": 0.9834273236640816,
+            "Gun|block4": 0.973333174176819,
+            "Metal_Knife|block0": 0.9753590830180228,
+            "Metal_Knife|block1": 0.9910352112097448,
+            "Metal_Knife|block2": 0.9888544879863364,
+            "Metal_Knife|block3": 0.9734193919978992,
+            "Metal_Knife|block4": 0.9840585096634729,
+            "NoObject|block0": 0.4598951919296254,
+            "NoObject|block1": 0.4423006660997996,
+            "NoObject|block2": 0.58600265206911,
+            "NoObject|block3": 0.5988371883801242,
+            "NoObject|block4": 0.6540359687371926,
+            "Synthetic_Bomb|block0": 0.897896645027855,
+            "Synthetic_Bomb|block1": 0.8574268797680701,
+            "Synthetic_Bomb|block2": 0.8953680765481595,
+            "Synthetic_Bomb|block3": 0.8769476189313243,
+            "Synthetic_Bomb|block4": 0.9126925198763958
+          }
+        },
+        "T2": {
+          "auroc": 1.0,
+          "n_pos": 5,
+          "n_neg": 10
+        },
+        "T3": {
+          "auroc": 1.0,
+          "n_pos": 25,
+          "n_neg": 5
+        }
+      }
+    },
+    "Cshuf_magnitude": {
+      "folds": {
+        "0": {
+          "best_epoch": 6,
+          "val_curve": [
+            0.9062445342022514,
+            0.9372161168660325,
+            0.9237706804733985,
+            0.9404282933116914,
+            0.9238449250963902,
+            0.9409031013349963,
+            0.9400308168235191,
+            0.9389588437668569,
+            0.9404396259133667,
+            0.9392488673079246
+          ],
+          "auroc_T1": 0.9332464942011339,
+          "auroc_T2": 0.917656770154404,
+          "auroc_T3": 0.8957612249767878,
+          "val_auroc_T1": 0.9409031013349963,
+          "acc_T4_frame": 0.5838360800470865,
+          "majority_vote_acc_T4": 0.79,
+          "majority_vote_windows": 300,
+          "op_threshold": 0.5629231333732605,
+          "op_val_sensitivity": 0.900061775001716,
+          "op_test_sensitivity": 0.8540676959619953,
+          "op_far_flour": 0.1659317707124623,
+          "op_far_noobject": 0.14960629921259844,
+          "alarm_fraction_per_recording": {
+            "Ceramic_Knife|block0": 0.8419514388489209,
+            "Flour|block0": 0.1659317707124623,
+            "Gun|block0": 0.9015768497660718,
+            "Metal_Knife|block0": 0.9627967844456908,
+            "NoObject|block0": 0.14960629921259844,
+            "Synthetic_Bomb|block0": 0.68125
+          }
+        },
+        "1": {
+          "best_epoch": 8,
+          "val_curve": [
+            0.934397089677924,
+            0.9478999092163024,
+            0.942997739703754,
+            0.9470442044530817,
+            0.947199214763135,
+            0.9361211038974633,
+            0.945856836755629,
+            0.9518528606011413,
+            0.9437760841755736,
+            0.9180258177012709
+          ],
+          "auroc_T1": 0.9478136366227714,
+          "auroc_T2": 0.9220863193910073,
+          "auroc_T3": 0.9279798286660428,
+          "val_auroc_T1": 0.9518528606011413,
+          "acc_T4_frame": 0.6518323458415625,
+          "majority_vote_acc_T4": 0.8733333333333333,
+          "majority_vote_windows": 300,
+          "op_threshold": 0.5857056975364685,
+          "op_val_sensitivity": 0.9000106769165065,
+          "op_test_sensitivity": 0.9088475530235431,
+          "op_far_flour": 0.19516445218906556,
+          "op_far_noobject": 0.20551724137931035,
+          "alarm_fraction_per_recording": {
+            "Ceramic_Knife|block1": 0.9108651325371395,
+            "Flour|block1": 0.19516445218906556,
+            "Gun|block1": 0.9298706991014684,
+            "Metal_Knife|block1": 0.985527809307605,
+            "NoObject|block1": 0.20551724137931035,
+            "Synthetic_Bomb|block1": 0.7864873729091505
+          }
+        },
+        "2": {
+          "best_epoch": 8,
+          "val_curve": [
+            0.9414989049242499,
+            0.9493638931252203,
+            0.9506211766144849,
+            0.9562209630242532,
+            0.9438982544168659,
+            0.9499808887303659,
+            0.9546679846066435,
+            0.95623462255276,
+            0.9412795477831027,
+            0.9497963409227873
+          ],
+          "auroc_T1": 0.9437441425249721,
+          "auroc_T2": 0.9480906162358907,
+          "auroc_T3": 0.9079407436094674,
+          "val_auroc_T1": 0.95623462255276,
+          "acc_T4_frame": 0.6318681318681318,
+          "majority_vote_acc_T4": 0.8366666666666667,
+          "majority_vote_windows": 300,
+          "op_threshold": 0.5157410502433777,
+          "op_val_sensitivity": 0.9,
+          "op_test_sensitivity": 0.8819133034379671,
+          "op_far_flour": 0.16269390843738177,
+          "op_far_noobject": 0.17336989640463132,
+          "alarm_fraction_per_recording": {
+            "Ceramic_Knife|block2": 0.8748011815496478,
+            "Flour|block2": 0.16269390843738177,
+            "Gun|block2": 0.9030339990852264,
+            "Metal_Knife|block2": 0.9710219922380336,
+            "NoObject|block2": 0.17336989640463132,
+            "Synthetic_Bomb|block2": 0.766316867161505
+          }
+        },
+        "3": {
+          "best_epoch": 6,
+          "val_curve": [
+            0.9485391679238527,
+            0.9520326772901839,
+            0.9518614404641579,
+            0.9460875963540591,
+            0.9257870289735765,
+            0.9529966918525883,
+            0.9356841179718202,
+            0.9502675611150362,
+            0.9001591650508814,
+            0.941710271505183
+          ],
+          "auroc_T1": 0.9572065781392423,
+          "auroc_T2": 0.9458436234934016,
+          "auroc_T3": 0.9456716692445828,
+          "val_auroc_T1": 0.9529966918525883,
+          "acc_T4_frame": 0.5929263669849444,
+          "majority_vote_acc_T4": 0.76,
+          "majority_vote_windows": 300,
+          "op_threshold": 0.7050096392631531,
+          "op_val_sensitivity": 0.9000113173381621,
+          "op_test_sensitivity": 0.9126984126984127,
+          "op_far_flour": 0.14473684210526316,
+          "op_far_noobject": 0.16050686378035903,
+          "alarm_fraction_per_recording": {
+            "Ceramic_Knife|block3": 0.9410797478761305,
+            "Flour|block3": 0.14473684210526316,
+            "Gun|block3": 0.9308959977842404,
+            "Metal_Knife|block3": 0.922794827253426,
+            "NoObject|block3": 0.16050686378035903,
+            "Synthetic_Bomb|block3": 0.8520784975733277
+          }
+        },
+        "4": {
+          "best_epoch": 8,
+          "val_curve": [
+            0.8940613909776399,
+            0.9222357869498954,
+            0.9267895034133543,
+            0.9067177947681271,
+            0.9302688181104586,
+            0.9052567532183639,
+            0.9297971856738089,
+            0.9391599122281937,
+            0.9346303993229587,
+            0.935522327399404
+          ],
+          "auroc_T1": 0.9513523717712525,
+          "auroc_T2": 0.9499126951908439,
+          "auroc_T3": 0.8817226957431791,
+          "val_auroc_T1": 0.9391599122281937,
+          "acc_T4_frame": 0.6308495681863828,
+          "majority_vote_acc_T4": 0.7966666666666666,
+          "majority_vote_windows": 300,
+          "op_threshold": 0.4996769428253174,
+          "op_val_sensitivity": 0.9000395882818686,
+          "op_test_sensitivity": 0.9391127206880941,
+          "op_far_flour": 0.2766000403795679,
+          "op_far_noobject": 0.2691629955947137,
+          "alarm_fraction_per_recording": {
+            "Ceramic_Knife|block4": 0.9491525423728814,
+            "Flour|block4": 0.2766000403795679,
+            "Gun|block4": 0.9586743044189853,
+            "Metal_Knife|block4": 0.9648529028898725,
+            "NoObject|block4": 0.2691629955947137,
+            "Synthetic_Bomb|block4": 0.888604898828541
+          }
+        }
+      },
+      "mean_fold": {
+        "auroc_T1": 0.9466726446518745,
+        "auroc_T2": 0.9367180048931095,
+        "auroc_T3": 0.911815232448012,
+        "val_auroc_T1": 0.948229437713936,
+        "acc_T4_frame": 0.6182624985856215,
+        "majority_vote_acc_T4": 0.8113333333333334,
+        "op_test_sensitivity": 0.8993279371620024,
+        "op_far_flour": 0.18902540276474813,
+        "op_far_noobject": 0.19163265927432255
+      },
+      "band": {
+        "T1": "promising",
+        "T2": "promising",
+        "T3": "promising"
+      },
+      "pooled": {
+        "T1": {
+          "auroc": 0.9443815742344495,
+          "ci95_cluster_bootstrap": [
+            0.9252959896590398,
+            0.9611159152910964
+          ],
+          "n_frames": 130127,
+          "n_clusters": 30
+        },
+        "T2": {
+          "auroc": 0.9335048950534087,
+          "ci95_cluster_bootstrap": [
+            0.904930726081521,
+            0.9572999862277891
+          ],
+          "n_frames": 58335,
+          "n_clusters": 15
+        },
+        "T3": {
+          "auroc": 0.9059208468534111,
+          "ci95_cluster_bootstrap": [
+            0.8629617490314736,
+            0.9389645211437767
+          ],
+          "n_frames": 130127,
+          "n_clusters": 30
+        },
+        "T4_frame_accuracy": 0.6167666971497076
+      },
+      "recording_level": {
+        "T1": {
+          "auroc": 1.0,
+          "n_pos": 20,
+          "n_neg": 10
+        },
+        "mean_score_table": {
+          "T1": {
+            "Ceramic_Knife|block0": 0.8160796599798055,
+            "Ceramic_Knife|block1": 0.8807914741660807,
+            "Ceramic_Knife|block2": 0.8692374957978922,
+            "Ceramic_Knife|block3": 0.9432161704898208,
+            "Ceramic_Knife|block4": 0.9189103263138273,
+            "Flour|block0": 0.24798347770192558,
+            "Flour|block1": 0.2721700833112722,
+            "Flour|block2": 0.24411005407537964,
+            "Flour|block3": 0.35455362367564563,
+            "Flour|block4": 0.3166528048695891,
+            "Gun|block0": 0.8795962428731876,
+            "Gun|block1": 0.879008630232254,
+            "Gun|block2": 0.8965845937595137,
+            "Gun|block3": 0.9409682102560205,
+            "Gun|block4": 0.9105549071566392,
+            "Metal_Knife|block0": 0.936964964189414,
+            "Metal_Knife|block1": 0.9645907960760235,
+            "Metal_Knife|block2": 0.9552174211676109,
+            "Metal_Knife|block3": 0.9201185971784663,
+            "Metal_Knife|block4": 0.9519839814280476,
+            "NoObject|block0": 0.2552416282554933,
+            "NoObject|block1": 0.29116695759205374,
+            "NoObject|block2": 0.24083340153268223,
+            "NoObject|block3": 0.3858703519320932,
+            "NoObject|block4": 0.34331223524384824,
+            "Synthetic_Bomb|block0": 0.6862350749943791,
+            "Synthetic_Bomb|block1": 0.7506947458876562,
+            "Synthetic_Bomb|block2": 0.7442888204105597,
+            "Synthetic_Bomb|block3": 0.8606913362157663,
+            "Synthetic_Bomb|block4": 0.815472155373
+          },
+          "T2": {
+            "Ceramic_Knife|block0": 0.5159782086863592,
+            "Ceramic_Knife|block1": 0.4840246177229594,
+            "Ceramic_Knife|block2": 0.5658804341512355,
+            "Ceramic_Knife|block3": 0.6386651167955896,
+            "Ceramic_Knife|block4": 0.6374266797132918,
+            "Flour|block0": 0.028345722589304855,
+            "Flour|block1": 0.037643908848218235,
+            "Flour|block2": 0.014541801657533276,
+            "Flour|block3": 0.03644199650791589,
+            "Flour|block4": 0.04959971649732221,
+            "NoObject|block0": 0.06256887062623101,
+            "NoObject|block1": 0.08745054019448861,
+            "NoObject|block2": 0.0589247784310157,
+            "NoObject|block3": 0.09951703582619024,
+            "NoObject|block4": 0.07532603963537733
+          },
+          "T3": {
+            "Ceramic_Knife|block0": 0.8593766148046761,
+            "Ceramic_Knife|block1": 0.930877764885358,
+            "Ceramic_Knife|block2": 0.9461313986372464,
+            "Ceramic_Knife|block3": 0.968548557101643,
+            "Ceramic_Knife|block4": 0.9461021544758175,
+            "Flour|block0": 0.7946542026057932,
+            "Flour|block1": 0.8653197077702811,
+            "Flour|block2": 0.88475758172473,
+            "Flour|block3": 0.9437536808317277,
+            "Flour|block4": 0.8416346530739331,
+            "Gun|block0": 0.9636132641296993,
+            "Gun|block1": 0.9684692416964669,
+            "Gun|block2": 0.9770372072548551,
+            "Gun|block3": 0.9845294033105875,
+            "Gun|block4": 0.9753430375826291,
+            "Metal_Knife|block0": 0.9788359691883207,
+            "Metal_Knife|block1": 0.9895478004738202,
+            "Metal_Knife|block2": 0.9823286088605208,
+            "Metal_Knife|block3": 0.9756650811766271,
+            "Metal_Knife|block4": 0.9849961738770624,
+            "NoObject|block0": 0.3667918897654168,
+            "NoObject|block1": 0.43003757502030227,
+            "NoObject|block2": 0.4769600431991986,
+            "NoObject|block3": 0.6141196751043617,
+            "NoObject|block4": 0.5980428718736125,
+            "Synthetic_Bomb|block0": 0.8166890678473684,
+            "Synthetic_Bomb|block1": 0.8757324332304766,
+            "Synthetic_Bomb|block2": 0.9257019344199519,
+            "Synthetic_Bomb|block3": 0.9492279616650096,
+            "Synthetic_Bomb|block4": 0.9124710586600411
+          }
+        },
+        "T2": {
+          "auroc": 1.0,
+          "n_pos": 5,
+          "n_neg": 10
+        },
+        "T3": {
+          "auroc": 1.0,
+          "n_pos": 25,
+          "n_neg": 5
+        }
+      }
+    }
+  },
+  "decisions": {
+    "q1_bands_T1_mean_fold": {
+      "M0": {
+        "auroc": 0.9132189110421434,
+        "band": "promising"
+      },
+      "M1_complex": {
+        "auroc": 0.9748496960148195,
+        "band": "promising"
+      },
+      "M1_magnitude": {
+        "auroc": 0.979354539417522,
+        "band": "promising"
+      },
+      "Cstd_complex": {
+        "auroc": 0.9691023383781936,
+        "band": "promising"
+      },
+      "Cstd_magnitude": {
+        "auroc": 0.9771324073373551,
+        "band": "promising"
+      },
+      "Cshuf_complex": {
+        "auroc": 0.942075266624195,
+        "band": "promising"
+      },
+      "Cshuf_magnitude": {
+        "auroc": 0.9466726446518745,
+        "band": "promising"
+      }
+    },
+    "q2_shape_adds": {
+      "best_input_by_mean_validation_T1_auroc": "magnitude",
+      "mean_validation_T1_auroc": {
+        "complex": 0.9765158297972741,
+        "magnitude": 0.9825466190462453
+      },
+      "M1_mean_T1": 0.979354539417522,
+      "M0_mean_T1": 0.9132189110421434,
+      "M1_minus_M0": 0.06613562837537867,
+      "folds_M1_beats_M0": 5,
+      "Cstd_mean_T1": 0.9771324073373551,
+      "M1_minus_Cstd": 0.002222132080166972,
+      "Cshuf_mean_T1": 0.9466726446518745,
+      "M1_minus_Cshuf": 0.032681894765647534,
+      "cond_M1_beats_M0_by_0.05_in_>=4_folds": true,
+      "cond_Cstd_within_0.05": true,
+      "cond_Cshuf_drops_>=0.10": false,
+      "shape_adds": false,
+      "Cshuf_approx_M1_flag": true
+    },
+    "q3_complex_adds": {
+      "complex_mean_T1": 0.9748496960148195,
+      "magnitude_mean_T1": 0.979354539417522,
+      "complex_minus_magnitude": -0.004504843402702519,
+      "folds_complex_beats_magnitude": 1,
+      "complex_adds": false
+    }
+  },
+  "wall_seconds_total_incl_resumed_parts": 17765.456102848053
+}

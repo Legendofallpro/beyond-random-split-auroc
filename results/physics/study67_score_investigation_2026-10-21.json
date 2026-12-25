@@ -1,0 +1,2142 @@
+{
+  "status": "POST HOC descriptive analysis only; no new threshold, selection, fitting, simulation, bootstrap or registered decision",
+  "config": "94G_D1_outdoor primary 1 K T1",
+  "methods": {
+    "labels": "class-major 60 validation and 100 test rows per class",
+    "carry_modes": "audit_inputs.json; validation is train indices 240..299",
+    "fusion": "arithmetic mean of original validation-selected logits",
+    "pairing": "same class/index row across saved looks; not independent subjects",
+    "unselected_learners": "ranking only, no operating threshold derived",
+    "policy_limit": "Any-look-positive is only counting existing fixed-threshold outcomes; no encounter-level rule is fitted or recommended."
+  },
+  "stages": {
+    "single_look:25": {
+      "original_threshold": -0.5483391639737059,
+      "val_auc": 0.9520138888888889,
+      "test_auc": 0.9648166666666667,
+      "test_tp": 182,
+      "test_fp": 75,
+      "by_class": {
+        "none": {
+          "test_n": 100,
+          "test_positive": 2,
+          "val_n": 60,
+          "val_positive": 2,
+          "test_mode_positive": [
+            0,
+            1,
+            1
+          ],
+          "test_mode_n": [
+            34,
+            33,
+            33
+          ]
+        },
+        "rifle": {
+          "test_n": 100,
+          "test_positive": 87,
+          "val_n": 60,
+          "val_positive": 51,
+          "test_mode_positive": [
+            34,
+            33,
+            20
+          ],
+          "test_mode_n": [
+            34,
+            33,
+            33
+          ]
+        },
+        "shotgun": {
+          "test_n": 100,
+          "test_positive": 95,
+          "val_n": 60,
+          "val_positive": 57,
+          "test_mode_positive": [
+            34,
+            33,
+            28
+          ],
+          "test_mode_n": [
+            34,
+            33,
+            33
+          ]
+        },
+        "umbrella": {
+          "test_n": 100,
+          "test_positive": 11,
+          "val_n": 60,
+          "val_positive": 7,
+          "test_mode_positive": [
+            2,
+            4,
+            5
+          ],
+          "test_mode_n": [
+            34,
+            33,
+            33
+          ]
+        },
+        "crutch": {
+          "test_n": 100,
+          "test_positive": 17,
+          "val_n": 60,
+          "val_positive": 6,
+          "test_mode_positive": [
+            6,
+            4,
+            7
+          ],
+          "test_mode_n": [
+            34,
+            33,
+            33
+          ]
+        },
+        "tripod": {
+          "test_n": 100,
+          "test_positive": 10,
+          "val_n": 60,
+          "val_positive": 4,
+          "test_mode_positive": [
+            0,
+            4,
+            6
+          ],
+          "test_mode_n": [
+            34,
+            33,
+            33
+          ]
+        },
+        "laptop": {
+          "test_n": 100,
+          "test_positive": 28,
+          "val_n": 60,
+          "val_positive": 22,
+          "test_mode_positive": [
+            6,
+            15,
+            7
+          ],
+          "test_mode_n": [
+            34,
+            33,
+            33
+          ]
+        },
+        "water_bottle": {
+          "test_n": 100,
+          "test_positive": 7,
+          "val_n": 60,
+          "val_positive": 4,
+          "test_mode_positive": [
+            1,
+            4,
+            2
+          ],
+          "test_mode_n": [
+            34,
+            33,
+            33
+          ]
+        }
+      },
+      "by_mode": {
+        "front_vertical": {
+          "test_n": 68,
+          "test_detected": 68,
+          "val_n": 37,
+          "val_detected": 37
+        },
+        "front_diagonal": {
+          "test_n": 66,
+          "test_detected": 66,
+          "val_n": 38,
+          "val_detected": 37
+        },
+        "side_leg": {
+          "test_n": 66,
+          "test_detected": 48,
+          "val_n": 45,
+          "val_detected": 34
+        }
+      },
+      "gun_vs_each_benign_auc": {
+        "val": {
+          "none": 0.9786111111111111,
+          "umbrella": 0.9620833333333333,
+          "crutch": 0.95875,
+          "tripod": 0.9604166666666667,
+          "laptop": 0.8875,
+          "water_bottle": 0.9647222222222223
+        },
+        "te": {
+          "none": 0.98855,
+          "umbrella": 0.9737,
+          "crutch": 0.9543,
+          "tripod": 0.97155,
+          "laptop": 0.9246,
+          "water_bottle": 0.9762
+        }
+      }
+    },
+    "single_look:15": {
+      "original_threshold": -0.20036197384617752,
+      "val_auc": 0.9784259259259259,
+      "test_auc": 0.9713166666666667,
+      "test_tp": 173,
+      "test_fp": 39,
+      "by_class": {
+        "none": {
+          "test_n": 100,
+          "test_positive": 0,
+          "val_n": 60,
+          "val_positive": 0,
+          "test_mode_positive": [
+            0,
+            0,
+            0
+          ],
+          "test_mode_n": [
+            34,
+            33,
+            33
+          ]
+        },
+        "rifle": {
+          "test_n": 100,
+          "test_positive": 78,
+          "val_n": 60,
+          "val_positive": 52,
+          "test_mode_positive": [
+            30,
+            29,
+            19
+          ],
+          "test_mode_n": [
+            34,
+            33,
+            33
+          ]
+        },
+        "shotgun": {
+          "test_n": 100,
+          "test_positive": 95,
+          "val_n": 60,
+          "val_positive": 56,
+          "test_mode_positive": [
+            34,
+            33,
+            28
+          ],
+          "test_mode_n": [
+            34,
+            33,
+            33
+          ]
+        },
+        "umbrella": {
+          "test_n": 100,
+          "test_positive": 5,
+          "val_n": 60,
+          "val_positive": 1,
+          "test_mode_positive": [
+            2,
+            1,
+            2
+          ],
+          "test_mode_n": [
+            34,
+            33,
+            33
+          ]
+        },
+        "crutch": {
+          "test_n": 100,
+          "test_positive": 12,
+          "val_n": 60,
+          "val_positive": 3,
+          "test_mode_positive": [
+            2,
+            5,
+            5
+          ],
+          "test_mode_n": [
+            34,
+            33,
+            33
+          ]
+        },
+        "tripod": {
+          "test_n": 100,
+          "test_positive": 7,
+          "val_n": 60,
+          "val_positive": 4,
+          "test_mode_positive": [
+            0,
+            3,
+            4
+          ],
+          "test_mode_n": [
+            34,
+            33,
+            33
+          ]
+        },
+        "laptop": {
+          "test_n": 100,
+          "test_positive": 12,
+          "val_n": 60,
+          "val_positive": 9,
+          "test_mode_positive": [
+            1,
+            6,
+            5
+          ],
+          "test_mode_n": [
+            34,
+            33,
+            33
+          ]
+        },
+        "water_bottle": {
+          "test_n": 100,
+          "test_positive": 3,
+          "val_n": 60,
+          "val_positive": 2,
+          "test_mode_positive": [
+            2,
+            1,
+            0
+          ],
+          "test_mode_n": [
+            34,
+            33,
+            33
+          ]
+        }
+      },
+      "by_mode": {
+        "front_vertical": {
+          "test_n": 68,
+          "test_detected": 64,
+          "val_n": 37,
+          "val_detected": 37
+        },
+        "front_diagonal": {
+          "test_n": 66,
+          "test_detected": 62,
+          "val_n": 38,
+          "val_detected": 37
+        },
+        "side_leg": {
+          "test_n": 66,
+          "test_detected": 47,
+          "val_n": 45,
+          "val_detected": 34
+        }
+      },
+      "gun_vs_each_benign_auc": {
+        "val": {
+          "none": 0.9945833333333334,
+          "umbrella": 0.9841666666666666,
+          "crutch": 0.9784722222222222,
+          "tripod": 0.9776388888888888,
+          "laptop": 0.9530555555555555,
+          "water_bottle": 0.9826388888888888
+        },
+        "te": {
+          "none": 0.995,
+          "umbrella": 0.97515,
+          "crutch": 0.94815,
+          "tripod": 0.9722,
+          "laptop": 0.9583,
+          "water_bottle": 0.9791
+        }
+      }
+    },
+    "single_look:8": {
+      "original_threshold": -0.3128327878325175,
+      "val_auc": 0.9733564814814815,
+      "test_auc": 0.9664416666666666,
+      "test_tp": 180,
+      "test_fp": 49,
+      "by_class": {
+        "none": {
+          "test_n": 100,
+          "test_positive": 0,
+          "val_n": 60,
+          "val_positive": 1,
+          "test_mode_positive": [
+            0,
+            0,
+            0
+          ],
+          "test_mode_n": [
+            34,
+            33,
+            33
+          ]
+        },
+        "rifle": {
+          "test_n": 100,
+          "test_positive": 83,
+          "val_n": 60,
+          "val_positive": 48,
+          "test_mode_positive": [
+            30,
+            29,
+            24
+          ],
+          "test_mode_n": [
+            34,
+            33,
+            33
+          ]
+        },
+        "shotgun": {
+          "test_n": 100,
+          "test_positive": 97,
+          "val_n": 60,
+          "val_positive": 60,
+          "test_mode_positive": [
+            34,
+            32,
+            31
+          ],
+          "test_mode_n": [
+            34,
+            33,
+            33
+          ]
+        },
+        "umbrella": {
+          "test_n": 100,
+          "test_positive": 4,
+          "val_n": 60,
+          "val_positive": 6,
+          "test_mode_positive": [
+            1,
+            0,
+            3
+          ],
+          "test_mode_n": [
+            34,
+            33,
+            33
+          ]
+        },
+        "crutch": {
+          "test_n": 100,
+          "test_positive": 17,
+          "val_n": 60,
+          "val_positive": 6,
+          "test_mode_positive": [
+            1,
+            6,
+            10
+          ],
+          "test_mode_n": [
+            34,
+            33,
+            33
+          ]
+        },
+        "tripod": {
+          "test_n": 100,
+          "test_positive": 7,
+          "val_n": 60,
+          "val_positive": 1,
+          "test_mode_positive": [
+            0,
+            1,
+            6
+          ],
+          "test_mode_n": [
+            34,
+            33,
+            33
+          ]
+        },
+        "laptop": {
+          "test_n": 100,
+          "test_positive": 16,
+          "val_n": 60,
+          "val_positive": 12,
+          "test_mode_positive": [
+            2,
+            2,
+            12
+          ],
+          "test_mode_n": [
+            34,
+            33,
+            33
+          ]
+        },
+        "water_bottle": {
+          "test_n": 100,
+          "test_positive": 5,
+          "val_n": 60,
+          "val_positive": 1,
+          "test_mode_positive": [
+            1,
+            1,
+            3
+          ],
+          "test_mode_n": [
+            34,
+            33,
+            33
+          ]
+        }
+      },
+      "by_mode": {
+        "front_vertical": {
+          "test_n": 68,
+          "test_detected": 64,
+          "val_n": 37,
+          "val_detected": 35
+        },
+        "front_diagonal": {
+          "test_n": 66,
+          "test_detected": 61,
+          "val_n": 38,
+          "val_detected": 36
+        },
+        "side_leg": {
+          "test_n": 66,
+          "test_detected": 55,
+          "val_n": 45,
+          "val_detected": 37
+        }
+      },
+      "gun_vs_each_benign_auc": {
+        "val": {
+          "none": 0.9915277777777778,
+          "umbrella": 0.9725,
+          "crutch": 0.9718055555555556,
+          "tripod": 0.9794444444444445,
+          "laptop": 0.9373611111111111,
+          "water_bottle": 0.9875
+        },
+        "te": {
+          "none": 0.99305,
+          "umbrella": 0.96435,
+          "crutch": 0.9489,
+          "tripod": 0.9654,
+          "laptop": 0.9519,
+          "water_bottle": 0.97505
+        }
+      }
+    },
+    "cumulative:25+15": {
+      "original_threshold": -0.3023171236177584,
+      "val_auc": 0.97375,
+      "test_auc": 0.9765083333333333,
+      "test_tp": 181,
+      "test_fp": 37,
+      "by_class": {
+        "none": {
+          "test_n": 100,
+          "test_positive": 0,
+          "val_n": 60,
+          "val_positive": 1,
+          "test_mode_positive": [
+            0,
+            0,
+            0
+          ],
+          "test_mode_n": [
+            34,
+            33,
+            33
+          ]
+        },
+        "rifle": {
+          "test_n": 100,
+          "test_positive": 85,
+          "val_n": 60,
+          "val_positive": 51,
+          "test_mode_positive": [
+            34,
+            32,
+            19
+          ],
+          "test_mode_n": [
+            34,
+            33,
+            33
+          ]
+        },
+        "shotgun": {
+          "test_n": 100,
+          "test_positive": 96,
+          "val_n": 60,
+          "val_positive": 57,
+          "test_mode_positive": [
+            34,
+            33,
+            29
+          ],
+          "test_mode_n": [
+            34,
+            33,
+            33
+          ]
+        },
+        "umbrella": {
+          "test_n": 100,
+          "test_positive": 5,
+          "val_n": 60,
+          "val_positive": 2,
+          "test_mode_positive": [
+            2,
+            2,
+            1
+          ],
+          "test_mode_n": [
+            34,
+            33,
+            33
+          ]
+        },
+        "crutch": {
+          "test_n": 100,
+          "test_positive": 10,
+          "val_n": 60,
+          "val_positive": 2,
+          "test_mode_positive": [
+            2,
+            5,
+            3
+          ],
+          "test_mode_n": [
+            34,
+            33,
+            33
+          ]
+        },
+        "tripod": {
+          "test_n": 100,
+          "test_positive": 7,
+          "val_n": 60,
+          "val_positive": 4,
+          "test_mode_positive": [
+            0,
+            2,
+            5
+          ],
+          "test_mode_n": [
+            34,
+            33,
+            33
+          ]
+        },
+        "laptop": {
+          "test_n": 100,
+          "test_positive": 13,
+          "val_n": 60,
+          "val_positive": 15,
+          "test_mode_positive": [
+            2,
+            6,
+            5
+          ],
+          "test_mode_n": [
+            34,
+            33,
+            33
+          ]
+        },
+        "water_bottle": {
+          "test_n": 100,
+          "test_positive": 2,
+          "val_n": 60,
+          "val_positive": 3,
+          "test_mode_positive": [
+            1,
+            1,
+            0
+          ],
+          "test_mode_n": [
+            34,
+            33,
+            33
+          ]
+        }
+      },
+      "by_mode": {
+        "front_vertical": {
+          "test_n": 68,
+          "test_detected": 68,
+          "val_n": 37,
+          "val_detected": 37
+        },
+        "front_diagonal": {
+          "test_n": 66,
+          "test_detected": 65,
+          "val_n": 38,
+          "val_detected": 37
+        },
+        "side_leg": {
+          "test_n": 66,
+          "test_detected": 48,
+          "val_n": 45,
+          "val_detected": 34
+        }
+      },
+      "gun_vs_each_benign_auc": {
+        "val": {
+          "none": 0.9938888888888889,
+          "umbrella": 0.9794444444444445,
+          "crutch": 0.9758333333333333,
+          "tripod": 0.9786111111111111,
+          "laptop": 0.9340277777777778,
+          "water_bottle": 0.9806944444444444
+        },
+        "te": {
+          "none": 0.99565,
+          "umbrella": 0.9812,
+          "crutch": 0.96425,
+          "tripod": 0.97895,
+          "laptop": 0.95385,
+          "water_bottle": 0.98515
+        }
+      }
+    },
+    "cumulative:25+15+8": {
+      "original_threshold": -0.1522457965158941,
+      "val_auc": 0.9813888888888889,
+      "test_auc": 0.9816083333333333,
+      "test_tp": 182,
+      "test_fp": 27,
+      "by_class": {
+        "none": {
+          "test_n": 100,
+          "test_positive": 0,
+          "val_n": 60,
+          "val_positive": 0,
+          "test_mode_positive": [
+            0,
+            0,
+            0
+          ],
+          "test_mode_n": [
+            34,
+            33,
+            33
+          ]
+        },
+        "rifle": {
+          "test_n": 100,
+          "test_positive": 84,
+          "val_n": 60,
+          "val_positive": 52,
+          "test_mode_positive": [
+            31,
+            30,
+            23
+          ],
+          "test_mode_n": [
+            34,
+            33,
+            33
+          ]
+        },
+        "shotgun": {
+          "test_n": 100,
+          "test_positive": 98,
+          "val_n": 60,
+          "val_positive": 56,
+          "test_mode_positive": [
+            34,
+            33,
+            31
+          ],
+          "test_mode_n": [
+            34,
+            33,
+            33
+          ]
+        },
+        "umbrella": {
+          "test_n": 100,
+          "test_positive": 2,
+          "val_n": 60,
+          "val_positive": 0,
+          "test_mode_positive": [
+            1,
+            0,
+            1
+          ],
+          "test_mode_n": [
+            34,
+            33,
+            33
+          ]
+        },
+        "crutch": {
+          "test_n": 100,
+          "test_positive": 9,
+          "val_n": 60,
+          "val_positive": 2,
+          "test_mode_positive": [
+            2,
+            4,
+            3
+          ],
+          "test_mode_n": [
+            34,
+            33,
+            33
+          ]
+        },
+        "tripod": {
+          "test_n": 100,
+          "test_positive": 6,
+          "val_n": 60,
+          "val_positive": 1,
+          "test_mode_positive": [
+            0,
+            1,
+            5
+          ],
+          "test_mode_n": [
+            34,
+            33,
+            33
+          ]
+        },
+        "laptop": {
+          "test_n": 100,
+          "test_positive": 10,
+          "val_n": 60,
+          "val_positive": 11,
+          "test_mode_positive": [
+            2,
+            4,
+            4
+          ],
+          "test_mode_n": [
+            34,
+            33,
+            33
+          ]
+        },
+        "water_bottle": {
+          "test_n": 100,
+          "test_positive": 0,
+          "val_n": 60,
+          "val_positive": 1,
+          "test_mode_positive": [
+            0,
+            0,
+            0
+          ],
+          "test_mode_n": [
+            34,
+            33,
+            33
+          ]
+        }
+      },
+      "by_mode": {
+        "front_vertical": {
+          "test_n": 68,
+          "test_detected": 65,
+          "val_n": 37,
+          "val_detected": 37
+        },
+        "front_diagonal": {
+          "test_n": 66,
+          "test_detected": 63,
+          "val_n": 38,
+          "val_detected": 37
+        },
+        "side_leg": {
+          "test_n": 66,
+          "test_detected": 54,
+          "val_n": 45,
+          "val_detected": 34
+        }
+      },
+      "gun_vs_each_benign_auc": {
+        "val": {
+          "none": 0.9963888888888889,
+          "umbrella": 0.9870833333333333,
+          "crutch": 0.9833333333333333,
+          "tripod": 0.9865277777777778,
+          "laptop": 0.9456944444444444,
+          "water_bottle": 0.9893055555555555
+        },
+        "te": {
+          "none": 0.99825,
+          "umbrella": 0.98595,
+          "crutch": 0.968,
+          "tripod": 0.98305,
+          "laptop": 0.9645,
+          "water_bottle": 0.9899
+        }
+      }
+    }
+  },
+  "paired_changes": {
+    "single_look:25 -> single_look:15": {
+      "guns": {
+        "both_positive": 165,
+        "positive_to_negative": 17,
+        "negative_to_positive": 8,
+        "both_negative": 10
+      },
+      "benign": {
+        "both_positive": 24,
+        "positive_to_negative": 51,
+        "negative_to_positive": 15,
+        "both_negative": 510
+      },
+      "none": {
+        "both_positive": 0,
+        "positive_to_negative": 2,
+        "negative_to_positive": 0,
+        "both_negative": 98
+      },
+      "rifle": {
+        "both_positive": 73,
+        "positive_to_negative": 14,
+        "negative_to_positive": 5,
+        "both_negative": 8
+      },
+      "shotgun": {
+        "both_positive": 92,
+        "positive_to_negative": 3,
+        "negative_to_positive": 3,
+        "both_negative": 2
+      },
+      "umbrella": {
+        "both_positive": 3,
+        "positive_to_negative": 8,
+        "negative_to_positive": 2,
+        "both_negative": 87
+      },
+      "crutch": {
+        "both_positive": 5,
+        "positive_to_negative": 12,
+        "negative_to_positive": 7,
+        "both_negative": 76
+      },
+      "tripod": {
+        "both_positive": 6,
+        "positive_to_negative": 4,
+        "negative_to_positive": 1,
+        "both_negative": 89
+      },
+      "laptop": {
+        "both_positive": 9,
+        "positive_to_negative": 19,
+        "negative_to_positive": 3,
+        "both_negative": 69
+      },
+      "water_bottle": {
+        "both_positive": 1,
+        "positive_to_negative": 6,
+        "negative_to_positive": 2,
+        "both_negative": 91
+      },
+      "front_vertical": {
+        "both_positive": 64,
+        "positive_to_negative": 4,
+        "negative_to_positive": 0,
+        "both_negative": 0
+      },
+      "front_diagonal": {
+        "both_positive": 62,
+        "positive_to_negative": 4,
+        "negative_to_positive": 0,
+        "both_negative": 0
+      },
+      "side_leg": {
+        "both_positive": 39,
+        "positive_to_negative": 9,
+        "negative_to_positive": 8,
+        "both_negative": 10
+      }
+    },
+    "single_look:25 -> single_look:8": {
+      "guns": {
+        "both_positive": 169,
+        "positive_to_negative": 13,
+        "negative_to_positive": 11,
+        "both_negative": 7
+      },
+      "benign": {
+        "both_positive": 22,
+        "positive_to_negative": 53,
+        "negative_to_positive": 27,
+        "both_negative": 498
+      },
+      "none": {
+        "both_positive": 0,
+        "positive_to_negative": 2,
+        "negative_to_positive": 0,
+        "both_negative": 98
+      },
+      "rifle": {
+        "both_positive": 75,
+        "positive_to_negative": 12,
+        "negative_to_positive": 8,
+        "both_negative": 5
+      },
+      "shotgun": {
+        "both_positive": 94,
+        "positive_to_negative": 1,
+        "negative_to_positive": 3,
+        "both_negative": 2
+      },
+      "umbrella": {
+        "both_positive": 2,
+        "positive_to_negative": 9,
+        "negative_to_positive": 2,
+        "both_negative": 87
+      },
+      "crutch": {
+        "both_positive": 6,
+        "positive_to_negative": 11,
+        "negative_to_positive": 11,
+        "both_negative": 72
+      },
+      "tripod": {
+        "both_positive": 3,
+        "positive_to_negative": 7,
+        "negative_to_positive": 4,
+        "both_negative": 86
+      },
+      "laptop": {
+        "both_positive": 9,
+        "positive_to_negative": 19,
+        "negative_to_positive": 7,
+        "both_negative": 65
+      },
+      "water_bottle": {
+        "both_positive": 2,
+        "positive_to_negative": 5,
+        "negative_to_positive": 3,
+        "both_negative": 90
+      },
+      "front_vertical": {
+        "both_positive": 64,
+        "positive_to_negative": 4,
+        "negative_to_positive": 0,
+        "both_negative": 0
+      },
+      "front_diagonal": {
+        "both_positive": 61,
+        "positive_to_negative": 5,
+        "negative_to_positive": 0,
+        "both_negative": 0
+      },
+      "side_leg": {
+        "both_positive": 44,
+        "positive_to_negative": 4,
+        "negative_to_positive": 11,
+        "both_negative": 7
+      }
+    },
+    "single_look:25 -> cumulative:25+15": {
+      "guns": {
+        "both_positive": 179,
+        "positive_to_negative": 3,
+        "negative_to_positive": 2,
+        "both_negative": 16
+      },
+      "benign": {
+        "both_positive": 32,
+        "positive_to_negative": 43,
+        "negative_to_positive": 5,
+        "both_negative": 520
+      },
+      "none": {
+        "both_positive": 0,
+        "positive_to_negative": 2,
+        "negative_to_positive": 0,
+        "both_negative": 98
+      },
+      "rifle": {
+        "both_positive": 84,
+        "positive_to_negative": 3,
+        "negative_to_positive": 1,
+        "both_negative": 12
+      },
+      "shotgun": {
+        "both_positive": 95,
+        "positive_to_negative": 0,
+        "negative_to_positive": 1,
+        "both_negative": 4
+      },
+      "umbrella": {
+        "both_positive": 4,
+        "positive_to_negative": 7,
+        "negative_to_positive": 1,
+        "both_negative": 88
+      },
+      "crutch": {
+        "both_positive": 7,
+        "positive_to_negative": 10,
+        "negative_to_positive": 3,
+        "both_negative": 80
+      },
+      "tripod": {
+        "both_positive": 7,
+        "positive_to_negative": 3,
+        "negative_to_positive": 0,
+        "both_negative": 90
+      },
+      "laptop": {
+        "both_positive": 13,
+        "positive_to_negative": 15,
+        "negative_to_positive": 0,
+        "both_negative": 72
+      },
+      "water_bottle": {
+        "both_positive": 1,
+        "positive_to_negative": 6,
+        "negative_to_positive": 1,
+        "both_negative": 92
+      },
+      "front_vertical": {
+        "both_positive": 68,
+        "positive_to_negative": 0,
+        "negative_to_positive": 0,
+        "both_negative": 0
+      },
+      "front_diagonal": {
+        "both_positive": 65,
+        "positive_to_negative": 1,
+        "negative_to_positive": 0,
+        "both_negative": 0
+      },
+      "side_leg": {
+        "both_positive": 46,
+        "positive_to_negative": 2,
+        "negative_to_positive": 2,
+        "both_negative": 16
+      }
+    },
+    "single_look:25 -> cumulative:25+15+8": {
+      "guns": {
+        "both_positive": 173,
+        "positive_to_negative": 9,
+        "negative_to_positive": 9,
+        "both_negative": 9
+      },
+      "benign": {
+        "both_positive": 23,
+        "positive_to_negative": 52,
+        "negative_to_positive": 4,
+        "both_negative": 521
+      },
+      "none": {
+        "both_positive": 0,
+        "positive_to_negative": 2,
+        "negative_to_positive": 0,
+        "both_negative": 98
+      },
+      "rifle": {
+        "both_positive": 78,
+        "positive_to_negative": 9,
+        "negative_to_positive": 6,
+        "both_negative": 7
+      },
+      "shotgun": {
+        "both_positive": 95,
+        "positive_to_negative": 0,
+        "negative_to_positive": 3,
+        "both_negative": 2
+      },
+      "umbrella": {
+        "both_positive": 2,
+        "positive_to_negative": 9,
+        "negative_to_positive": 0,
+        "both_negative": 89
+      },
+      "crutch": {
+        "both_positive": 6,
+        "positive_to_negative": 11,
+        "negative_to_positive": 3,
+        "both_negative": 80
+      },
+      "tripod": {
+        "both_positive": 5,
+        "positive_to_negative": 5,
+        "negative_to_positive": 1,
+        "both_negative": 89
+      },
+      "laptop": {
+        "both_positive": 10,
+        "positive_to_negative": 18,
+        "negative_to_positive": 0,
+        "both_negative": 72
+      },
+      "water_bottle": {
+        "both_positive": 0,
+        "positive_to_negative": 7,
+        "negative_to_positive": 0,
+        "both_negative": 93
+      },
+      "front_vertical": {
+        "both_positive": 65,
+        "positive_to_negative": 3,
+        "negative_to_positive": 0,
+        "both_negative": 0
+      },
+      "front_diagonal": {
+        "both_positive": 63,
+        "positive_to_negative": 3,
+        "negative_to_positive": 0,
+        "both_negative": 0
+      },
+      "side_leg": {
+        "both_positive": 45,
+        "positive_to_negative": 3,
+        "negative_to_positive": 9,
+        "both_negative": 9
+      }
+    },
+    "single_look:15 -> single_look:8": {
+      "guns": {
+        "both_positive": 167,
+        "positive_to_negative": 6,
+        "negative_to_positive": 13,
+        "both_negative": 14
+      },
+      "benign": {
+        "both_positive": 21,
+        "positive_to_negative": 18,
+        "negative_to_positive": 28,
+        "both_negative": 533
+      },
+      "none": {
+        "both_positive": 0,
+        "positive_to_negative": 0,
+        "negative_to_positive": 0,
+        "both_negative": 100
+      },
+      "rifle": {
+        "both_positive": 74,
+        "positive_to_negative": 4,
+        "negative_to_positive": 9,
+        "both_negative": 13
+      },
+      "shotgun": {
+        "both_positive": 93,
+        "positive_to_negative": 2,
+        "negative_to_positive": 4,
+        "both_negative": 1
+      },
+      "umbrella": {
+        "both_positive": 3,
+        "positive_to_negative": 2,
+        "negative_to_positive": 1,
+        "both_negative": 94
+      },
+      "crutch": {
+        "both_positive": 9,
+        "positive_to_negative": 3,
+        "negative_to_positive": 8,
+        "both_negative": 80
+      },
+      "tripod": {
+        "both_positive": 2,
+        "positive_to_negative": 5,
+        "negative_to_positive": 5,
+        "both_negative": 88
+      },
+      "laptop": {
+        "both_positive": 7,
+        "positive_to_negative": 5,
+        "negative_to_positive": 9,
+        "both_negative": 79
+      },
+      "water_bottle": {
+        "both_positive": 0,
+        "positive_to_negative": 3,
+        "negative_to_positive": 5,
+        "both_negative": 92
+      },
+      "front_vertical": {
+        "both_positive": 62,
+        "positive_to_negative": 2,
+        "negative_to_positive": 2,
+        "both_negative": 2
+      },
+      "front_diagonal": {
+        "both_positive": 61,
+        "positive_to_negative": 1,
+        "negative_to_positive": 0,
+        "both_negative": 4
+      },
+      "side_leg": {
+        "both_positive": 44,
+        "positive_to_negative": 3,
+        "negative_to_positive": 11,
+        "both_negative": 8
+      }
+    },
+    "single_look:15 -> cumulative:25+15": {
+      "guns": {
+        "both_positive": 167,
+        "positive_to_negative": 6,
+        "negative_to_positive": 14,
+        "both_negative": 13
+      },
+      "benign": {
+        "both_positive": 29,
+        "positive_to_negative": 10,
+        "negative_to_positive": 8,
+        "both_negative": 553
+      },
+      "none": {
+        "both_positive": 0,
+        "positive_to_negative": 0,
+        "negative_to_positive": 0,
+        "both_negative": 100
+      },
+      "rifle": {
+        "both_positive": 74,
+        "positive_to_negative": 4,
+        "negative_to_positive": 11,
+        "both_negative": 11
+      },
+      "shotgun": {
+        "both_positive": 93,
+        "positive_to_negative": 2,
+        "negative_to_positive": 3,
+        "both_negative": 2
+      },
+      "umbrella": {
+        "both_positive": 4,
+        "positive_to_negative": 1,
+        "negative_to_positive": 1,
+        "both_negative": 94
+      },
+      "crutch": {
+        "both_positive": 8,
+        "positive_to_negative": 4,
+        "negative_to_positive": 2,
+        "both_negative": 86
+      },
+      "tripod": {
+        "both_positive": 6,
+        "positive_to_negative": 1,
+        "negative_to_positive": 1,
+        "both_negative": 92
+      },
+      "laptop": {
+        "both_positive": 9,
+        "positive_to_negative": 3,
+        "negative_to_positive": 4,
+        "both_negative": 84
+      },
+      "water_bottle": {
+        "both_positive": 2,
+        "positive_to_negative": 1,
+        "negative_to_positive": 0,
+        "both_negative": 97
+      },
+      "front_vertical": {
+        "both_positive": 64,
+        "positive_to_negative": 0,
+        "negative_to_positive": 4,
+        "both_negative": 0
+      },
+      "front_diagonal": {
+        "both_positive": 62,
+        "positive_to_negative": 0,
+        "negative_to_positive": 3,
+        "both_negative": 1
+      },
+      "side_leg": {
+        "both_positive": 41,
+        "positive_to_negative": 6,
+        "negative_to_positive": 7,
+        "both_negative": 12
+      }
+    },
+    "single_look:15 -> cumulative:25+15+8": {
+      "guns": {
+        "both_positive": 171,
+        "positive_to_negative": 2,
+        "negative_to_positive": 11,
+        "both_negative": 16
+      },
+      "benign": {
+        "both_positive": 20,
+        "positive_to_negative": 19,
+        "negative_to_positive": 7,
+        "both_negative": 554
+      },
+      "none": {
+        "both_positive": 0,
+        "positive_to_negative": 0,
+        "negative_to_positive": 0,
+        "both_negative": 100
+      },
+      "rifle": {
+        "both_positive": 77,
+        "positive_to_negative": 1,
+        "negative_to_positive": 7,
+        "both_negative": 15
+      },
+      "shotgun": {
+        "both_positive": 94,
+        "positive_to_negative": 1,
+        "negative_to_positive": 4,
+        "both_negative": 1
+      },
+      "umbrella": {
+        "both_positive": 2,
+        "positive_to_negative": 3,
+        "negative_to_positive": 0,
+        "both_negative": 95
+      },
+      "crutch": {
+        "both_positive": 7,
+        "positive_to_negative": 5,
+        "negative_to_positive": 2,
+        "both_negative": 86
+      },
+      "tripod": {
+        "both_positive": 4,
+        "positive_to_negative": 3,
+        "negative_to_positive": 2,
+        "both_negative": 91
+      },
+      "laptop": {
+        "both_positive": 7,
+        "positive_to_negative": 5,
+        "negative_to_positive": 3,
+        "both_negative": 85
+      },
+      "water_bottle": {
+        "both_positive": 0,
+        "positive_to_negative": 3,
+        "negative_to_positive": 0,
+        "both_negative": 97
+      },
+      "front_vertical": {
+        "both_positive": 63,
+        "positive_to_negative": 1,
+        "negative_to_positive": 2,
+        "both_negative": 2
+      },
+      "front_diagonal": {
+        "both_positive": 62,
+        "positive_to_negative": 0,
+        "negative_to_positive": 1,
+        "both_negative": 3
+      },
+      "side_leg": {
+        "both_positive": 46,
+        "positive_to_negative": 1,
+        "negative_to_positive": 8,
+        "both_negative": 11
+      }
+    },
+    "single_look:8 -> cumulative:25+15": {
+      "guns": {
+        "both_positive": 169,
+        "positive_to_negative": 11,
+        "negative_to_positive": 12,
+        "both_negative": 8
+      },
+      "benign": {
+        "both_positive": 18,
+        "positive_to_negative": 31,
+        "negative_to_positive": 19,
+        "both_negative": 532
+      },
+      "none": {
+        "both_positive": 0,
+        "positive_to_negative": 0,
+        "negative_to_positive": 0,
+        "both_negative": 100
+      },
+      "rifle": {
+        "both_positive": 74,
+        "positive_to_negative": 9,
+        "negative_to_positive": 11,
+        "both_negative": 6
+      },
+      "shotgun": {
+        "both_positive": 95,
+        "positive_to_negative": 2,
+        "negative_to_positive": 1,
+        "both_negative": 2
+      },
+      "umbrella": {
+        "both_positive": 2,
+        "positive_to_negative": 2,
+        "negative_to_positive": 3,
+        "both_negative": 93
+      },
+      "crutch": {
+        "both_positive": 7,
+        "positive_to_negative": 10,
+        "negative_to_positive": 3,
+        "both_negative": 80
+      },
+      "tripod": {
+        "both_positive": 2,
+        "positive_to_negative": 5,
+        "negative_to_positive": 5,
+        "both_negative": 88
+      },
+      "laptop": {
+        "both_positive": 7,
+        "positive_to_negative": 9,
+        "negative_to_positive": 6,
+        "both_negative": 78
+      },
+      "water_bottle": {
+        "both_positive": 0,
+        "positive_to_negative": 5,
+        "negative_to_positive": 2,
+        "both_negative": 93
+      },
+      "front_vertical": {
+        "both_positive": 64,
+        "positive_to_negative": 0,
+        "negative_to_positive": 4,
+        "both_negative": 0
+      },
+      "front_diagonal": {
+        "both_positive": 61,
+        "positive_to_negative": 0,
+        "negative_to_positive": 4,
+        "both_negative": 1
+      },
+      "side_leg": {
+        "both_positive": 44,
+        "positive_to_negative": 11,
+        "negative_to_positive": 4,
+        "both_negative": 7
+      }
+    },
+    "single_look:8 -> cumulative:25+15+8": {
+      "guns": {
+        "both_positive": 177,
+        "positive_to_negative": 3,
+        "negative_to_positive": 5,
+        "both_negative": 15
+      },
+      "benign": {
+        "both_positive": 21,
+        "positive_to_negative": 28,
+        "negative_to_positive": 6,
+        "both_negative": 545
+      },
+      "none": {
+        "both_positive": 0,
+        "positive_to_negative": 0,
+        "negative_to_positive": 0,
+        "both_negative": 100
+      },
+      "rifle": {
+        "both_positive": 80,
+        "positive_to_negative": 3,
+        "negative_to_positive": 4,
+        "both_negative": 13
+      },
+      "shotgun": {
+        "both_positive": 97,
+        "positive_to_negative": 0,
+        "negative_to_positive": 1,
+        "both_negative": 2
+      },
+      "umbrella": {
+        "both_positive": 2,
+        "positive_to_negative": 2,
+        "negative_to_positive": 0,
+        "both_negative": 96
+      },
+      "crutch": {
+        "both_positive": 7,
+        "positive_to_negative": 10,
+        "negative_to_positive": 2,
+        "both_negative": 81
+      },
+      "tripod": {
+        "both_positive": 4,
+        "positive_to_negative": 3,
+        "negative_to_positive": 2,
+        "both_negative": 91
+      },
+      "laptop": {
+        "both_positive": 8,
+        "positive_to_negative": 8,
+        "negative_to_positive": 2,
+        "both_negative": 82
+      },
+      "water_bottle": {
+        "both_positive": 0,
+        "positive_to_negative": 5,
+        "negative_to_positive": 0,
+        "both_negative": 95
+      },
+      "front_vertical": {
+        "both_positive": 64,
+        "positive_to_negative": 0,
+        "negative_to_positive": 1,
+        "both_negative": 3
+      },
+      "front_diagonal": {
+        "both_positive": 61,
+        "positive_to_negative": 0,
+        "negative_to_positive": 2,
+        "both_negative": 3
+      },
+      "side_leg": {
+        "both_positive": 52,
+        "positive_to_negative": 3,
+        "negative_to_positive": 2,
+        "both_negative": 9
+      }
+    },
+    "cumulative:25+15 -> cumulative:25+15+8": {
+      "guns": {
+        "both_positive": 174,
+        "positive_to_negative": 7,
+        "negative_to_positive": 8,
+        "both_negative": 11
+      },
+      "benign": {
+        "both_positive": 23,
+        "positive_to_negative": 14,
+        "negative_to_positive": 4,
+        "both_negative": 559
+      },
+      "none": {
+        "both_positive": 0,
+        "positive_to_negative": 0,
+        "negative_to_positive": 0,
+        "both_negative": 100
+      },
+      "rifle": {
+        "both_positive": 78,
+        "positive_to_negative": 7,
+        "negative_to_positive": 6,
+        "both_negative": 9
+      },
+      "shotgun": {
+        "both_positive": 96,
+        "positive_to_negative": 0,
+        "negative_to_positive": 2,
+        "both_negative": 2
+      },
+      "umbrella": {
+        "both_positive": 2,
+        "positive_to_negative": 3,
+        "negative_to_positive": 0,
+        "both_negative": 95
+      },
+      "crutch": {
+        "both_positive": 8,
+        "positive_to_negative": 2,
+        "negative_to_positive": 1,
+        "both_negative": 89
+      },
+      "tripod": {
+        "both_positive": 4,
+        "positive_to_negative": 3,
+        "negative_to_positive": 2,
+        "both_negative": 91
+      },
+      "laptop": {
+        "both_positive": 9,
+        "positive_to_negative": 4,
+        "negative_to_positive": 1,
+        "both_negative": 86
+      },
+      "water_bottle": {
+        "both_positive": 0,
+        "positive_to_negative": 2,
+        "negative_to_positive": 0,
+        "both_negative": 98
+      },
+      "front_vertical": {
+        "both_positive": 65,
+        "positive_to_negative": 3,
+        "negative_to_positive": 0,
+        "both_negative": 0
+      },
+      "front_diagonal": {
+        "both_positive": 63,
+        "positive_to_negative": 2,
+        "negative_to_positive": 0,
+        "both_negative": 1
+      },
+      "side_leg": {
+        "both_positive": 46,
+        "positive_to_negative": 2,
+        "negative_to_positive": 8,
+        "both_negative": 10
+      }
+    }
+  },
+  "single_look_positive_patterns_25_15_8": {
+    "guns": {
+      "000": 6,
+      "001": 4,
+      "010": 1,
+      "011": 7,
+      "100": 8,
+      "101": 9,
+      "110": 5,
+      "111": 160
+    },
+    "benign": {
+      "000": 491,
+      "001": 19,
+      "010": 7,
+      "011": 8,
+      "100": 42,
+      "101": 9,
+      "110": 11,
+      "111": 13
+    },
+    "none": {
+      "000": 98,
+      "001": 0,
+      "010": 0,
+      "011": 0,
+      "100": 2,
+      "101": 0,
+      "110": 0,
+      "111": 0
+    },
+    "rifle": {
+      "000": 5,
+      "001": 3,
+      "010": 0,
+      "011": 5,
+      "100": 8,
+      "101": 6,
+      "110": 4,
+      "111": 69
+    },
+    "shotgun": {
+      "000": 1,
+      "001": 1,
+      "010": 1,
+      "011": 2,
+      "100": 0,
+      "101": 3,
+      "110": 1,
+      "111": 91
+    },
+    "umbrella": {
+      "000": 86,
+      "001": 1,
+      "010": 1,
+      "011": 1,
+      "100": 8,
+      "101": 0,
+      "110": 1,
+      "111": 2
+    },
+    "crutch": {
+      "000": 70,
+      "001": 6,
+      "010": 2,
+      "011": 5,
+      "100": 10,
+      "101": 2,
+      "110": 1,
+      "111": 4
+    },
+    "tripod": {
+      "000": 85,
+      "001": 4,
+      "010": 1,
+      "011": 0,
+      "100": 3,
+      "101": 1,
+      "110": 4,
+      "111": 2
+    },
+    "laptop": {
+      "000": 64,
+      "001": 5,
+      "010": 1,
+      "011": 2,
+      "100": 15,
+      "101": 4,
+      "110": 4,
+      "111": 5
+    },
+    "water_bottle": {
+      "000": 88,
+      "001": 3,
+      "010": 2,
+      "011": 0,
+      "100": 4,
+      "101": 2,
+      "110": 1,
+      "111": 0
+    }
+  },
+  "learner_rankings": {
+    "25": {
+      "image_L1": {
+        "validation_auc": 0.9520138888888889,
+        "test_auc": 0.9648166666666667,
+        "masked_auc": 0.40605
+      },
+      "image_L2": {
+        "validation_auc": 0.8550231481481482,
+        "test_auc": 0.8666583333333333,
+        "masked_auc": 0.5212833333333333
+      }
+    },
+    "15": {
+      "image_L1": {
+        "validation_auc": 0.9784259259259259,
+        "test_auc": 0.9713166666666667,
+        "masked_auc": 0.42696666666666666
+      },
+      "image_L2": {
+        "validation_auc": 0.863287037037037,
+        "test_auc": 0.8726916666666666,
+        "masked_auc": 0.52015
+      }
+    },
+    "8": {
+      "image_L1": {
+        "validation_auc": 0.9733564814814815,
+        "test_auc": 0.9664416666666666,
+        "masked_auc": 0.42399583333333335
+      },
+      "image_L2": {
+        "validation_auc": 0.8441203703703704,
+        "test_auc": 0.8681583333333334,
+        "masked_auc": 0.5136916666666667
+      }
+    }
+  },
+  "study6": {
+    "angle:R15": {
+      "test_auc": 0.4831083333333333,
+      "test_tp": 184,
+      "test_fp_by_class": {
+        "none": 95,
+        "umbrella": 92,
+        "crutch": 98,
+        "tripod": 93,
+        "laptop": 92,
+        "water_bottle": 89
+      },
+      "learner_rankings": {
+        "R15_a0": {
+          "selected": "image_L2",
+          "image_L1": {
+            "val_auc": 0.5652083333333333,
+            "test_auc": 0.5543833333333333
+          },
+          "image_L2": {
+            "val_auc": 0.5685185185185185,
+            "test_auc": 0.5354916666666667
+          }
+        },
+        "R15_a1": {
+          "selected": "image_L1",
+          "image_L1": {
+            "val_auc": 0.5205555555555555,
+            "test_auc": 0.4830333333333333
+          },
+          "image_L2": {
+            "val_auc": 0.46511574074074075,
+            "test_auc": 0.49398333333333333
+          }
+        },
+        "R15_a2": {
+          "selected": "image_L2",
+          "image_L1": {
+            "val_auc": 0.4500925925925926,
+            "test_auc": 0.49365
+          },
+          "image_L2": {
+            "val_auc": 0.5054166666666666,
+            "test_auc": 0.4981083333333333
+          }
+        }
+      }
+    },
+    "angle:R8": {
+      "test_auc": 0.5914666666666667,
+      "test_tp": 181,
+      "test_fp_by_class": {
+        "none": 70,
+        "umbrella": 81,
+        "crutch": 92,
+        "tripod": 89,
+        "laptop": 80,
+        "water_bottle": 83
+      },
+      "learner_rankings": {
+        "R8_a0": {
+          "selected": "image_L1",
+          "image_L1": {
+            "val_auc": 0.5668981481481481,
+            "test_auc": 0.5944083333333333
+          },
+          "image_L2": {
+            "val_auc": 0.5263657407407407,
+            "test_auc": 0.5640833333333334
+          }
+        },
+        "R8_a1": {
+          "selected": "image_L2",
+          "image_L1": {
+            "val_auc": 0.4913194444444444,
+            "test_auc": 0.4884
+          },
+          "image_L2": {
+            "val_auc": 0.5059027777777778,
+            "test_auc": 0.4751375
+          }
+        },
+        "R8_a2": {
+          "selected": "image_L1",
+          "image_L1": {
+            "val_auc": 0.5598148148148148,
+            "test_auc": 0.5268666666666667
+          },
+          "image_L2": {
+            "val_auc": 0.5200694444444445,
+            "test_auc": 0.5157083333333333
+          }
+        }
+      }
+    },
+    "path:path": {
+      "test_auc": 0.5664333333333333,
+      "test_tp": 180,
+      "test_fp_by_class": {
+        "none": 77,
+        "umbrella": 85,
+        "crutch": 90,
+        "tripod": 86,
+        "laptop": 94,
+        "water_bottle": 84
+      },
+      "learner_rankings": {
+        "path": {
+          "selected": "image_L2",
+          "image_L1": {
+            "val_auc": 0.5719212962962963,
+            "test_auc": 0.6155833333333334
+          },
+          "image_L2": {
+            "val_auc": 0.5863194444444444,
+            "test_auc": 0.5664333333333333
+          }
+        }
+      }
+    },
+    "depth:R15": {
+      "test_auc": 0.5732833333333334,
+      "test_tp": 148,
+      "test_fp_by_class": {
+        "none": 56,
+        "umbrella": 72,
+        "crutch": 80,
+        "tripod": 79,
+        "laptop": 87,
+        "water_bottle": 69
+      },
+      "learner_rankings": {
+        "R15_a0": {
+          "selected": "image_L1",
+          "image_L1": {
+            "val_auc": 0.6715972222222222,
+            "test_auc": 0.5732833333333334
+          },
+          "image_L2": {
+            "val_auc": 0.5872685185185185,
+            "test_auc": 0.5791416666666667
+          }
+        }
+      }
+    },
+    "depth:R8": {
+      "test_auc": 0.6552333333333333,
+      "test_tp": 180,
+      "test_fp_by_class": {
+        "none": 64,
+        "umbrella": 72,
+        "crutch": 85,
+        "tripod": 83,
+        "laptop": 83,
+        "water_bottle": 86
+      },
+      "learner_rankings": {
+        "R8_a0": {
+          "selected": "image_L1",
+          "image_L1": {
+            "val_auc": 0.6938657407407407,
+            "test_auc": 0.6552333333333333
+          },
+          "image_L2": {
+            "val_auc": 0.646087962962963,
+            "test_auc": 0.6151
+          }
+        }
+      }
+    },
+    "combo:R15": {
+      "test_auc": 0.5939916666666667,
+      "test_tp": 166,
+      "test_fp_by_class": {
+        "none": 60,
+        "umbrella": 70,
+        "crutch": 81,
+        "tripod": 79,
+        "laptop": 85,
+        "water_bottle": 70
+      },
+      "learner_rankings": {
+        "R15_a0": {
+          "selected": "image_L1",
+          "image_L1": {
+            "val_auc": 0.6715972222222222,
+            "test_auc": 0.5732833333333334
+          },
+          "image_L2": {
+            "val_auc": 0.5876157407407407,
+            "test_auc": 0.5800166666666666
+          }
+        },
+        "R15_a1": {
+          "selected": "image_L1",
+          "image_L1": {
+            "val_auc": 0.5516203703703704,
+            "test_auc": 0.5440416666666666
+          },
+          "image_L2": {
+            "val_auc": 0.4846990740740741,
+            "test_auc": 0.4875583333333333
+          }
+        },
+        "R15_a2": {
+          "selected": "image_L1",
+          "image_L1": {
+            "val_auc": 0.5378240740740741,
+            "test_auc": 0.5241083333333333
+          },
+          "image_L2": {
+            "val_auc": 0.5012962962962964,
+            "test_auc": 0.5045666666666667
+          }
+        }
+      }
+    },
+    "combo:R8": {
+      "test_auc": 0.6745416666666667,
+      "test_tp": 186,
+      "test_fp_by_class": {
+        "none": 62,
+        "umbrella": 71,
+        "crutch": 82,
+        "tripod": 83,
+        "laptop": 85,
+        "water_bottle": 82
+      },
+      "learner_rankings": {
+        "R8_a0": {
+          "selected": "image_L1",
+          "image_L1": {
+            "val_auc": 0.6938657407407407,
+            "test_auc": 0.6552333333333333
+          },
+          "image_L2": {
+            "val_auc": 0.6446759259259259,
+            "test_auc": 0.6074916666666667
+          }
+        },
+        "R8_a1": {
+          "selected": "image_L1",
+          "image_L1": {
+            "val_auc": 0.5222685185185185,
+            "test_auc": 0.5815666666666667
+          },
+          "image_L2": {
+            "val_auc": 0.4913425925925926,
+            "test_auc": 0.5151333333333333
+          }
+        },
+        "R8_a2": {
+          "selected": "image_L1",
+          "image_L1": {
+            "val_auc": 0.5792824074074074,
+            "test_auc": 0.5284083333333334
+          },
+          "image_L2": {
+            "val_auc": 0.44625,
+            "test_auc": 0.4755333333333333
+          }
+        }
+      }
+    }
+  },
+  "checks": [
+    "single_look:25: saved threshold, AUROC and available prior diagnostics reproduced",
+    "single_look:15: saved threshold, AUROC and available prior diagnostics reproduced",
+    "single_look:8: saved threshold, AUROC and available prior diagnostics reproduced",
+    "cumulative:25+15: saved threshold, AUROC and available prior diagnostics reproduced",
+    "cumulative:25+15+8: saved threshold, AUROC and available prior diagnostics reproduced"
+  ],
+  "inputs_sha256": {
+    "results/physics/study7/audit_inputs.json": "9a7f6e141228050051b6baac447c38f1a2503edd8407d6b6ee506056a5994fe2",
+    "results/physics/study7/94G_D1_outdoor_dT1.json": "67c6a352563811baa8478e6c66d4e4b0623226bd1bd4477b5993fe05ff47e144",
+    "results/physics/study67_posthoc_diagnostics_2026-10-21.json": "769f331abea6df96f2ccfb193421a61ed8b240e16fb011301b6943bb1bff21e6",
+    "results/physics/study7/eval_cache/scores_94G_D1_outdoor_dT1_R25_T1_ens3.npz": "60068294490b34da85c581a9a023b738e46b89bb34035832d54b91ddf95155be",
+    "results/physics/study7/eval_cache/scores_94G_D1_outdoor_dT1_R15_T1_ens3.npz": "3002bfac33d1d4d47d2d17ef099eca9c7b6b359bf0ea74f81519286142e2401a",
+    "results/physics/study7/eval_cache/scores_94G_D1_outdoor_dT1_R8_T1_ens3.npz": "36220ff9c6fee587f3336544b1ae06e80b444ca792876375ad01b270e6bf8670",
+    "results/physics/study6/angle.json": "5bab8dcf00e163a9aa0c3f2e6de0b76536a767b26db64c9b144b28c9aed924c2",
+    "results/physics/study6/eval_cache/scores_angle_R15_a0_T1_ens3.npz": "be11510721968eb1a3ca85aa1be3bdfd032450c1629a3df48a1c99688b23d477",
+    "results/physics/study6/eval_cache/scores_angle_R15_a1_T1_ens3.npz": "823fb5f809f43d070e508f17c00eb99967b5b78ec77f58c8cf47f0a0ea98c9e6",
+    "results/physics/study6/eval_cache/scores_angle_R15_a2_T1_ens3.npz": "f9a01fc955c950fbd4701dbaf8adb03d6516a72ea5994a97f86daf0ed151eca4",
+    "results/physics/study6/eval_cache/scores_angle_R8_a0_T1_ens3.npz": "0f354433132c02933131262cd8fb305251bb0e0cc7bab3613dc699733a232467",
+    "results/physics/study6/eval_cache/scores_angle_R8_a1_T1_ens3.npz": "7d8e3d81fdb5fee52f175ac6fb471021bfdda939306599eeca71f3f745869802",
+    "results/physics/study6/eval_cache/scores_angle_R8_a2_T1_ens3.npz": "30a8899ce992198134d47d97870810b503dd18e0d39d1747104a450505fbf252",
+    "results/physics/study6/path.json": "e99f17d94ebd02e92b78af924c2e06bc125dfc9200c84b4bf0dc8d2b3ac714a1",
+    "results/physics/study6/eval_cache/scores_path_path_T1_ens3.npz": "00421a0f1780670973b3716d7a4e29917b55aed35aa9f85fe8a446dd6726d060",
+    "results/physics/study6/depth.json": "779c378a65e16abdd9805f8e9cfcc5dbcf493e9555457a4fe5566d176d1b5832",
+    "results/physics/study6/eval_cache/scores_depth_R15_a0_T1_ens3.npz": "b3041263e6b13b24586a4a224596facad3fac2a22035e4192d135cd555ffaa21",
+    "results/physics/study6/eval_cache/scores_depth_R8_a0_T1_ens3.npz": "c57c36511bf981619b727aae49c9396ae5e219311a933bf28ae9b9d737f8cdff",
+    "results/physics/study6/combo.json": "50ec79a29b9059eaca8a7ba3c053ad456c24e9ce28141b30d1a40178f736d715",
+    "results/physics/study6/eval_cache/scores_combo_R15_a0_T1_ens3.npz": "41b98191d7b4bec32e1030df3b88dd8d1f1afd04435ac6b47d59c97dba0a2057",
+    "results/physics/study6/eval_cache/scores_combo_R15_a1_T1_ens3.npz": "b5383fcc8c4202ff1888a6943b884947014030624d791dc39f8230187c30a670",
+    "results/physics/study6/eval_cache/scores_combo_R15_a2_T1_ens3.npz": "22cda321df4b6d81130f03f279b7f12f7de5047bc9b656ff51a6bed3923521f0",
+    "results/physics/study6/eval_cache/scores_combo_R8_a0_T1_ens3.npz": "e81b47efe3045a3684a91fbed8b820785b0a140164022d756ad75130c818d22a",
+    "results/physics/study6/eval_cache/scores_combo_R8_a1_T1_ens3.npz": "17ca6266f87c4025656a952e06119c948c752e037597aaf6229c62be73dfdc13",
+    "results/physics/study6/eval_cache/scores_combo_R8_a2_T1_ens3.npz": "20c5b168d3af879f74ea3c506628b42f046f7358a85d63fdf6fd97d08178365a"
+  },
+  "descriptive_any_single_look_positive_counts": {
+    "guns": 194,
+    "benign": 109,
+    "none": 2,
+    "rifle": 95,
+    "shotgun": 99,
+    "umbrella": 14,
+    "crutch": 30,
+    "tripod": 15,
+    "laptop": 36,
+    "water_bottle": 12
+  }
+}

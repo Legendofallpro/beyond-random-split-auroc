@@ -1,0 +1,47 @@
+{
+ "note": "post hoc; Part A images, classes restricted to those shared with study 3",
+ "classes": [
+  "keys",
+  "knife_ceramic",
+  "knife_metal",
+  "none",
+  "phone_case",
+  "pistol3d"
+ ],
+ "T1_weapon_vs_nonweapon": {
+  "learner": "image_L2",
+  "auroc": 0.9312888888888889,
+  "leakage_masked_auroc": 0.46413333333333334,
+  "test_sensitivity_at_val_threshold": 0.89,
+  "false_alarm_by_class": {
+   "keys": 0.29,
+   "none": 0.04,
+   "phone_case": 0.26
+  },
+  "mean_benign_false_alarm": 0.19666666666666666
+ },
+ "T2_pistol_vs_nonweapon": {
+  "learner": "image_L1",
+  "auroc": 0.9851333333333333,
+  "leakage_masked_auroc": 0.45056666666666667,
+  "test_sensitivity_at_val_threshold": 0.91,
+  "false_alarm_by_class": {
+   "keys": 0.03,
+   "none": 0.02,
+   "phone_case": 0.09
+  },
+  "mean_benign_false_alarm": 0.04666666666666667
+ },
+ "T3_knives_vs_nonweapon": {
+  "learner": "image_L2",
+  "auroc": 0.9090166666666667,
+  "leakage_masked_auroc": 0.4832,
+  "test_sensitivity_at_val_threshold": 0.92,
+  "false_alarm_by_class": {
+   "keys": 0.38,
+   "none": 0.26,
+   "phone_case": 0.26
+  },
+  "mean_benign_false_alarm": 0.3
+ }
+}

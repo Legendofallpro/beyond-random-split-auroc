@@ -1,0 +1,344 @@
+{
+  "status": "POST HOC descriptive saved-score diagnostics; no new thresholds, fitting, simulation or decisions",
+  "date_local_IST": "2026-10-21",
+  "config": "94G_D1_outdoor",
+  "task": "T1",
+  "records": {
+    "single_look:25": {
+      "auroc": 0.9648166666666667,
+      "original_validation_threshold": -0.5483391639737059,
+      "selected_learner": "image_L1",
+      "by_benign_class": {
+        "none": {
+          "validation_false_positives": 2,
+          "validation_count": 60,
+          "validation_false_alarm": 0.03333333333333333,
+          "test_false_positives": 2,
+          "test_count": 100,
+          "test_false_alarm": 0.02
+        },
+        "umbrella": {
+          "validation_false_positives": 7,
+          "validation_count": 60,
+          "validation_false_alarm": 0.11666666666666667,
+          "test_false_positives": 11,
+          "test_count": 100,
+          "test_false_alarm": 0.11
+        },
+        "crutch": {
+          "validation_false_positives": 6,
+          "validation_count": 60,
+          "validation_false_alarm": 0.1,
+          "test_false_positives": 17,
+          "test_count": 100,
+          "test_false_alarm": 0.17
+        },
+        "tripod": {
+          "validation_false_positives": 4,
+          "validation_count": 60,
+          "validation_false_alarm": 0.06666666666666667,
+          "test_false_positives": 10,
+          "test_count": 100,
+          "test_false_alarm": 0.1
+        },
+        "laptop": {
+          "validation_false_positives": 22,
+          "validation_count": 60,
+          "validation_false_alarm": 0.36666666666666664,
+          "test_false_positives": 28,
+          "test_count": 100,
+          "test_false_alarm": 0.28
+        },
+        "water_bottle": {
+          "validation_false_positives": 4,
+          "validation_count": 60,
+          "validation_false_alarm": 0.06666666666666667,
+          "test_false_positives": 7,
+          "test_count": 100,
+          "test_false_alarm": 0.07
+        }
+      },
+      "by_carry_mode": {
+        "front_vertical": {
+          "long_guns": 68,
+          "detected": 68,
+          "missed": 0,
+          "sensitivity": 1.0
+        },
+        "front_diagonal": {
+          "long_guns": 66,
+          "detected": 66,
+          "missed": 0,
+          "sensitivity": 1.0
+        },
+        "side_leg": {
+          "long_guns": 66,
+          "detected": 48,
+          "missed": 18,
+          "sensitivity": 0.7272727272727273
+        }
+      },
+      "original_detectable": false
+    },
+    "single_look:15": {
+      "auroc": 0.9713166666666667,
+      "original_validation_threshold": -0.20036197384617752,
+      "selected_learner": "image_L1",
+      "by_benign_class": {
+        "none": {
+          "validation_false_positives": 0,
+          "validation_count": 60,
+          "validation_false_alarm": 0.0,
+          "test_false_positives": 0,
+          "test_count": 100,
+          "test_false_alarm": 0.0
+        },
+        "umbrella": {
+          "validation_false_positives": 1,
+          "validation_count": 60,
+          "validation_false_alarm": 0.016666666666666666,
+          "test_false_positives": 5,
+          "test_count": 100,
+          "test_false_alarm": 0.05
+        },
+        "crutch": {
+          "validation_false_positives": 3,
+          "validation_count": 60,
+          "validation_false_alarm": 0.05,
+          "test_false_positives": 12,
+          "test_count": 100,
+          "test_false_alarm": 0.12
+        },
+        "tripod": {
+          "validation_false_positives": 4,
+          "validation_count": 60,
+          "validation_false_alarm": 0.06666666666666667,
+          "test_false_positives": 7,
+          "test_count": 100,
+          "test_false_alarm": 0.07
+        },
+        "laptop": {
+          "validation_false_positives": 9,
+          "validation_count": 60,
+          "validation_false_alarm": 0.15,
+          "test_false_positives": 12,
+          "test_count": 100,
+          "test_false_alarm": 0.12
+        },
+        "water_bottle": {
+          "validation_false_positives": 2,
+          "validation_count": 60,
+          "validation_false_alarm": 0.03333333333333333,
+          "test_false_positives": 3,
+          "test_count": 100,
+          "test_false_alarm": 0.03
+        }
+      },
+      "by_carry_mode": {
+        "front_vertical": {
+          "long_guns": 68,
+          "detected": 64,
+          "missed": 4,
+          "sensitivity": 0.9411764705882353
+        },
+        "front_diagonal": {
+          "long_guns": 66,
+          "detected": 62,
+          "missed": 4,
+          "sensitivity": 0.9393939393939394
+        },
+        "side_leg": {
+          "long_guns": 66,
+          "detected": 47,
+          "missed": 19,
+          "sensitivity": 0.7121212121212122
+        }
+      },
+      "original_detectable": true
+    },
+    "single_look:8": {
+      "auroc": 0.9664416666666666,
+      "original_validation_threshold": -0.3128327878325175,
+      "selected_learner": "image_L1",
+      "by_benign_class": {
+        "none": {
+          "validation_false_positives": 1,
+          "validation_count": 60,
+          "validation_false_alarm": 0.016666666666666666,
+          "test_false_positives": 0,
+          "test_count": 100,
+          "test_false_alarm": 0.0
+        },
+        "umbrella": {
+          "validation_false_positives": 6,
+          "validation_count": 60,
+          "validation_false_alarm": 0.1,
+          "test_false_positives": 4,
+          "test_count": 100,
+          "test_false_alarm": 0.04
+        },
+        "crutch": {
+          "validation_false_positives": 6,
+          "validation_count": 60,
+          "validation_false_alarm": 0.1,
+          "test_false_positives": 17,
+          "test_count": 100,
+          "test_false_alarm": 0.17
+        },
+        "tripod": {
+          "validation_false_positives": 1,
+          "validation_count": 60,
+          "validation_false_alarm": 0.016666666666666666,
+          "test_false_positives": 7,
+          "test_count": 100,
+          "test_false_alarm": 0.07
+        },
+        "laptop": {
+          "validation_false_positives": 12,
+          "validation_count": 60,
+          "validation_false_alarm": 0.2,
+          "test_false_positives": 16,
+          "test_count": 100,
+          "test_false_alarm": 0.16
+        },
+        "water_bottle": {
+          "validation_false_positives": 1,
+          "validation_count": 60,
+          "validation_false_alarm": 0.016666666666666666,
+          "test_false_positives": 5,
+          "test_count": 100,
+          "test_false_alarm": 0.05
+        }
+      },
+      "by_carry_mode": {
+        "front_vertical": {
+          "long_guns": 68,
+          "detected": 64,
+          "missed": 4,
+          "sensitivity": 0.9411764705882353
+        },
+        "front_diagonal": {
+          "long_guns": 66,
+          "detected": 61,
+          "missed": 5,
+          "sensitivity": 0.9242424242424242
+        },
+        "side_leg": {
+          "long_guns": 66,
+          "detected": 55,
+          "missed": 11,
+          "sensitivity": 0.8333333333333334
+        }
+      },
+      "original_detectable": true
+    },
+    "cumulative:25+15+8": {
+      "auroc": 0.9816083333333333,
+      "original_validation_threshold": -0.1522457965158941,
+      "selected_learner": [
+        "image_L1",
+        "image_L1",
+        "image_L1"
+      ],
+      "by_benign_class": {
+        "none": {
+          "validation_false_positives": 0,
+          "validation_count": 60,
+          "validation_false_alarm": 0.0,
+          "test_false_positives": 0,
+          "test_count": 100,
+          "test_false_alarm": 0.0
+        },
+        "umbrella": {
+          "validation_false_positives": 0,
+          "validation_count": 60,
+          "validation_false_alarm": 0.0,
+          "test_false_positives": 2,
+          "test_count": 100,
+          "test_false_alarm": 0.02
+        },
+        "crutch": {
+          "validation_false_positives": 2,
+          "validation_count": 60,
+          "validation_false_alarm": 0.03333333333333333,
+          "test_false_positives": 9,
+          "test_count": 100,
+          "test_false_alarm": 0.09
+        },
+        "tripod": {
+          "validation_false_positives": 1,
+          "validation_count": 60,
+          "validation_false_alarm": 0.016666666666666666,
+          "test_false_positives": 6,
+          "test_count": 100,
+          "test_false_alarm": 0.06
+        },
+        "laptop": {
+          "validation_false_positives": 11,
+          "validation_count": 60,
+          "validation_false_alarm": 0.18333333333333332,
+          "test_false_positives": 10,
+          "test_count": 100,
+          "test_false_alarm": 0.1
+        },
+        "water_bottle": {
+          "validation_false_positives": 1,
+          "validation_count": 60,
+          "validation_false_alarm": 0.016666666666666666,
+          "test_false_positives": 0,
+          "test_count": 100,
+          "test_false_alarm": 0.0
+        }
+      },
+      "by_carry_mode": {
+        "front_vertical": {
+          "long_guns": 68,
+          "detected": 65,
+          "missed": 3,
+          "sensitivity": 0.9558823529411765
+        },
+        "front_diagonal": {
+          "long_guns": 66,
+          "detected": 63,
+          "missed": 3,
+          "sensitivity": 0.9545454545454546
+        },
+        "side_leg": {
+          "long_guns": 66,
+          "detected": 54,
+          "missed": 12,
+          "sensitivity": 0.8181818181818182
+        }
+      },
+      "original_detectable": true
+    }
+  },
+  "registered_noise_sweep_cumulative": {
+    "dT_0.5K": {
+      "auroc": 0.9851666666666666,
+      "max_benign_false_alarm": 0.1,
+      "detectable": true,
+      "leakage_masked_auroc": 0.3868666666666667
+    },
+    "dT_1K": {
+      "auroc": 0.9816083333333333,
+      "max_benign_false_alarm": 0.1,
+      "detectable": true,
+      "leakage_masked_auroc": 0.4175083333333333
+    },
+    "dT_2K": {
+      "auroc": 0.966275,
+      "max_benign_false_alarm": 0.3,
+      "detectable": false,
+      "leakage_masked_auroc": 0.4679
+    }
+  },
+  "inputs_sha256": {
+    "results/physics/study7/study7.json": "b38529c4fb1c2126f85d1b1a192c9e6dc63055e9bf4a4d7a646d0914528daf62",
+    "results/physics/study7/audit_inputs.json": "9a7f6e141228050051b6baac447c38f1a2503edd8407d6b6ee506056a5994fe2",
+    "results/physics/study7/eval_cache/scores_94G_D1_outdoor_dT1_R25_T1_ens3.npz": "60068294490b34da85c581a9a023b738e46b89bb34035832d54b91ddf95155be",
+    "results/physics/study7/eval_cache/scores_94G_D1_outdoor_dT1_R15_T1_ens3.npz": "3002bfac33d1d4d47d2d17ef099eca9c7b6b359bf0ea74f81519286142e2401a",
+    "results/physics/study7/eval_cache/scores_94G_D1_outdoor_dT1_R8_T1_ens3.npz": "36220ff9c6fee587f3336544b1ae06e80b444ca792876375ad01b270e6bf8670"
+  },
+  "limits": "Subgroups have only 66\u201368 positive synthetic draws; no real-encounter or causal inference. Original registered results remain unchanged."
+}

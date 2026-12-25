@@ -1,0 +1,817 @@
+{
+ "n_rows": 837,
+ "embedded_manifest_equals_standalone": true,
+ "n_spectrogram_datasets": 837,
+ "ids_match_manifest": true,
+ "by_node": {
+  "N1": 279,
+  "N2": 279,
+  "N3": 279
+ },
+ "by_person": {
+  "P01": 210,
+  "P02": 210,
+  "P03": 210,
+  "P04": 207
+ },
+ "by_class": {
+  "fake_rifle_and_rucksack": 240,
+  "fake_rifle_only": 240,
+  "nothing": 120,
+  "rucksack_only": 237
+ },
+ "by_group": {
+  "CL1|Walk": 120,
+  "CL2|One shoulder": 117,
+  "CL3|Two Shoulders": 120,
+  "CL4|One Shoulder Slung": 120,
+  "CL5|Two Hands Cross": 120,
+  "CL6|One Shoulder Slung": 120,
+  "CL7|Two Hands Cross": 120
+ },
+ "by_person_group_node_min_max": [
+  9,
+  10
+ ],
+ "short_groups": {
+  "P04|CL2|N1": 9,
+  "P04|CL2|N2": 9,
+  "P04|CL2|N3": 9
+ },
+ "label_basis": {
+  "assumed_workbook_order": 837
+ },
+ "qc_flags": {
+  "": 759,
+  "fewer_than_647_time_bins": 51,
+  "group_has_9_of_10_entries": 27
+ },
+ "subject_candidate": {
+  "P01|A": 210,
+  "P02|B": 210,
+  "P03|C": 210,
+  "P04|D": 207
+ },
+ "metadata": {
+  "N1/P01": {
+   "Dop_axis_lim": {
+    "n": 121,
+    "first": 2977.0,
+    "last": 3097.0,
+    "step": 1.0
+   },
+   "Dop_axis_lim_vals": {
+    "n": 121,
+    "first": -20.0,
+    "last": 79.99999999999955,
+    "step": 0.8333333333334849
+   },
+   "DopplerAxis": {
+    "n": 6000,
+    "first": -2500.0,
+    "last": 2499.1666666666665,
+    "step": 0.8333333333332575
+   },
+   "DopplerBin": [
+    0.8333333333333334
+   ],
+   "FFTPoints": [
+    6000.0
+   ],
+   "NumSegments": [
+    646.0
+   ],
+   "OverlapFactor": [
+    0.95
+   ],
+   "OverlapLength": [
+    1425.0
+   ],
+   "PRF": [
+    5000.0
+   ],
+   "Pad_Factor": [
+    4.0
+   ],
+   "RangeBinAxis": {
+    "n": 128,
+    "first": 1.0,
+    "last": 128.0,
+    "step": 1.0
+   },
+   "TimeAxis": {
+    "n": 647,
+    "first": 0.0,
+    "last": 10.0,
+    "step": 0.01547987616099089
+   },
+   "TimeWindowLength": [
+    1500.0
+   ],
+   "WholeDuration": [
+    10.0
+   ]
+  },
+  "N1/P02": {
+   "Dop_axis_lim": {
+    "n": 121,
+    "first": 2977.0,
+    "last": 3097.0,
+    "step": 1.0
+   },
+   "Dop_axis_lim_vals": {
+    "n": 121,
+    "first": -20.0,
+    "last": 79.99999999999955,
+    "step": 0.8333333333334849
+   },
+   "DopplerAxis": {
+    "n": 6000,
+    "first": -2500.0,
+    "last": 2499.1666666666665,
+    "step": 0.8333333333332575
+   },
+   "DopplerBin": [
+    0.8333333333333334
+   ],
+   "FFTPoints": [
+    6000.0
+   ],
+   "NumSegments": [
+    646.0
+   ],
+   "OverlapFactor": [
+    0.95
+   ],
+   "OverlapLength": [
+    1425.0
+   ],
+   "PRF": [
+    5000.0
+   ],
+   "Pad_Factor": [
+    4.0
+   ],
+   "RangeBinAxis": {
+    "n": 128,
+    "first": 1.0,
+    "last": 128.0,
+    "step": 1.0
+   },
+   "TimeAxis": {
+    "n": 647,
+    "first": 0.0,
+    "last": 10.0,
+    "step": 0.01547987616099089
+   },
+   "TimeWindowLength": [
+    1500.0
+   ],
+   "WholeDuration": [
+    10.0
+   ]
+  },
+  "N1/P03": {
+   "Dop_axis_lim": {
+    "n": 121,
+    "first": 2977.0,
+    "last": 3097.0,
+    "step": 1.0
+   },
+   "Dop_axis_lim_vals": {
+    "n": 121,
+    "first": -20.0,
+    "last": 79.99999999999955,
+    "step": 0.8333333333334849
+   },
+   "DopplerAxis": {
+    "n": 6000,
+    "first": -2500.0,
+    "last": 2499.1666666666665,
+    "step": 0.8333333333332575
+   },
+   "DopplerBin": [
+    0.8333333333333334
+   ],
+   "FFTPoints": [
+    6000.0
+   ],
+   "NumSegments": [
+    646.0
+   ],
+   "OverlapFactor": [
+    0.95
+   ],
+   "OverlapLength": [
+    1425.0
+   ],
+   "PRF": [
+    5000.0
+   ],
+   "Pad_Factor": [
+    4.0
+   ],
+   "RangeBinAxis": {
+    "n": 128,
+    "first": 1.0,
+    "last": 128.0,
+    "step": 1.0
+   },
+   "TimeAxis": {
+    "n": 647,
+    "first": 0.0,
+    "last": 10.0,
+    "step": 0.01547987616099089
+   },
+   "TimeWindowLength": [
+    1500.0
+   ],
+   "WholeDuration": [
+    10.0
+   ]
+  },
+  "N1/P04": {
+   "Dop_axis_lim": {
+    "n": 121,
+    "first": 2977.0,
+    "last": 3097.0,
+    "step": 1.0
+   },
+   "Dop_axis_lim_vals": {
+    "n": 121,
+    "first": -20.0,
+    "last": 79.99999999999955,
+    "step": 0.8333333333334849
+   },
+   "DopplerAxis": {
+    "n": 6000,
+    "first": -2500.0,
+    "last": 2499.1666666666665,
+    "step": 0.8333333333332575
+   },
+   "DopplerBin": [
+    0.8333333333333334
+   ],
+   "FFTPoints": [
+    6000.0
+   ],
+   "NumSegments": [
+    646.0
+   ],
+   "OverlapFactor": [
+    0.95
+   ],
+   "OverlapLength": [
+    1425.0
+   ],
+   "PRF": [
+    5000.0
+   ],
+   "Pad_Factor": [
+    4.0
+   ],
+   "RangeBinAxis": {
+    "n": 128,
+    "first": 1.0,
+    "last": 128.0,
+    "step": 1.0
+   },
+   "TimeAxis": {
+    "n": 647,
+    "first": 0.0,
+    "last": 10.0,
+    "step": 0.01547987616099089
+   },
+   "TimeWindowLength": [
+    1500.0
+   ],
+   "WholeDuration": [
+    10.0
+   ]
+  },
+  "N2/P01": {
+   "Dop_axis_lim": {
+    "n": 121,
+    "first": 2977.0,
+    "last": 3097.0,
+    "step": 1.0
+   },
+   "Dop_axis_lim_vals": {
+    "n": 121,
+    "first": -20.0,
+    "last": 79.99999999999955,
+    "step": 0.8333333333334849
+   },
+   "DopplerAxis": {
+    "n": 6000,
+    "first": -2500.0,
+    "last": 2499.1666666666665,
+    "step": 0.8333333333332575
+   },
+   "DopplerBin": [
+    0.8333333333333334
+   ],
+   "FFTPoints": [
+    6000.0
+   ],
+   "NumSegments": [
+    646.0
+   ],
+   "OverlapFactor": [
+    0.95
+   ],
+   "OverlapLength": [
+    1425.0
+   ],
+   "PRF": [
+    5000.0
+   ],
+   "Pad_Factor": [
+    4.0
+   ],
+   "RangeBinAxis": {
+    "n": 128,
+    "first": 1.0,
+    "last": 128.0,
+    "step": 1.0
+   },
+   "TimeAxis": {
+    "n": 647,
+    "first": 0.0,
+    "last": 9.99,
+    "step": 0.01546439628482954
+   },
+   "TimeWindowLength": [
+    1500.0
+   ],
+   "WholeDuration": [
+    9.99
+   ]
+  },
+  "N2/P02": {
+   "Dop_axis_lim": {
+    "n": 121,
+    "first": 2977.0,
+    "last": 3097.0,
+    "step": 1.0
+   },
+   "Dop_axis_lim_vals": {
+    "n": 121,
+    "first": -20.0,
+    "last": 79.99999999999955,
+    "step": 0.8333333333334849
+   },
+   "DopplerAxis": {
+    "n": 6000,
+    "first": -2500.0,
+    "last": 2499.1666666666665,
+    "step": 0.8333333333332575
+   },
+   "DopplerBin": [
+    0.8333333333333334
+   ],
+   "FFTPoints": [
+    6000.0
+   ],
+   "NumSegments": [
+    646.0
+   ],
+   "OverlapFactor": [
+    0.95
+   ],
+   "OverlapLength": [
+    1425.0
+   ],
+   "PRF": [
+    5000.0
+   ],
+   "Pad_Factor": [
+    4.0
+   ],
+   "RangeBinAxis": {
+    "n": 128,
+    "first": 1.0,
+    "last": 128.0,
+    "step": 1.0
+   },
+   "TimeAxis": {
+    "n": 647,
+    "first": 0.0,
+    "last": 10.0,
+    "step": 0.01547987616099089
+   },
+   "TimeWindowLength": [
+    1500.0
+   ],
+   "WholeDuration": [
+    10.0
+   ]
+  },
+  "N2/P03": {
+   "Dop_axis_lim": {
+    "n": 121,
+    "first": 2977.0,
+    "last": 3097.0,
+    "step": 1.0
+   },
+   "Dop_axis_lim_vals": {
+    "n": 121,
+    "first": -20.0,
+    "last": 79.99999999999955,
+    "step": 0.8333333333334849
+   },
+   "DopplerAxis": {
+    "n": 6000,
+    "first": -2500.0,
+    "last": 2499.1666666666665,
+    "step": 0.8333333333332575
+   },
+   "DopplerBin": [
+    0.8333333333333334
+   ],
+   "FFTPoints": [
+    6000.0
+   ],
+   "NumSegments": [
+    646.0
+   ],
+   "OverlapFactor": [
+    0.95
+   ],
+   "OverlapLength": [
+    1425.0
+   ],
+   "PRF": [
+    5000.0
+   ],
+   "Pad_Factor": [
+    4.0
+   ],
+   "RangeBinAxis": {
+    "n": 128,
+    "first": 1.0,
+    "last": 128.0,
+    "step": 1.0
+   },
+   "TimeAxis": {
+    "n": 647,
+    "first": 0.0,
+    "last": 10.0,
+    "step": 0.01547987616099089
+   },
+   "TimeWindowLength": [
+    1500.0
+   ],
+   "WholeDuration": [
+    10.0
+   ]
+  },
+  "N2/P04": {
+   "Dop_axis_lim": {
+    "n": 121,
+    "first": 2977.0,
+    "last": 3097.0,
+    "step": 1.0
+   },
+   "Dop_axis_lim_vals": {
+    "n": 121,
+    "first": -20.0,
+    "last": 79.99999999999955,
+    "step": 0.8333333333334849
+   },
+   "DopplerAxis": {
+    "n": 6000,
+    "first": -2500.0,
+    "last": 2499.1666666666665,
+    "step": 0.8333333333332575
+   },
+   "DopplerBin": [
+    0.8333333333333334
+   ],
+   "FFTPoints": [
+    6000.0
+   ],
+   "NumSegments": [
+    646.0
+   ],
+   "OverlapFactor": [
+    0.95
+   ],
+   "OverlapLength": [
+    1425.0
+   ],
+   "PRF": [
+    5000.0
+   ],
+   "Pad_Factor": [
+    4.0
+   ],
+   "RangeBinAxis": {
+    "n": 128,
+    "first": 1.0,
+    "last": 128.0,
+    "step": 1.0
+   },
+   "TimeAxis": {
+    "n": 647,
+    "first": 0.0,
+    "last": 10.0,
+    "step": 0.01547987616099089
+   },
+   "TimeWindowLength": [
+    1500.0
+   ],
+   "WholeDuration": [
+    10.0
+   ]
+  },
+  "N3/P01": {
+   "Dop_axis_lim": {
+    "n": 121,
+    "first": 2977.0,
+    "last": 3097.0,
+    "step": 1.0
+   },
+   "Dop_axis_lim_vals": {
+    "n": 121,
+    "first": -20.0,
+    "last": 79.99999999999955,
+    "step": 0.8333333333334849
+   },
+   "DopplerAxis": {
+    "n": 6000,
+    "first": -2500.0,
+    "last": 2499.1666666666665,
+    "step": 0.8333333333332575
+   },
+   "DopplerBin": [
+    0.8333333333333334
+   ],
+   "FFTPoints": [
+    6000.0
+   ],
+   "NumSegments": [
+    646.0
+   ],
+   "OverlapFactor": [
+    0.95
+   ],
+   "OverlapLength": [
+    1425.0
+   ],
+   "PRF": [
+    5000.0
+   ],
+   "Pad_Factor": [
+    4.0
+   ],
+   "RangeBinAxis": {
+    "n": 128,
+    "first": 1.0,
+    "last": 128.0,
+    "step": 1.0
+   },
+   "TimeAxis": {
+    "n": 647,
+    "first": 0.0,
+    "last": 10.0,
+    "step": 0.01547987616099089
+   },
+   "TimeWindowLength": [
+    1500.0
+   ],
+   "WholeDuration": [
+    10.0
+   ]
+  },
+  "N3/P02": {
+   "Dop_axis_lim": {
+    "n": 121,
+    "first": 2977.0,
+    "last": 3097.0,
+    "step": 1.0
+   },
+   "Dop_axis_lim_vals": {
+    "n": 121,
+    "first": -20.0,
+    "last": 79.99999999999955,
+    "step": 0.8333333333334849
+   },
+   "DopplerAxis": {
+    "n": 6000,
+    "first": -2500.0,
+    "last": 2499.1666666666665,
+    "step": 0.8333333333332575
+   },
+   "DopplerBin": [
+    0.8333333333333334
+   ],
+   "FFTPoints": [
+    6000.0
+   ],
+   "NumSegments": [
+    646.0
+   ],
+   "OverlapFactor": [
+    0.95
+   ],
+   "OverlapLength": [
+    1425.0
+   ],
+   "PRF": [
+    5000.0
+   ],
+   "Pad_Factor": [
+    4.0
+   ],
+   "RangeBinAxis": {
+    "n": 128,
+    "first": 1.0,
+    "last": 128.0,
+    "step": 1.0
+   },
+   "TimeAxis": {
+    "n": 647,
+    "first": 0.0,
+    "last": 10.0,
+    "step": 0.01547987616099089
+   },
+   "TimeWindowLength": [
+    1500.0
+   ],
+   "WholeDuration": [
+    10.0
+   ]
+  },
+  "N3/P03": {
+   "Dop_axis_lim": {
+    "n": 121,
+    "first": 2977.0,
+    "last": 3097.0,
+    "step": 1.0
+   },
+   "Dop_axis_lim_vals": {
+    "n": 121,
+    "first": -20.0,
+    "last": 79.99999999999955,
+    "step": 0.8333333333334849
+   },
+   "DopplerAxis": {
+    "n": 6000,
+    "first": -2500.0,
+    "last": 2499.1666666666665,
+    "step": 0.8333333333332575
+   },
+   "DopplerBin": [
+    0.8333333333333334
+   ],
+   "FFTPoints": [
+    6000.0
+   ],
+   "NumSegments": [
+    646.0
+   ],
+   "OverlapFactor": [
+    0.95
+   ],
+   "OverlapLength": [
+    1425.0
+   ],
+   "PRF": [
+    5000.0
+   ],
+   "Pad_Factor": [
+    4.0
+   ],
+   "RangeBinAxis": {
+    "n": 128,
+    "first": 1.0,
+    "last": 128.0,
+    "step": 1.0
+   },
+   "TimeAxis": {
+    "n": 647,
+    "first": 0.0,
+    "last": 10.0,
+    "step": 0.01547987616099089
+   },
+   "TimeWindowLength": [
+    1500.0
+   ],
+   "WholeDuration": [
+    10.0
+   ]
+  },
+  "N3/P04": {
+   "Dop_axis_lim": {
+    "n": 121,
+    "first": 2977.0,
+    "last": 3097.0,
+    "step": 1.0
+   },
+   "Dop_axis_lim_vals": {
+    "n": 121,
+    "first": -20.0,
+    "last": 79.99999999999955,
+    "step": 0.8333333333334849
+   },
+   "DopplerAxis": {
+    "n": 6000,
+    "first": -2500.0,
+    "last": 2499.1666666666665,
+    "step": 0.8333333333332575
+   },
+   "DopplerBin": [
+    0.8333333333333334
+   ],
+   "FFTPoints": [
+    6000.0
+   ],
+   "NumSegments": [
+    646.0
+   ],
+   "OverlapFactor": [
+    0.95
+   ],
+   "OverlapLength": [
+    1425.0
+   ],
+   "PRF": [
+    5000.0
+   ],
+   "Pad_Factor": [
+    4.0
+   ],
+   "RangeBinAxis": {
+    "n": 128,
+    "first": 1.0,
+    "last": 128.0,
+    "step": 1.0
+   },
+   "TimeAxis": {
+    "n": 647,
+    "first": 0.0,
+    "last": 10.0,
+    "step": 0.01547987616099089
+   },
+   "TimeWindowLength": [
+    1500.0
+   ],
+   "WholeDuration": [
+    10.0
+   ]
+  }
+ },
+ "shape_or_dtype_mismatches": [],
+ "duplicate_arrays": [],
+ "all_finite": true,
+ "value_min_range": [
+  -72.03277468028332,
+  -48.35470387390696
+ ],
+ "value_max_range": [
+  0.0,
+  0.0
+ ],
+ "median_range": [
+  -51.51253204577699,
+  -25.73004668757196
+ ],
+ "n_time_bins": {
+  "636": 1,
+  "640": 1,
+  "641": 1,
+  "642": 1,
+  "643": 1,
+  "644": 4,
+  "645": 7,
+  "646": 35,
+  "647": 786
+ },
+ "frac_at_floor_mean": 1.2775742806204023e-05,
+ "peak_doppler_bin_hist": {
+  "24": 26,
+  "46": 17,
+  "47": 39,
+  "48": 70,
+  "49": 50,
+  "50": 32,
+  "51": 12,
+  "52": 18,
+  "53": 53,
+  "54": 85,
+  "55": 90,
+  "56": 71,
+  "57": 46,
+  "58": 35,
+  "59": 38,
+  "60": 49,
+  "61": 42,
+  "62": 26,
+  "63": 26,
+  "64": 9,
+  "65": 1,
+  "66": 1,
+  "67": 1
+ }
+}

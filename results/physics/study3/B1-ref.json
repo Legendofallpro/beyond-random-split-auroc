@@ -1,0 +1,240 @@
+{
+ "config": "B1-ref",
+ "snr_db": 56.26638648417746,
+ "aperture_m": [
+  0.4,
+  0.4
+ ],
+ "n_elements": 4489,
+ "res_cross_m": [
+  0.004804366314102564,
+  0.004804366314102564
+ ],
+ "looks_deg": [
+  0.0
+ ],
+ "n_train_per_class": 300,
+ "validation_train_indices": [
+  240,
+  299
+ ],
+ "sim_seconds": 2922.15722990036,
+ "source": "study-2 cache cache/physics_study2/B1@1m.npz (re-evaluated)",
+ "smoke": false,
+ "T1_weapon_vs_nonweapon": {
+  "n_fit": 2160,
+  "n_val": 540,
+  "n_test": 900,
+  "image_L1": {
+   "val_auroc": 0.7687191358024691,
+   "auroc": 0.7731333333333333,
+   "ci95": [
+    0.7361207659924118,
+    0.8068932731188887
+   ],
+   "leakage_masked_auroc": 0.47789444444444446,
+   "val_threshold": 0.22625622173904777,
+   "test_sensitivity_at_val_threshold": 0.9433333333333334,
+   "false_alarm_by_class": {
+    "belt_buckle": 0.78,
+    "keys": 0.86,
+    "none": 0.57,
+    "phone_case": 0.65,
+    "powerbank_box": 0.72,
+    "wallet_coins": 0.79
+   },
+   "mean_benign_false_alarm": 0.7283333333333334,
+   "max_benign_false_alarm": 0.86,
+   "screening_ready": false
+  },
+  "image_L2": {
+   "val_auroc": 0.8949537037037038,
+   "auroc": 0.8918722222222222,
+   "ci95": [
+    0.8680383997912746,
+    0.9135842199767253
+   ],
+   "leakage_masked_auroc": 0.51285,
+   "val_threshold": 0.22895930707454681,
+   "test_sensitivity_at_val_threshold": 0.8933333333333333,
+   "false_alarm_by_class": {
+    "belt_buckle": 0.41,
+    "keys": 0.5,
+    "none": 0.48,
+    "phone_case": 0.08,
+    "powerbank_box": 0.25,
+    "wallet_coins": 0.47
+   },
+   "mean_benign_false_alarm": 0.365,
+   "max_benign_false_alarm": 0.5,
+   "screening_ready": false
+  },
+  "image_bound": {
+   "learner": "image_L2",
+   "auroc": 0.8918722222222222,
+   "ci95": [
+    0.8680383997912746,
+    0.9135842199767253
+   ],
+   "leakage_masked_auroc": 0.51285,
+   "val_auroc": 0.8949537037037038,
+   "test_sensitivity_at_val_threshold": 0.8933333333333333,
+   "false_alarm_by_class": {
+    "belt_buckle": 0.41,
+    "keys": 0.5,
+    "none": 0.48,
+    "phone_case": 0.08,
+    "powerbank_box": 0.25,
+    "wallet_coins": 0.47
+   },
+   "mean_benign_false_alarm": 0.365,
+   "max_benign_false_alarm": 0.5,
+   "screening_ready": false,
+   "decision": "uncertain"
+  }
+ },
+ "T2_pistol_vs_nonweapon": {
+  "n_fit": 1680,
+  "n_val": 420,
+  "n_test": 700,
+  "image_L1": {
+   "val_auroc": 0.8887962962962963,
+   "auroc": 0.9013,
+   "ci95": [
+    0.8617531710020792,
+    0.9355555223313147
+   ],
+   "leakage_masked_auroc": 0.5059,
+   "val_threshold": 0.2561918066352024,
+   "test_sensitivity_at_val_threshold": 0.95,
+   "false_alarm_by_class": {
+    "belt_buckle": 0.46,
+    "keys": 0.58,
+    "none": 0.15,
+    "phone_case": 0.55,
+    "powerbank_box": 0.61,
+    "wallet_coins": 0.5
+   },
+   "mean_benign_false_alarm": 0.47500000000000003,
+   "max_benign_false_alarm": 0.61,
+   "screening_ready": false
+  },
+  "image_L2": {
+   "val_auroc": 0.9255555555555556,
+   "auroc": 0.9062333333333333,
+   "ci95": [
+    0.8766177274782438,
+    0.9355335822722829
+   ],
+   "leakage_masked_auroc": 0.46741666666666665,
+   "val_threshold": 0.2930551767349243,
+   "test_sensitivity_at_val_threshold": 0.85,
+   "false_alarm_by_class": {
+    "belt_buckle": 0.18,
+    "keys": 0.26,
+    "none": 0.01,
+    "phone_case": 0.25,
+    "powerbank_box": 0.45,
+    "wallet_coins": 0.23
+   },
+   "mean_benign_false_alarm": 0.22999999999999998,
+   "max_benign_false_alarm": 0.45,
+   "screening_ready": false
+  },
+  "image_bound": {
+   "learner": "image_L2",
+   "auroc": 0.9062333333333333,
+   "ci95": [
+    0.8766177274782438,
+    0.9355335822722829
+   ],
+   "leakage_masked_auroc": 0.46741666666666665,
+   "val_auroc": 0.9255555555555556,
+   "test_sensitivity_at_val_threshold": 0.85,
+   "false_alarm_by_class": {
+    "belt_buckle": 0.18,
+    "keys": 0.26,
+    "none": 0.01,
+    "phone_case": 0.25,
+    "powerbank_box": 0.45,
+    "wallet_coins": 0.23
+   },
+   "mean_benign_false_alarm": 0.22999999999999998,
+   "max_benign_false_alarm": 0.45,
+   "screening_ready": false,
+   "decision": "physically_promising"
+  }
+ },
+ "T3_knives_vs_nonweapon": {
+  "n_fit": 1920,
+  "n_val": 480,
+  "n_test": 800,
+  "image_L1": {
+   "val_auroc": 0.7500694444444445,
+   "auroc": 0.7551666666666667,
+   "ci95": [
+    0.7168048981059743,
+    0.7916984441667986
+   ],
+   "leakage_masked_auroc": 0.469375,
+   "val_threshold": 0.2993232912851287,
+   "test_sensitivity_at_val_threshold": 0.895,
+   "false_alarm_by_class": {
+    "belt_buckle": 0.8,
+    "keys": 0.75,
+    "none": 0.59,
+    "phone_case": 0.45,
+    "powerbank_box": 0.51,
+    "wallet_coins": 0.73
+   },
+   "mean_benign_false_alarm": 0.6383333333333334,
+   "max_benign_false_alarm": 0.8,
+   "screening_ready": false
+  },
+  "image_L2": {
+   "val_auroc": 0.8775925925925926,
+   "auroc": 0.8632333333333333,
+   "ci95": [
+    0.8314493315815765,
+    0.8935364287497303
+   ],
+   "leakage_masked_auroc": 0.5000833333333333,
+   "val_threshold": 0.29963845014572144,
+   "test_sensitivity_at_val_threshold": 0.87,
+   "false_alarm_by_class": {
+    "belt_buckle": 0.58,
+    "keys": 0.6,
+    "none": 0.6,
+    "phone_case": 0.09,
+    "powerbank_box": 0.26,
+    "wallet_coins": 0.46
+   },
+   "mean_benign_false_alarm": 0.43166666666666664,
+   "max_benign_false_alarm": 0.6,
+   "screening_ready": false
+  },
+  "image_bound": {
+   "learner": "image_L2",
+   "auroc": 0.8632333333333333,
+   "ci95": [
+    0.8314493315815765,
+    0.8935364287497303
+   ],
+   "leakage_masked_auroc": 0.5000833333333333,
+   "val_auroc": 0.8775925925925926,
+   "test_sensitivity_at_val_threshold": 0.87,
+   "false_alarm_by_class": {
+    "belt_buckle": 0.58,
+    "keys": 0.6,
+    "none": 0.6,
+    "phone_case": 0.09,
+    "powerbank_box": 0.26,
+    "wallet_coins": 0.46
+   },
+   "mean_benign_false_alarm": 0.43166666666666664,
+   "max_benign_false_alarm": 0.6,
+   "screening_ready": false,
+   "decision": "uncertain"
+  }
+ }
+}

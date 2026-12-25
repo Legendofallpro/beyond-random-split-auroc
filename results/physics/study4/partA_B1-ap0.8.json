@@ -1,0 +1,279 @@
+{
+ "config": "B1-ap0.8",
+ "snr_db": 50.245786570897835,
+ "aperture_m": [
+  0.8,
+  0.8
+ ],
+ "looks_deg": [
+  0.0
+ ],
+ "classes": [
+  "none",
+  "keys",
+  "phone_case",
+  "chromebook",
+  "binder_rings",
+  "water_bottle",
+  "compact_umbrella",
+  "pistol3d",
+  "knife_metal",
+  "knife_ceramic"
+ ],
+ "n_train_per_class": 300,
+ "validation_train_indices": [
+  240,
+  299
+ ],
+ "panel_selection": {
+  "panel": "B1-ap0.8",
+  "max_benign_false_alarm_T1": {
+   "B1-look3": 0.33,
+   "B1-ap0.6": 0.38,
+   "B1-ap0.8": 0.23
+  },
+  "decision_learner": {
+   "B1-look3": "image_L2",
+   "B1-ap0.6": "image_L2",
+   "B1-ap0.8": "image_L2"
+  },
+  "rule": "lowest max benign FA (T1, image_bound); ties: look3, 0.6, 0.8",
+  "source": "results/physics/study3"
+ },
+ "screening_ready": false,
+ "false_alarm_by_class": {
+  "binder_rings": 0.88,
+  "chromebook": 0.0,
+  "compact_umbrella": 0.61,
+  "keys": 0.59,
+  "none": 0.38,
+  "phone_case": 0.0,
+  "water_bottle": 0.16
+ },
+ "max_benign_false_alarm": 0.88,
+ "T1_weapon_vs_nonweapon": {
+  "n_fit": 2400,
+  "n_val": 600,
+  "n_test": 1000,
+  "image_L1": {
+   "val_auroc": 0.7940211640211641,
+   "auroc": 0.8105380952380953,
+   "ci95": [
+    0.7816445011750839,
+    0.8373480817771353
+   ],
+   "leakage_masked_auroc": 0.4748476190476191,
+   "val_threshold": 0.3723786674890748,
+   "test_sensitivity_at_val_threshold": 0.8966666666666666,
+   "false_alarm_by_class": {
+    "binder_rings": 0.75,
+    "chromebook": 0.02,
+    "compact_umbrella": 0.75,
+    "keys": 0.47,
+    "none": 0.51,
+    "phone_case": 0.46,
+    "water_bottle": 0.37
+   },
+   "mean_benign_false_alarm": 0.4757142857142857,
+   "max_benign_false_alarm": 0.75,
+   "screening_ready": false
+  },
+  "image_L2": {
+   "val_auroc": 0.8511375661375662,
+   "auroc": 0.8378809523809524,
+   "ci95": [
+    0.8108662360187129,
+    0.8614811220896675
+   ],
+   "leakage_masked_auroc": 0.5169428571428571,
+   "val_threshold": 0.42507651448249817,
+   "test_sensitivity_at_val_threshold": 0.88,
+   "false_alarm_by_class": {
+    "binder_rings": 0.88,
+    "chromebook": 0.0,
+    "compact_umbrella": 0.61,
+    "keys": 0.59,
+    "none": 0.38,
+    "phone_case": 0.0,
+    "water_bottle": 0.16
+   },
+   "mean_benign_false_alarm": 0.3742857142857143,
+   "max_benign_false_alarm": 0.88,
+   "screening_ready": false
+  },
+  "image_bound": {
+   "learner": "image_L2",
+   "auroc": 0.8378809523809524,
+   "ci95": [
+    0.8108662360187129,
+    0.8614811220896675
+   ],
+   "leakage_masked_auroc": 0.5169428571428571,
+   "val_auroc": 0.8511375661375662,
+   "test_sensitivity_at_val_threshold": 0.88,
+   "false_alarm_by_class": {
+    "binder_rings": 0.88,
+    "chromebook": 0.0,
+    "compact_umbrella": 0.61,
+    "keys": 0.59,
+    "none": 0.38,
+    "phone_case": 0.0,
+    "water_bottle": 0.16
+   },
+   "mean_benign_false_alarm": 0.3742857142857143,
+   "max_benign_false_alarm": 0.88,
+   "screening_ready": false,
+   "decision": "uncertain"
+  }
+ },
+ "T2_pistol_vs_nonweapon": {
+  "n_fit": 1920,
+  "n_val": 480,
+  "n_test": 800,
+  "image_L1": {
+   "val_auroc": 0.9361111111111111,
+   "auroc": 0.9498428571428571,
+   "ci95": [
+    0.9288491413653168,
+    0.9669349135470557
+   ],
+   "leakage_masked_auroc": 0.4331857142857143,
+   "val_threshold": 0.4547857224827924,
+   "test_sensitivity_at_val_threshold": 0.93,
+   "false_alarm_by_class": {
+    "binder_rings": 0.42,
+    "chromebook": 0.01,
+    "compact_umbrella": 0.21,
+    "keys": 0.04,
+    "none": 0.0,
+    "phone_case": 0.12,
+    "water_bottle": 0.31
+   },
+   "mean_benign_false_alarm": 0.15857142857142859,
+   "max_benign_false_alarm": 0.42,
+   "screening_ready": false
+  },
+  "image_L2": {
+   "val_auroc": 0.9356349206349206,
+   "auroc": 0.9412,
+   "ci95": [
+    0.9189347322435426,
+    0.9599197544088969
+   ],
+   "leakage_masked_auroc": 0.49738571428571426,
+   "val_threshold": 0.3827826678752899,
+   "test_sensitivity_at_val_threshold": 0.96,
+   "false_alarm_by_class": {
+    "binder_rings": 0.65,
+    "chromebook": 0.0,
+    "compact_umbrella": 0.13,
+    "keys": 0.04,
+    "none": 0.0,
+    "phone_case": 0.32,
+    "water_bottle": 0.26
+   },
+   "mean_benign_false_alarm": 0.2,
+   "max_benign_false_alarm": 0.65,
+   "screening_ready": false
+  },
+  "image_bound": {
+   "learner": "image_L1",
+   "auroc": 0.9498428571428571,
+   "ci95": [
+    0.9288491413653168,
+    0.9669349135470557
+   ],
+   "leakage_masked_auroc": 0.4331857142857143,
+   "val_auroc": 0.9361111111111111,
+   "test_sensitivity_at_val_threshold": 0.93,
+   "false_alarm_by_class": {
+    "binder_rings": 0.42,
+    "chromebook": 0.01,
+    "compact_umbrella": 0.21,
+    "keys": 0.04,
+    "none": 0.0,
+    "phone_case": 0.12,
+    "water_bottle": 0.31
+   },
+   "mean_benign_false_alarm": 0.15857142857142859,
+   "max_benign_false_alarm": 0.42,
+   "screening_ready": false,
+   "decision": "physically_promising"
+  }
+ },
+ "T3_knives_vs_nonweapon": {
+  "n_fit": 2160,
+  "n_val": 540,
+  "n_test": 900,
+  "image_L1": {
+   "val_auroc": 0.7585912698412698,
+   "auroc": 0.7925571428571428,
+   "ci95": [
+    0.760847309029686,
+    0.8240816824670145
+   ],
+   "leakage_masked_auroc": 0.5193642857142857,
+   "val_threshold": 0.4107981364629047,
+   "test_sensitivity_at_val_threshold": 0.92,
+   "false_alarm_by_class": {
+    "binder_rings": 0.62,
+    "chromebook": 0.03,
+    "compact_umbrella": 0.74,
+    "keys": 0.59,
+    "none": 0.61,
+    "phone_case": 0.46,
+    "water_bottle": 0.26
+   },
+   "mean_benign_false_alarm": 0.4728571428571428,
+   "max_benign_false_alarm": 0.74,
+   "screening_ready": false
+  },
+  "image_L2": {
+   "val_auroc": 0.7566666666666667,
+   "auroc": 0.7597285714285714,
+   "ci95": [
+    0.7252187359191362,
+    0.7932935700877694
+   ],
+   "leakage_masked_auroc": 0.53055,
+   "val_threshold": 0.4742870330810547,
+   "test_sensitivity_at_val_threshold": 0.93,
+   "false_alarm_by_class": {
+    "binder_rings": 0.64,
+    "chromebook": 0.0,
+    "compact_umbrella": 0.94,
+    "keys": 0.78,
+    "none": 0.88,
+    "phone_case": 0.02,
+    "water_bottle": 0.44
+   },
+   "mean_benign_false_alarm": 0.5285714285714286,
+   "max_benign_false_alarm": 0.94,
+   "screening_ready": false
+  },
+  "image_bound": {
+   "learner": "image_L1",
+   "auroc": 0.7925571428571428,
+   "ci95": [
+    0.760847309029686,
+    0.8240816824670145
+   ],
+   "leakage_masked_auroc": 0.5193642857142857,
+   "val_auroc": 0.7585912698412698,
+   "test_sensitivity_at_val_threshold": 0.92,
+   "false_alarm_by_class": {
+    "binder_rings": 0.62,
+    "chromebook": 0.03,
+    "compact_umbrella": 0.74,
+    "keys": 0.59,
+    "none": 0.61,
+    "phone_case": 0.46,
+    "water_bottle": 0.26
+   },
+   "mean_benign_false_alarm": 0.4728571428571428,
+   "max_benign_false_alarm": 0.74,
+   "screening_ready": false,
+   "decision": "uncertain"
+  }
+ }
+}

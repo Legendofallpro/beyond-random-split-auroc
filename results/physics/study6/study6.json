@@ -1,0 +1,318 @@
+{
+ "run_status": {
+  "angle": "evaluated",
+  "path": "evaluated",
+  "depth": "evaluated",
+  "combo": "evaluated"
+ },
+ "table": {
+  "angle": {
+   "angle @ 15 m": {
+    "auroc": 0.4831083333333333,
+    "ci95": [
+     0.4347462979343591,
+     0.5304677024535638
+    ],
+    "max_benign_false_alarm": 0.98,
+    "false_alarm_by_class": {
+     "crutch": 0.98,
+     "laptop": 0.92,
+     "none": 0.95,
+     "tripod": 0.93,
+     "umbrella": 0.92,
+     "water_bottle": 0.89
+    },
+    "test_sensitivity_at_val_threshold": 0.92,
+    "leakage_masked_auroc": 0.48246666666666665,
+    "detectable": false,
+    "pairwise_auroc_rifle_vs": {
+     "umbrella": 0.5126,
+     "crutch": 0.4761,
+     "tripod": 0.488
+    },
+    "vs_baseline": {
+     "baseline": "single_look_15",
+     "d_auroc": -0.053025000000000044,
+     "d_max_benign_false_alarm": 0.04999999999999993,
+     "auroc_interpreted": true,
+     "max_FA_interpreted": false,
+     "improved_beyond_seed_noise": false,
+     "baseline_detectable": false
+    }
+   },
+   "angle @ 8 m": {
+    "auroc": 0.5914666666666667,
+    "ci95": [
+     0.5467753501094311,
+     0.6360602069853777
+    ],
+    "max_benign_false_alarm": 0.92,
+    "false_alarm_by_class": {
+     "crutch": 0.92,
+     "laptop": 0.8,
+     "none": 0.7,
+     "tripod": 0.89,
+     "umbrella": 0.81,
+     "water_bottle": 0.83
+    },
+    "test_sensitivity_at_val_threshold": 0.905,
+    "leakage_masked_auroc": 0.5462833333333333,
+    "detectable": false,
+    "pairwise_auroc_rifle_vs": {
+     "umbrella": 0.6036,
+     "crutch": 0.5064,
+     "tripod": 0.4872
+    },
+    "vs_baseline": {
+     "baseline": "single_look_8",
+     "d_auroc": -0.003058333333333274,
+     "d_max_benign_false_alarm": 0.010000000000000009,
+     "auroc_interpreted": false,
+     "max_FA_interpreted": false,
+     "improved_beyond_seed_noise": false,
+     "baseline_detectable": false
+    }
+   }
+  },
+  "path": {
+   "15 -> 8 m approach": {
+    "auroc": 0.5664333333333333,
+    "ci95": [
+     0.5173357877868532,
+     0.6094202534798707
+    ],
+    "max_benign_false_alarm": 0.94,
+    "false_alarm_by_class": {
+     "crutch": 0.9,
+     "laptop": 0.94,
+     "none": 0.77,
+     "tripod": 0.86,
+     "umbrella": 0.85,
+     "water_bottle": 0.84
+    },
+    "test_sensitivity_at_val_threshold": 0.9,
+    "leakage_masked_auroc": 0.5257666666666667,
+    "detectable": false,
+    "pairwise_auroc_rifle_vs": {
+     "umbrella": 0.5527,
+     "crutch": 0.4992,
+     "tripod": 0.492
+    },
+    "vs_baseline": {
+     "single_look_15": {
+      "d_auroc": 0.030299999999999994,
+      "d_max_benign_false_alarm": 0.009999999999999898,
+      "auroc_interpreted": true,
+      "max_FA_interpreted": false,
+      "improved_beyond_seed_noise": true,
+      "baseline_detectable": false
+     },
+     "single_look_8": {
+      "d_auroc": -0.028091666666666626,
+      "d_max_benign_false_alarm": 0.029999999999999916,
+      "auroc_interpreted": false,
+      "max_FA_interpreted": false,
+      "improved_beyond_seed_noise": false,
+      "baseline_detectable": false
+     },
+     "cumulative_25+15+8": {
+      "d_auroc": -0.020583333333333287,
+      "d_max_benign_false_alarm": 0.029999999999999916,
+      "auroc_interpreted": false,
+      "max_FA_interpreted": false,
+      "improved_beyond_seed_noise": false,
+      "baseline_detectable": false
+     }
+    }
+   }
+  },
+  "depth": {
+   "depth @ 15 m": {
+    "auroc": 0.5732833333333334,
+    "ci95": [
+     0.5230799539310178,
+     0.6183550872856184
+    ],
+    "max_benign_false_alarm": 0.87,
+    "false_alarm_by_class": {
+     "crutch": 0.8,
+     "laptop": 0.87,
+     "none": 0.56,
+     "tripod": 0.79,
+     "umbrella": 0.72,
+     "water_bottle": 0.69
+    },
+    "test_sensitivity_at_val_threshold": 0.74,
+    "leakage_masked_auroc": 0.5327083333333333,
+    "detectable": false,
+    "pairwise_auroc_rifle_vs": {
+     "umbrella": 0.6093,
+     "crutch": 0.5511,
+     "tripod": 0.5645
+    },
+    "vs_baseline": {
+     "baseline": "single_look_15",
+     "d_auroc": 0.037150000000000016,
+     "d_max_benign_false_alarm": -0.06000000000000005,
+     "auroc_interpreted": true,
+     "max_FA_interpreted": true,
+     "improved_beyond_seed_noise": true,
+     "baseline_detectable": false
+    }
+   },
+   "depth @ 8 m": {
+    "auroc": 0.6552333333333333,
+    "ci95": [
+     0.610102131163438,
+     0.6999201040445521
+    ],
+    "max_benign_false_alarm": 0.86,
+    "false_alarm_by_class": {
+     "crutch": 0.85,
+     "laptop": 0.83,
+     "none": 0.64,
+     "tripod": 0.83,
+     "umbrella": 0.72,
+     "water_bottle": 0.86
+    },
+    "test_sensitivity_at_val_threshold": 0.9,
+    "leakage_masked_auroc": 0.5541083333333333,
+    "detectable": false,
+    "pairwise_auroc_rifle_vs": {
+     "umbrella": 0.7068,
+     "crutch": 0.5832,
+     "tripod": 0.5709
+    },
+    "vs_baseline": {
+     "baseline": "single_look_8",
+     "d_auroc": 0.060708333333333364,
+     "d_max_benign_false_alarm": -0.050000000000000044,
+     "auroc_interpreted": true,
+     "max_FA_interpreted": true,
+     "improved_beyond_seed_noise": true,
+     "baseline_detectable": false
+    }
+   }
+  },
+  "combo": {
+   "combo @ 15 m": {
+    "auroc": 0.5939916666666667,
+    "ci95": [
+     0.549191791978353,
+     0.6414807294218913
+    ],
+    "max_benign_false_alarm": 0.85,
+    "false_alarm_by_class": {
+     "crutch": 0.81,
+     "laptop": 0.85,
+     "none": 0.6,
+     "tripod": 0.79,
+     "umbrella": 0.7,
+     "water_bottle": 0.7
+    },
+    "test_sensitivity_at_val_threshold": 0.83,
+    "leakage_masked_auroc": 0.5449916666666667,
+    "detectable": false,
+    "pairwise_auroc_rifle_vs": {
+     "umbrella": 0.6766,
+     "crutch": 0.5773,
+     "tripod": 0.5801
+    },
+    "vs_baseline": {
+     "baseline": "single_look_15",
+     "d_auroc": 0.057858333333333345,
+     "d_max_benign_false_alarm": -0.08000000000000007,
+     "auroc_interpreted": true,
+     "max_FA_interpreted": true,
+     "improved_beyond_seed_noise": true,
+     "baseline_detectable": false
+    }
+   },
+   "combo @ 8 m": {
+    "auroc": 0.6745416666666667,
+    "ci95": [
+     0.6320196917595645,
+     0.7168886726818282
+    ],
+    "max_benign_false_alarm": 0.85,
+    "false_alarm_by_class": {
+     "crutch": 0.82,
+     "laptop": 0.85,
+     "none": 0.62,
+     "tripod": 0.83,
+     "umbrella": 0.71,
+     "water_bottle": 0.82
+    },
+    "test_sensitivity_at_val_threshold": 0.93,
+    "leakage_masked_auroc": 0.5780916666666667,
+    "detectable": false,
+    "pairwise_auroc_rifle_vs": {
+     "umbrella": 0.7259,
+     "crutch": 0.611,
+     "tripod": 0.6338
+    },
+    "vs_baseline": {
+     "baseline": "single_look_8",
+     "d_auroc": 0.08001666666666674,
+     "d_max_benign_false_alarm": -0.06000000000000005,
+     "auroc_interpreted": true,
+     "max_FA_interpreted": true,
+     "improved_beyond_seed_noise": true,
+     "baseline_detectable": false
+    }
+   }
+  }
+ },
+ "rescuing_stages": [],
+ "verdict": "not supported in idealized physics for these designs: no lever is detectable at 15 or 8 m (path: 15 -> 8 m approach). The approach layer becomes 'long metal object present' plus camera fusion; physics work on long-gun identification stops (prereg rule)",
+ "baselines_study4": {
+  "single_look_15": {
+   "auroc": 0.5361333333333334,
+   "max_benign_false_alarm": 0.93,
+   "detectable": false,
+   "test_sensitivity_at_val_threshold": 0.935,
+   "leakage_masked_auroc": 0.5109,
+   "false_alarm_by_class": {
+    "crutch": 0.86,
+    "laptop": 0.87,
+    "none": 0.85,
+    "tripod": 0.93,
+    "umbrella": 0.9,
+    "water_bottle": 0.88
+   }
+  },
+  "single_look_8": {
+   "auroc": 0.594525,
+   "max_benign_false_alarm": 0.91,
+   "detectable": false,
+   "test_sensitivity_at_val_threshold": 0.9,
+   "leakage_masked_auroc": 0.5440416666666666,
+   "false_alarm_by_class": {
+    "crutch": 0.91,
+    "laptop": 0.82,
+    "none": 0.7,
+    "tripod": 0.89,
+    "umbrella": 0.81,
+    "water_bottle": 0.84
+   }
+  },
+  "cumulative_25+15+8": {
+   "auroc": 0.5870166666666666,
+   "max_benign_false_alarm": 0.91,
+   "detectable": false,
+   "test_sensitivity_at_val_threshold": 0.885,
+   "leakage_masked_auroc": 0.531275,
+   "false_alarm_by_class": {
+    "crutch": 0.91,
+    "laptop": 0.78,
+    "none": 0.63,
+    "tripod": 0.84,
+    "umbrella": 0.78,
+    "water_bottle": 0.85
+   }
+  },
+  "source": "results/physics/study4/partB.json"
+ },
+ "seed_noise_note": "differences under 0.03 AUROC or 5 pp false alarms are not interpreted (prereg; study 4 addendum 2)",
+ "limits": "idealized physical optics, simplified body (front +-80 deg patches), ASSUMED objects; arrays at +-45 deg assume clear lines of sight and synchronised imaging; L-path assumes perfect tracking of position and aspect"
+}

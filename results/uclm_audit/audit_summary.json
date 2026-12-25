@@ -1,0 +1,14 @@
+{
+  "input": "<WORKSPACE_ROOT> practice/Projects/Concealed weapons detection/cwd_project_2026/data/UCLM_Thermal_Imaging_Dataset.zip",
+  "video_count": 60,
+  "videos_with_annotation_neighbors": 60,
+  "annotation_schema_counts": {
+    "dict": 60
+  },
+  "archive_crc_error": false,
+  "notes": [
+    "This inventory does not validate bounding boxes or label semantics.",
+    "Frame-level independence, subjects, scenes and session grouping are UNKNOWN until metadata is inspected.",
+    "For ZIP files, ffprobe is not run on videos without extraction."
+  ]
+}

@@ -1,0 +1,227 @@
+{
+  "audit_date": "2026-10-16",
+  "cutoff_inclusive": "2026-10-16",
+  "method": "Targeted original-source web audit; prior register used as search leads only; not exhaustive systematic review.",
+  "unknown_policy": "Unknown means not established from retrieved primary text. It does not assert that the publication never reports the item.",
+  "no_dataset_downloads": true,
+  "independent_replications_performed": false,
+  "search_families": [
+    "Exact DOI/arXiv/title checks for requested ten sources",
+    "Original-author repositories and institutional manuscript mirrors",
+    "2025–2026 concealed-weapon radar/standoff/thermal methods",
+    "mmCTD multi-view/domain-adversarial ship sensing",
+    "2026 wide-angle dual-polarized meta-detector"
+  ],
+  "sources": [
+    {
+      "id": "S01",
+      "url": "https://arxiv.org/html/2302.14625v1",
+      "access_date": "2026-10-16",
+      "status": "full_text_html",
+      "locator": "Sections 2–4; Table 1"
+    },
+    {
+      "id": "S02",
+      "url": "https://www.mdpi.com/1424-8220/24/18/5865",
+      "access_date": "2026-10-16",
+      "status": "full_text_preprint_and_publisher_PMC_excerpts",
+      "locator": "Methods 2.1; Results Tables 1–2 in preprint; publisher table differs in numbering"
+    },
+    {
+      "id": "S03",
+      "url": "https://arxiv.org/html/2406.05924v1",
+      "access_date": "2026-10-16",
+      "status": "full_text_html_and_pdf",
+      "locator": "IV-A–C; PDF Tables 1–3 (HTML Table 1 malformed)"
+    },
+    {
+      "id": "S04",
+      "url": "https://www.nature.com/articles/s41467-024-50288-y",
+      "access_date": "2026-10-16",
+      "status": "publisher_full_text_sections_via_indexed_PMC; full_preprint_html",
+      "locator": "Results; Methods system implementation; Data/code availability; PMC11291932"
+    },
+    {
+      "id": "S05",
+      "url": "https://www.mdpi.com/2313-433X/11/3/72",
+      "access_date": "2026-10-16",
+      "status": "publisher_full_text_sections_via_indexed_PMC",
+      "locator": "3.1; Table 1; 4.1 Table 2; 4.5; 5.2; PMC11942835"
+    },
+    {
+      "id": "S07",
+      "url": "https://arxiv.org/html/2510.13326v1",
+      "access_date": "2026-10-16",
+      "status": "full_text_html",
+      "locator": "Sections 3,5–6; Tables 1,2,5"
+    },
+    {
+      "id": "S08",
+      "url": "https://link.springer.com/article/10.1007/s10462-026-11626-2",
+      "access_date": "2026-10-16",
+      "status": "full_text_html",
+      "locator": "Sections2; Registration/protocol; AppendixA; publication history"
+    },
+    {
+      "id": "S09",
+      "url": "https://www.nist.gov/publications/standoff-passive-video-imaging-350-ghz-251-superconducting-detectors",
+      "access_date": "2026-10-16",
+      "status": "primary_abstract_only",
+      "locator": "NIST abstract and author list"
+    },
+    {
+      "id": "S13",
+      "url": "https://arxiv.org/html/2111.00551v1",
+      "access_date": "2026-10-16",
+      "status": "full_text_preprint_html_and_author_repo",
+      "locator": "IV–V; TableIII; author README"
+    },
+    {
+      "id": "S14",
+      "url": "https://labs.dese.iisc.ac.in/neuronics/wp-content/uploads/sites/16/2026/05/Event-Driven_Neuromorphic_Near-Field_Radar_Imaging.pdf",
+      "access_date": "2026-10-16",
+      "status": "full_text_pdf",
+      "locator": "Sections4.1–4.3; Fig5"
+    },
+    {
+      "id": "S18",
+      "url": "https://www.nec.com/en/global/techrep/journal/g21/n01/210121.html",
+      "access_date": "2026-10-16",
+      "status": "full_text_html",
+      "locator": "Sections3–4; authors profiles"
+    },
+    {
+      "id": "S21",
+      "url": "https://www.chenmz.live/files/mmCTD.pdf",
+      "access_date": "2026-10-16",
+      "status": "indexed_author_manuscript_sections; direct_pdf_failed",
+      "locator": "author-hosted PDF indexed introduction/abstract; author publication list"
+    },
+    {
+      "id": "S22",
+      "url": "https://research.aalto.fi/fi/publications/static-millimeter-wave-wide-angle-dual-polarized-meta-detector-fo/",
+      "access_date": "2026-10-16",
+      "status": "primary_abstract_and_indexed_manuscript_sections; direct_pdf_failed",
+      "locator": "Aalto abstract; indexed manuscript page1 and sectionII/page3"
+    }
+  ],
+  "attempts": [
+    {
+      "source": "S01",
+      "url": "https://arxiv.org/abs/2302.14625",
+      "status": "success_metadata"
+    },
+    {
+      "source": "S02",
+      "url": "https://www.mdpi.com/1424-8220/24/18/5865",
+      "status": "failed_429"
+    },
+    {
+      "source": "S02",
+      "url": "https://eprints.gla.ac.uk/334639/1/334639.pdf",
+      "status": "search_index_excerpts_success; direct_open_internal_error"
+    },
+    {
+      "source": "S02",
+      "url": "https://arxiv.org/html/2408.00816v1",
+      "status": "success_full_preprint"
+    },
+    {
+      "source": "S02",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11436021/",
+      "status": "indexed_primary_full_text_sections_success"
+    },
+    {
+      "source": "S02",
+      "url": "https://doi.org/10.5525/gla.researchdata.1681",
+      "status": "failed_not_accessible"
+    },
+    {
+      "source": "S03",
+      "url": "https://arxiv.org/pdf/2406.05924",
+      "status": "success_full_pdf; table_checked_after_HTML_table_parse_failure"
+    },
+    {
+      "source": "S04",
+      "url": "https://www.nature.com/articles/s41467-024-50288-y",
+      "status": "direct_open_failed500_identity_redirect; indexed_primary_sections_success"
+    },
+    {
+      "source": "S04",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11291932/",
+      "status": "indexed_primary_methods_results_availability_success; direct_open_recaptcha"
+    },
+    {
+      "source": "S04",
+      "url": "https://arxiv.org/html/2305.15750v2",
+      "status": "success_full_preprint; different_revision_not_interchanged_with_journal"
+    },
+    {
+      "source": "S04",
+      "url": "https://github.com/bianlab/MMW",
+      "status": "success_author_demo_repository_tree_and_README; not_executed"
+    },
+    {
+      "source": "S04",
+      "url": "https://zenodo.org/doi/10.5281/zenodo.11091264",
+      "status": "failed_not_accessible; paper_link_only"
+    },
+    {
+      "source": "S05",
+      "url": "https://www.mdpi.com/2313-433X/11/3/72",
+      "status": "direct_open_internal_error; indexed_publisher_sections_success"
+    },
+    {
+      "source": "S05",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11942835/",
+      "status": "indexed_primary_dataset_results_limitations_success; direct_open_recaptcha"
+    },
+    {
+      "source": "S05",
+      "url": "https://www.mdpi.com/2313-433X/11/3/72/notes",
+      "status": "success_bibliography_version_notes"
+    },
+    {
+      "source": "S07",
+      "url": "https://arxiv.org/html/2510.13326v1",
+      "status": "success_full_html"
+    },
+    {
+      "source": "S08",
+      "url": "https://doi.org/10.1007/s10462-026-11626-2",
+      "status": "initial_internal_error; direct_Springer_article_success"
+    },
+    {
+      "source": "S13",
+      "url": "https://github.com/Xiangyu-Gao/Raw_2D_MIMO_radar_dataset_for_carry_object_detection",
+      "status": "success_author_README; release_bytes_not_downloaded"
+    },
+    {
+      "source": "S21",
+      "url": "https://www.chenmz.live/files/mmCTD.pdf",
+      "status": "indexed_author_manuscript_sections_success; direct_open_internal_error"
+    },
+    {
+      "source": "S21",
+      "url": "https://www.chenmz.live/",
+      "status": "success_author_publication_metadata"
+    },
+    {
+      "source": "S22",
+      "url": "https://aaltodoc.aalto.fi/server/api/core/bitstreams/32f2911b-1d48-4b26-a986-19567bac9c77/content",
+      "status": "indexed_author_manuscript_pages1_3_success; direct_web_not_accessible; urllib_failed_DNS; no_PDF_download"
+    },
+    {
+      "source": "S22",
+      "url": "https://research.aalto.fi/fi/publications/static-millimeter-wave-wide-angle-dual-polarized-meta-detector-fo/",
+      "status": "success_institutional_metadata_and_abstract"
+    }
+  ],
+  "known_discrepancies": [
+    "S07 introduction22_vs_capture25_subjects",
+    "S03 introduction221ms_vs_abstract_and_table~211ms",
+    "S13 preprint_v1_population_vs_final_version_not_reconciled",
+    "S04 fourteen_consented_vs_ten_dataset_contributors: preserve_both_not_assumed_error"
+  ],
+  "previous_register_handling": "Original source_register.csv and 2026_evidence_review.md left unchanged; audited fields supersede unverified summaries within this deliverable."
+}

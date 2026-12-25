@@ -1,0 +1,1159 @@
+{
+ "status": "ANALYTIC; ASSUMED gains/integration times flagged in physics_configs.py",
+ "q1": [
+  {
+   "system": "A1",
+   "range_m": 0.5,
+   "aperture_m": [
+    0.0075,
+    0.005
+   ],
+   "cross_range_res_m": [
+    0.1667,
+    0.25
+   ],
+   "range_res_m": 0.0375,
+   "skin_cell_snr_diffuse_db": 74.4,
+   "handgun_side_face_specular_snr_db": 118.5,
+   "phone_face_specular_snr_db": 118.0,
+   "single_key_specular_snr_db": 98.9,
+   "resolution_cells_on_handgun": 0.27
+  },
+  {
+   "system": "A1",
+   "range_m": 1,
+   "aperture_m": [
+    0.0075,
+    0.005
+   ],
+   "cross_range_res_m": [
+    0.3333,
+    0.5
+   ],
+   "range_res_m": 0.0375,
+   "skin_cell_snr_diffuse_db": 65.7,
+   "handgun_side_face_specular_snr_db": 106.4,
+   "phone_face_specular_snr_db": 105.9,
+   "single_key_specular_snr_db": 86.8,
+   "resolution_cells_on_handgun": 0.13
+  },
+  {
+   "system": "A1",
+   "range_m": 2,
+   "aperture_m": [
+    0.0075,
+    0.005
+   ],
+   "cross_range_res_m": [
+    0.6667,
+    1.0
+   ],
+   "range_res_m": 0.0375,
+   "skin_cell_snr_diffuse_db": 53.6,
+   "handgun_side_face_specular_snr_db": 94.4,
+   "phone_face_specular_snr_db": 93.9,
+   "single_key_specular_snr_db": 74.8,
+   "resolution_cells_on_handgun": 0.13
+  },
+  {
+   "system": "A1",
+   "range_m": 3,
+   "aperture_m": [
+    0.0075,
+    0.005
+   ],
+   "cross_range_res_m": [
+    1.0,
+    1.5
+   ],
+   "range_res_m": 0.0375,
+   "skin_cell_snr_diffuse_db": 46.6,
+   "handgun_side_face_specular_snr_db": 87.3,
+   "phone_face_specular_snr_db": 86.8,
+   "single_key_specular_snr_db": 67.8,
+   "resolution_cells_on_handgun": 0.13
+  },
+  {
+   "system": "A2",
+   "range_m": 0.5,
+   "aperture_m": [
+    0.0193,
+    0.0048
+   ],
+   "cross_range_res_m": [
+    0.0625,
+    0.25
+   ],
+   "range_res_m": 0.0375,
+   "skin_cell_snr_diffuse_db": 73.6,
+   "handgun_side_face_specular_snr_db": 122.2,
+   "phone_face_specular_snr_db": 121.7,
+   "single_key_specular_snr_db": 102.6,
+   "resolution_cells_on_handgun": 0.73
+  },
+  {
+   "system": "A2",
+   "range_m": 1,
+   "aperture_m": [
+    0.0193,
+    0.0048
+   ],
+   "cross_range_res_m": [
+    0.125,
+    0.5
+   ],
+   "range_res_m": 0.0375,
+   "skin_cell_snr_diffuse_db": 65.3,
+   "handgun_side_face_specular_snr_db": 110.2,
+   "phone_face_specular_snr_db": 109.7,
+   "single_key_specular_snr_db": 90.6,
+   "resolution_cells_on_handgun": 0.3
+  },
+  {
+   "system": "A2",
+   "range_m": 2,
+   "aperture_m": [
+    0.0193,
+    0.0048
+   ],
+   "cross_range_res_m": [
+    0.25,
+    1.0
+   ],
+   "range_res_m": 0.0375,
+   "skin_cell_snr_diffuse_db": 56.3,
+   "handgun_side_face_specular_snr_db": 98.1,
+   "phone_face_specular_snr_db": 97.6,
+   "single_key_specular_snr_db": 78.6,
+   "resolution_cells_on_handgun": 0.15
+  },
+  {
+   "system": "A2",
+   "range_m": 3,
+   "aperture_m": [
+    0.0193,
+    0.0048
+   ],
+   "cross_range_res_m": [
+    0.375,
+    1.5
+   ],
+   "range_res_m": 0.0375,
+   "skin_cell_snr_diffuse_db": 50.1,
+   "handgun_side_face_specular_snr_db": 91.1,
+   "phone_face_specular_snr_db": 90.6,
+   "single_key_specular_snr_db": 71.5,
+   "resolution_cells_on_handgun": 0.13
+  },
+  {
+   "system": "A3",
+   "range_m": 0.5,
+   "aperture_m": [
+    0.1653,
+    0.0135
+   ],
+   "cross_range_res_m": [
+    0.0058,
+    0.0714
+   ],
+   "range_res_m": 0.0375,
+   "skin_cell_snr_diffuse_db": 73.0,
+   "handgun_side_face_specular_snr_db": 139.4,
+   "phone_face_specular_snr_db": 138.9,
+   "single_key_specular_snr_db": 119.8,
+   "resolution_cells_on_handgun": 27.51
+  },
+  {
+   "system": "A3",
+   "range_m": 1,
+   "aperture_m": [
+    0.1653,
+    0.0135
+   ],
+   "cross_range_res_m": [
+    0.0116,
+    0.1429
+   ],
+   "range_res_m": 0.0375,
+   "skin_cell_snr_diffuse_db": 67.0,
+   "handgun_side_face_specular_snr_db": 127.4,
+   "phone_face_specular_snr_db": 126.9,
+   "single_key_specular_snr_db": 107.8,
+   "resolution_cells_on_handgun": 6.88
+  },
+  {
+   "system": "A3",
+   "range_m": 2,
+   "aperture_m": [
+    0.1653,
+    0.0135
+   ],
+   "cross_range_res_m": [
+    0.0233,
+    0.2857
+   ],
+   "range_res_m": 0.0375,
+   "skin_cell_snr_diffuse_db": 61.0,
+   "handgun_side_face_specular_snr_db": 115.3,
+   "phone_face_specular_snr_db": 114.8,
+   "single_key_specular_snr_db": 95.8,
+   "resolution_cells_on_handgun": 1.72
+  },
+  {
+   "system": "A3",
+   "range_m": 3,
+   "aperture_m": [
+    0.1653,
+    0.0135
+   ],
+   "cross_range_res_m": [
+    0.0349,
+    0.4286
+   ],
+   "range_res_m": 0.0375,
+   "skin_cell_snr_diffuse_db": 55.9,
+   "handgun_side_face_specular_snr_db": 108.3,
+   "phone_face_specular_snr_db": 107.8,
+   "single_key_specular_snr_db": 88.7,
+   "resolution_cells_on_handgun": 1.09
+  },
+  {
+   "system": "B1",
+   "range_m": 0.5,
+   "aperture_m": [
+    0.4,
+    0.4
+   ],
+   "cross_range_res_m": [
+    0.0024,
+    0.0024
+   ],
+   "range_res_m": 0.0375,
+   "skin_cell_snr_diffuse_db": 62.3,
+   "handgun_side_face_specular_snr_db": 147.2,
+   "phone_face_specular_snr_db": 146.8,
+   "single_key_specular_snr_db": 127.7,
+   "resolution_cells_on_handgun": 1979.9
+  },
+  {
+   "system": "B1",
+   "range_m": 1,
+   "aperture_m": [
+    0.4,
+    0.4
+   ],
+   "cross_range_res_m": [
+    0.0048,
+    0.0048
+   ],
+   "range_res_m": 0.0375,
+   "skin_cell_snr_diffuse_db": 56.3,
+   "handgun_side_face_specular_snr_db": 135.2,
+   "phone_face_specular_snr_db": 134.7,
+   "single_key_specular_snr_db": 115.6,
+   "resolution_cells_on_handgun": 494.98
+  },
+  {
+   "system": "C1_78G_D0.5",
+   "range_m": 5,
+   "aperture_m": [
+    0.5,
+    0.5
+   ],
+   "cross_range_res_m": [
+    0.0192,
+    0.0192
+   ],
+   "range_res_m": 0.0375,
+   "skin_cell_snr_diffuse_db": 53.4,
+   "handgun_side_face_specular_snr_db": 120.3,
+   "phone_face_specular_snr_db": 119.8,
+   "single_key_specular_snr_db": 100.7,
+   "resolution_cells_on_handgun": 30.94
+  },
+  {
+   "system": "C1_78G_D0.5",
+   "range_m": 10,
+   "aperture_m": [
+    0.5,
+    0.5
+   ],
+   "cross_range_res_m": [
+    0.0384,
+    0.0384
+   ],
+   "range_res_m": 0.0375,
+   "skin_cell_snr_diffuse_db": 47.3,
+   "handgun_side_face_specular_snr_db": 108.2,
+   "phone_face_specular_snr_db": 107.7,
+   "single_key_specular_snr_db": 88.6,
+   "resolution_cells_on_handgun": 7.73
+  },
+  {
+   "system": "C1_78G_D0.5",
+   "range_m": 15,
+   "aperture_m": [
+    0.5,
+    0.5
+   ],
+   "cross_range_res_m": [
+    0.0577,
+    0.0577
+   ],
+   "range_res_m": 0.0375,
+   "skin_cell_snr_diffuse_db": 43.8,
+   "handgun_side_face_specular_snr_db": 101.2,
+   "phone_face_specular_snr_db": 100.7,
+   "single_key_specular_snr_db": 81.6,
+   "resolution_cells_on_handgun": 3.44
+  },
+  {
+   "system": "C1_78G_D1",
+   "range_m": 5,
+   "aperture_m": [
+    1.0,
+    1.0
+   ],
+   "cross_range_res_m": [
+    0.0096,
+    0.0096
+   ],
+   "range_res_m": 0.0375,
+   "skin_cell_snr_diffuse_db": 47.3,
+   "handgun_side_face_specular_snr_db": 120.3,
+   "phone_face_specular_snr_db": 119.8,
+   "single_key_specular_snr_db": 100.7,
+   "resolution_cells_on_handgun": 123.74
+  },
+  {
+   "system": "C1_78G_D1",
+   "range_m": 10,
+   "aperture_m": [
+    1.0,
+    1.0
+   ],
+   "cross_range_res_m": [
+    0.0192,
+    0.0192
+   ],
+   "range_res_m": 0.0375,
+   "skin_cell_snr_diffuse_db": 41.3,
+   "handgun_side_face_specular_snr_db": 108.2,
+   "phone_face_specular_snr_db": 107.7,
+   "single_key_specular_snr_db": 88.6,
+   "resolution_cells_on_handgun": 30.94
+  },
+  {
+   "system": "C1_78G_D1",
+   "range_m": 15,
+   "aperture_m": [
+    1.0,
+    1.0
+   ],
+   "cross_range_res_m": [
+    0.0288,
+    0.0288
+   ],
+   "range_res_m": 0.0375,
+   "skin_cell_snr_diffuse_db": 37.8,
+   "handgun_side_face_specular_snr_db": 101.2,
+   "phone_face_specular_snr_db": 100.7,
+   "single_key_specular_snr_db": 81.6,
+   "resolution_cells_on_handgun": 13.75
+  },
+  {
+   "system": "C1_78G_D2",
+   "range_m": 5,
+   "aperture_m": [
+    2.0,
+    2.0
+   ],
+   "cross_range_res_m": [
+    0.0048,
+    0.0048
+   ],
+   "range_res_m": 0.0375,
+   "skin_cell_snr_diffuse_db": 41.3,
+   "handgun_side_face_specular_snr_db": 120.3,
+   "phone_face_specular_snr_db": 119.8,
+   "single_key_specular_snr_db": 100.7,
+   "resolution_cells_on_handgun": 494.98
+  },
+  {
+   "system": "C1_78G_D2",
+   "range_m": 10,
+   "aperture_m": [
+    2.0,
+    2.0
+   ],
+   "cross_range_res_m": [
+    0.0096,
+    0.0096
+   ],
+   "range_res_m": 0.0375,
+   "skin_cell_snr_diffuse_db": 35.3,
+   "handgun_side_face_specular_snr_db": 108.2,
+   "phone_face_specular_snr_db": 107.7,
+   "single_key_specular_snr_db": 88.6,
+   "resolution_cells_on_handgun": 123.74
+  },
+  {
+   "system": "C1_78G_D2",
+   "range_m": 15,
+   "aperture_m": [
+    2.0,
+    2.0
+   ],
+   "cross_range_res_m": [
+    0.0144,
+    0.0144
+   ],
+   "range_res_m": 0.0375,
+   "skin_cell_snr_diffuse_db": 31.8,
+   "handgun_side_face_specular_snr_db": 101.2,
+   "phone_face_specular_snr_db": 100.7,
+   "single_key_specular_snr_db": 81.6,
+   "resolution_cells_on_handgun": 55.0
+  },
+  {
+   "system": "C1_140G_D0.5",
+   "range_m": 5,
+   "aperture_m": [
+    0.5,
+    0.5
+   ],
+   "cross_range_res_m": [
+    0.0107,
+    0.0107
+   ],
+   "range_res_m": 0.0375,
+   "skin_cell_snr_diffuse_db": 43.2,
+   "handgun_side_face_specular_snr_db": 120.3,
+   "phone_face_specular_snr_db": 119.8,
+   "single_key_specular_snr_db": 100.7,
+   "resolution_cells_on_handgun": 99.66
+  },
+  {
+   "system": "C1_140G_D0.5",
+   "range_m": 10,
+   "aperture_m": [
+    0.5,
+    0.5
+   ],
+   "cross_range_res_m": [
+    0.0214,
+    0.0214
+   ],
+   "range_res_m": 0.0375,
+   "skin_cell_snr_diffuse_db": 37.2,
+   "handgun_side_face_specular_snr_db": 108.2,
+   "phone_face_specular_snr_db": 107.7,
+   "single_key_specular_snr_db": 88.6,
+   "resolution_cells_on_handgun": 24.92
+  },
+  {
+   "system": "C1_140G_D0.5",
+   "range_m": 15,
+   "aperture_m": [
+    0.5,
+    0.5
+   ],
+   "cross_range_res_m": [
+    0.0321,
+    0.0321
+   ],
+   "range_res_m": 0.0375,
+   "skin_cell_snr_diffuse_db": 33.7,
+   "handgun_side_face_specular_snr_db": 101.2,
+   "phone_face_specular_snr_db": 100.7,
+   "single_key_specular_snr_db": 81.6,
+   "resolution_cells_on_handgun": 11.07
+  },
+  {
+   "system": "C1_140G_D1",
+   "range_m": 5,
+   "aperture_m": [
+    1.0,
+    1.0
+   ],
+   "cross_range_res_m": [
+    0.0054,
+    0.0054
+   ],
+   "range_res_m": 0.0375,
+   "skin_cell_snr_diffuse_db": 37.2,
+   "handgun_side_face_specular_snr_db": 120.3,
+   "phone_face_specular_snr_db": 119.8,
+   "single_key_specular_snr_db": 100.7,
+   "resolution_cells_on_handgun": 398.65
+  },
+  {
+   "system": "C1_140G_D1",
+   "range_m": 10,
+   "aperture_m": [
+    1.0,
+    1.0
+   ],
+   "cross_range_res_m": [
+    0.0107,
+    0.0107
+   ],
+   "range_res_m": 0.0375,
+   "skin_cell_snr_diffuse_db": 31.2,
+   "handgun_side_face_specular_snr_db": 108.2,
+   "phone_face_specular_snr_db": 107.7,
+   "single_key_specular_snr_db": 88.6,
+   "resolution_cells_on_handgun": 99.66
+  },
+  {
+   "system": "C1_140G_D1",
+   "range_m": 15,
+   "aperture_m": [
+    1.0,
+    1.0
+   ],
+   "cross_range_res_m": [
+    0.0161,
+    0.0161
+   ],
+   "range_res_m": 0.0375,
+   "skin_cell_snr_diffuse_db": 27.6,
+   "handgun_side_face_specular_snr_db": 101.2,
+   "phone_face_specular_snr_db": 100.7,
+   "single_key_specular_snr_db": 81.6,
+   "resolution_cells_on_handgun": 44.29
+  },
+  {
+   "system": "C1_140G_D2",
+   "range_m": 5,
+   "aperture_m": [
+    2.0,
+    2.0
+   ],
+   "cross_range_res_m": [
+    0.0027,
+    0.0027
+   ],
+   "range_res_m": 0.0375,
+   "skin_cell_snr_diffuse_db": 31.2,
+   "handgun_side_face_specular_snr_db": 120.3,
+   "phone_face_specular_snr_db": 119.8,
+   "single_key_specular_snr_db": 100.7,
+   "resolution_cells_on_handgun": 1594.6
+  },
+  {
+   "system": "C1_140G_D2",
+   "range_m": 10,
+   "aperture_m": [
+    2.0,
+    2.0
+   ],
+   "cross_range_res_m": [
+    0.0054,
+    0.0054
+   ],
+   "range_res_m": 0.0375,
+   "skin_cell_snr_diffuse_db": 25.1,
+   "handgun_side_face_specular_snr_db": 108.2,
+   "phone_face_specular_snr_db": 107.7,
+   "single_key_specular_snr_db": 88.6,
+   "resolution_cells_on_handgun": 398.65
+  },
+  {
+   "system": "C1_140G_D2",
+   "range_m": 15,
+   "aperture_m": [
+    2.0,
+    2.0
+   ],
+   "cross_range_res_m": [
+    0.008,
+    0.008
+   ],
+   "range_res_m": 0.0375,
+   "skin_cell_snr_diffuse_db": 21.6,
+   "handgun_side_face_specular_snr_db": 101.2,
+   "phone_face_specular_snr_db": 100.7,
+   "single_key_specular_snr_db": 81.6,
+   "resolution_cells_on_handgun": 177.18
+  }
+ ],
+ "q2": [
+  {
+   "system": "A1",
+   "range_m": 0.5,
+   "tilt_sd_deg": 5.0,
+   "phone_specular_visible_fraction": 0.047
+  },
+  {
+   "system": "A1",
+   "range_m": 0.5,
+   "tilt_sd_deg": 10.0,
+   "phone_specular_visible_fraction": 0.012
+  },
+  {
+   "system": "A1",
+   "range_m": 0.5,
+   "tilt_sd_deg": 20.0,
+   "phone_specular_visible_fraction": 0.003
+  },
+  {
+   "system": "A1",
+   "range_m": 1,
+   "tilt_sd_deg": 5.0,
+   "phone_specular_visible_fraction": 0.033
+  },
+  {
+   "system": "A1",
+   "range_m": 1,
+   "tilt_sd_deg": 10.0,
+   "phone_specular_visible_fraction": 0.009
+  },
+  {
+   "system": "A1",
+   "range_m": 1,
+   "tilt_sd_deg": 20.0,
+   "phone_specular_visible_fraction": 0.002
+  },
+  {
+   "system": "A1",
+   "range_m": 2,
+   "tilt_sd_deg": 5.0,
+   "phone_specular_visible_fraction": 0.028
+  },
+  {
+   "system": "A1",
+   "range_m": 2,
+   "tilt_sd_deg": 10.0,
+   "phone_specular_visible_fraction": 0.007
+  },
+  {
+   "system": "A1",
+   "range_m": 2,
+   "tilt_sd_deg": 20.0,
+   "phone_specular_visible_fraction": 0.002
+  },
+  {
+   "system": "A1",
+   "range_m": 3,
+   "tilt_sd_deg": 5.0,
+   "phone_specular_visible_fraction": 0.026
+  },
+  {
+   "system": "A1",
+   "range_m": 3,
+   "tilt_sd_deg": 10.0,
+   "phone_specular_visible_fraction": 0.007
+  },
+  {
+   "system": "A1",
+   "range_m": 3,
+   "tilt_sd_deg": 20.0,
+   "phone_specular_visible_fraction": 0.002
+  },
+  {
+   "system": "A2",
+   "range_m": 0.5,
+   "tilt_sd_deg": 5.0,
+   "phone_specular_visible_fraction": 0.099
+  },
+  {
+   "system": "A2",
+   "range_m": 0.5,
+   "tilt_sd_deg": 10.0,
+   "phone_specular_visible_fraction": 0.026
+  },
+  {
+   "system": "A2",
+   "range_m": 0.5,
+   "tilt_sd_deg": 20.0,
+   "phone_specular_visible_fraction": 0.006
+  },
+  {
+   "system": "A2",
+   "range_m": 1,
+   "tilt_sd_deg": 5.0,
+   "phone_specular_visible_fraction": 0.054
+  },
+  {
+   "system": "A2",
+   "range_m": 1,
+   "tilt_sd_deg": 10.0,
+   "phone_specular_visible_fraction": 0.014
+  },
+  {
+   "system": "A2",
+   "range_m": 1,
+   "tilt_sd_deg": 20.0,
+   "phone_specular_visible_fraction": 0.004
+  },
+  {
+   "system": "A2",
+   "range_m": 2,
+   "tilt_sd_deg": 5.0,
+   "phone_specular_visible_fraction": 0.035
+  },
+  {
+   "system": "A2",
+   "range_m": 2,
+   "tilt_sd_deg": 10.0,
+   "phone_specular_visible_fraction": 0.009
+  },
+  {
+   "system": "A2",
+   "range_m": 2,
+   "tilt_sd_deg": 20.0,
+   "phone_specular_visible_fraction": 0.002
+  },
+  {
+   "system": "A2",
+   "range_m": 3,
+   "tilt_sd_deg": 5.0,
+   "phone_specular_visible_fraction": 0.03
+  },
+  {
+   "system": "A2",
+   "range_m": 3,
+   "tilt_sd_deg": 10.0,
+   "phone_specular_visible_fraction": 0.008
+  },
+  {
+   "system": "A2",
+   "range_m": 3,
+   "tilt_sd_deg": 20.0,
+   "phone_specular_visible_fraction": 0.002
+  },
+  {
+   "system": "A3",
+   "range_m": 0.5,
+   "tilt_sd_deg": 5.0,
+   "phone_specular_visible_fraction": 0.915
+  },
+  {
+   "system": "A3",
+   "range_m": 0.5,
+   "tilt_sd_deg": 10.0,
+   "phone_specular_visible_fraction": 0.473
+  },
+  {
+   "system": "A3",
+   "range_m": 0.5,
+   "tilt_sd_deg": 20.0,
+   "phone_specular_visible_fraction": 0.149
+  },
+  {
+   "system": "A3",
+   "range_m": 1,
+   "tilt_sd_deg": 5.0,
+   "phone_specular_visible_fraction": 0.524
+  },
+  {
+   "system": "A3",
+   "range_m": 1,
+   "tilt_sd_deg": 10.0,
+   "phone_specular_visible_fraction": 0.171
+  },
+  {
+   "system": "A3",
+   "range_m": 1,
+   "tilt_sd_deg": 20.0,
+   "phone_specular_visible_fraction": 0.046
+  },
+  {
+   "system": "A3",
+   "range_m": 2,
+   "tilt_sd_deg": 5.0,
+   "phone_specular_visible_fraction": 0.215
+  },
+  {
+   "system": "A3",
+   "range_m": 2,
+   "tilt_sd_deg": 10.0,
+   "phone_specular_visible_fraction": 0.059
+  },
+  {
+   "system": "A3",
+   "range_m": 2,
+   "tilt_sd_deg": 20.0,
+   "phone_specular_visible_fraction": 0.015
+  },
+  {
+   "system": "A3",
+   "range_m": 3,
+   "tilt_sd_deg": 5.0,
+   "phone_specular_visible_fraction": 0.126
+  },
+  {
+   "system": "A3",
+   "range_m": 3,
+   "tilt_sd_deg": 10.0,
+   "phone_specular_visible_fraction": 0.033
+  },
+  {
+   "system": "A3",
+   "range_m": 3,
+   "tilt_sd_deg": 20.0,
+   "phone_specular_visible_fraction": 0.008
+  },
+  {
+   "system": "B1",
+   "range_m": 0.5,
+   "tilt_sd_deg": 5.0,
+   "phone_specular_visible_fraction": 1.0
+  },
+  {
+   "system": "B1",
+   "range_m": 0.5,
+   "tilt_sd_deg": 10.0,
+   "phone_specular_visible_fraction": 0.952
+  },
+  {
+   "system": "B1",
+   "range_m": 0.5,
+   "tilt_sd_deg": 20.0,
+   "phone_specular_visible_fraction": 0.548
+  },
+  {
+   "system": "B1",
+   "range_m": 1,
+   "tilt_sd_deg": 5.0,
+   "phone_specular_visible_fraction": 0.968
+  },
+  {
+   "system": "B1",
+   "range_m": 1,
+   "tilt_sd_deg": 10.0,
+   "phone_specular_visible_fraction": 0.595
+  },
+  {
+   "system": "B1",
+   "range_m": 1,
+   "tilt_sd_deg": 20.0,
+   "phone_specular_visible_fraction": 0.204
+  },
+  {
+   "system": "C1_78G_D0.5",
+   "range_m": 5,
+   "tilt_sd_deg": 5.0,
+   "phone_specular_visible_fraction": 0.278
+  },
+  {
+   "system": "C1_78G_D0.5",
+   "range_m": 5,
+   "tilt_sd_deg": 10.0,
+   "phone_specular_visible_fraction": 0.078
+  },
+  {
+   "system": "C1_78G_D0.5",
+   "range_m": 5,
+   "tilt_sd_deg": 20.0,
+   "phone_specular_visible_fraction": 0.02
+  },
+  {
+   "system": "C1_78G_D0.5",
+   "range_m": 10,
+   "tilt_sd_deg": 5.0,
+   "phone_specular_visible_fraction": 0.112
+  },
+  {
+   "system": "C1_78G_D0.5",
+   "range_m": 10,
+   "tilt_sd_deg": 10.0,
+   "phone_specular_visible_fraction": 0.029
+  },
+  {
+   "system": "C1_78G_D0.5",
+   "range_m": 10,
+   "tilt_sd_deg": 20.0,
+   "phone_specular_visible_fraction": 0.007
+  },
+  {
+   "system": "C1_78G_D0.5",
+   "range_m": 15,
+   "tilt_sd_deg": 5.0,
+   "phone_specular_visible_fraction": 0.069
+  },
+  {
+   "system": "C1_78G_D0.5",
+   "range_m": 15,
+   "tilt_sd_deg": 10.0,
+   "phone_specular_visible_fraction": 0.018
+  },
+  {
+   "system": "C1_78G_D0.5",
+   "range_m": 15,
+   "tilt_sd_deg": 20.0,
+   "phone_specular_visible_fraction": 0.005
+  },
+  {
+   "system": "C1_78G_D1",
+   "range_m": 5,
+   "tilt_sd_deg": 5.0,
+   "phone_specular_visible_fraction": 0.643
+  },
+  {
+   "system": "C1_78G_D1",
+   "range_m": 5,
+   "tilt_sd_deg": 10.0,
+   "phone_specular_visible_fraction": 0.23
+  },
+  {
+   "system": "C1_78G_D1",
+   "range_m": 5,
+   "tilt_sd_deg": 20.0,
+   "phone_specular_visible_fraction": 0.063
+  },
+  {
+   "system": "C1_78G_D1",
+   "range_m": 10,
+   "tilt_sd_deg": 5.0,
+   "phone_specular_visible_fraction": 0.278
+  },
+  {
+   "system": "C1_78G_D1",
+   "range_m": 10,
+   "tilt_sd_deg": 10.0,
+   "phone_specular_visible_fraction": 0.078
+  },
+  {
+   "system": "C1_78G_D1",
+   "range_m": 10,
+   "tilt_sd_deg": 20.0,
+   "phone_specular_visible_fraction": 0.02
+  },
+  {
+   "system": "C1_78G_D1",
+   "range_m": 15,
+   "tilt_sd_deg": 5.0,
+   "phone_specular_visible_fraction": 0.162
+  },
+  {
+   "system": "C1_78G_D1",
+   "range_m": 15,
+   "tilt_sd_deg": 10.0,
+   "phone_specular_visible_fraction": 0.043
+  },
+  {
+   "system": "C1_78G_D1",
+   "range_m": 15,
+   "tilt_sd_deg": 20.0,
+   "phone_specular_visible_fraction": 0.011
+  },
+  {
+   "system": "C1_78G_D2",
+   "range_m": 5,
+   "tilt_sd_deg": 5.0,
+   "phone_specular_visible_fraction": 0.968
+  },
+  {
+   "system": "C1_78G_D2",
+   "range_m": 5,
+   "tilt_sd_deg": 10.0,
+   "phone_specular_visible_fraction": 0.595
+  },
+  {
+   "system": "C1_78G_D2",
+   "range_m": 5,
+   "tilt_sd_deg": 20.0,
+   "phone_specular_visible_fraction": 0.204
+  },
+  {
+   "system": "C1_78G_D2",
+   "range_m": 10,
+   "tilt_sd_deg": 5.0,
+   "phone_specular_visible_fraction": 0.643
+  },
+  {
+   "system": "C1_78G_D2",
+   "range_m": 10,
+   "tilt_sd_deg": 10.0,
+   "phone_specular_visible_fraction": 0.23
+  },
+  {
+   "system": "C1_78G_D2",
+   "range_m": 10,
+   "tilt_sd_deg": 20.0,
+   "phone_specular_visible_fraction": 0.063
+  },
+  {
+   "system": "C1_78G_D2",
+   "range_m": 15,
+   "tilt_sd_deg": 5.0,
+   "phone_specular_visible_fraction": 0.405
+  },
+  {
+   "system": "C1_78G_D2",
+   "range_m": 15,
+   "tilt_sd_deg": 10.0,
+   "phone_specular_visible_fraction": 0.122
+  },
+  {
+   "system": "C1_78G_D2",
+   "range_m": 15,
+   "tilt_sd_deg": 20.0,
+   "phone_specular_visible_fraction": 0.032
+  },
+  {
+   "system": "C1_140G_D0.5",
+   "range_m": 5,
+   "tilt_sd_deg": 5.0,
+   "phone_specular_visible_fraction": 0.236
+  },
+  {
+   "system": "C1_140G_D0.5",
+   "range_m": 5,
+   "tilt_sd_deg": 10.0,
+   "phone_specular_visible_fraction": 0.065
+  },
+  {
+   "system": "C1_140G_D0.5",
+   "range_m": 5,
+   "tilt_sd_deg": 20.0,
+   "phone_specular_visible_fraction": 0.017
+  },
+  {
+   "system": "C1_140G_D0.5",
+   "range_m": 10,
+   "tilt_sd_deg": 5.0,
+   "phone_specular_visible_fraction": 0.082
+  },
+  {
+   "system": "C1_140G_D0.5",
+   "range_m": 10,
+   "tilt_sd_deg": 10.0,
+   "phone_specular_visible_fraction": 0.021
+  },
+  {
+   "system": "C1_140G_D0.5",
+   "range_m": 10,
+   "tilt_sd_deg": 20.0,
+   "phone_specular_visible_fraction": 0.005
+  },
+  {
+   "system": "C1_140G_D0.5",
+   "range_m": 15,
+   "tilt_sd_deg": 5.0,
+   "phone_specular_visible_fraction": 0.046
+  },
+  {
+   "system": "C1_140G_D0.5",
+   "range_m": 15,
+   "tilt_sd_deg": 10.0,
+   "phone_specular_visible_fraction": 0.012
+  },
+  {
+   "system": "C1_140G_D0.5",
+   "range_m": 15,
+   "tilt_sd_deg": 20.0,
+   "phone_specular_visible_fraction": 0.003
+  },
+  {
+   "system": "C1_140G_D1",
+   "range_m": 5,
+   "tilt_sd_deg": 5.0,
+   "phone_specular_visible_fraction": 0.606
+  },
+  {
+   "system": "C1_140G_D1",
+   "range_m": 5,
+   "tilt_sd_deg": 10.0,
+   "phone_specular_visible_fraction": 0.21
+  },
+  {
+   "system": "C1_140G_D1",
+   "range_m": 5,
+   "tilt_sd_deg": 20.0,
+   "phone_specular_visible_fraction": 0.057
+  },
+  {
+   "system": "C1_140G_D1",
+   "range_m": 10,
+   "tilt_sd_deg": 5.0,
+   "phone_specular_visible_fraction": 0.236
+  },
+  {
+   "system": "C1_140G_D1",
+   "range_m": 10,
+   "tilt_sd_deg": 10.0,
+   "phone_specular_visible_fraction": 0.065
+  },
+  {
+   "system": "C1_140G_D1",
+   "range_m": 10,
+   "tilt_sd_deg": 20.0,
+   "phone_specular_visible_fraction": 0.017
+  },
+  {
+   "system": "C1_140G_D1",
+   "range_m": 15,
+   "tilt_sd_deg": 5.0,
+   "phone_specular_visible_fraction": 0.127
+  },
+  {
+   "system": "C1_140G_D1",
+   "range_m": 15,
+   "tilt_sd_deg": 10.0,
+   "phone_specular_visible_fraction": 0.033
+  },
+  {
+   "system": "C1_140G_D1",
+   "range_m": 15,
+   "tilt_sd_deg": 20.0,
+   "phone_specular_visible_fraction": 0.008
+  },
+  {
+   "system": "C1_140G_D2",
+   "range_m": 5,
+   "tilt_sd_deg": 5.0,
+   "phone_specular_visible_fraction": 0.962
+  },
+  {
+   "system": "C1_140G_D2",
+   "range_m": 5,
+   "tilt_sd_deg": 10.0,
+   "phone_specular_visible_fraction": 0.575
+  },
+  {
+   "system": "C1_140G_D2",
+   "range_m": 5,
+   "tilt_sd_deg": 20.0,
+   "phone_specular_visible_fraction": 0.194
+  },
+  {
+   "system": "C1_140G_D2",
+   "range_m": 10,
+   "tilt_sd_deg": 5.0,
+   "phone_specular_visible_fraction": 0.606
+  },
+  {
+   "system": "C1_140G_D2",
+   "range_m": 10,
+   "tilt_sd_deg": 10.0,
+   "phone_specular_visible_fraction": 0.21
+  },
+  {
+   "system": "C1_140G_D2",
+   "range_m": 10,
+   "tilt_sd_deg": 20.0,
+   "phone_specular_visible_fraction": 0.057
+  },
+  {
+   "system": "C1_140G_D2",
+   "range_m": 15,
+   "tilt_sd_deg": 5.0,
+   "phone_specular_visible_fraction": 0.361
+  },
+  {
+   "system": "C1_140G_D2",
+   "range_m": 15,
+   "tilt_sd_deg": 10.0,
+   "phone_specular_visible_fraction": 0.107
+  },
+  {
+   "system": "C1_140G_D2",
+   "range_m": 15,
+   "tilt_sd_deg": 20.0,
+   "phone_specular_visible_fraction": 0.027
+  }
+ ]
+}

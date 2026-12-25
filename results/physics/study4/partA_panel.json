@@ -1,0 +1,15 @@
+{
+ "panel": "B1-ap0.8",
+ "max_benign_false_alarm_T1": {
+  "B1-look3": 0.33,
+  "B1-ap0.6": 0.38,
+  "B1-ap0.8": 0.23
+ },
+ "decision_learner": {
+  "B1-look3": "image_L2",
+  "B1-ap0.6": "image_L2",
+  "B1-ap0.8": "image_L2"
+ },
+ "rule": "lowest max benign FA (T1, image_bound); ties: look3, 0.6, 0.8",
+ "source": "results/physics/study3"
+}

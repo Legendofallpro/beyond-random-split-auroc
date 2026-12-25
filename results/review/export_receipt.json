@@ -1,0 +1,7 @@
+{
+ "device": "mps",
+ "threshold": 0.06815636157989502,
+ "checkpoint_sha256": "bd20adf2ff5ad261b75a481e1e53813f8f975a21ecdfc53db78c60e8a20c62e9",
+ "split_sha256": "a85e153cbaba1b72fde0ef2b637d15f9aedb6f9d2e7ed635e4fffac9ecb6b71c",
+ "predictions_sha256": "0af1a3a739f3afdc42f90f057f943bda0f2f60d862b297ffbecd22ebb9bdf1d2"
+}

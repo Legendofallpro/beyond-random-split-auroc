@@ -1,0 +1,754 @@
+{
+ "config": "94G_D0.5_outdoor",
+ "netd_k": 1.0,
+ "band": "94G",
+ "f_hz": 94000000000.0,
+ "aperture_m": 0.5,
+ "scene": "outdoor",
+ "single_look": {
+  "25": {
+   "T1": {
+    "val_auroc": 0.8841203703703704,
+    "auroc": 0.9078166666666667,
+    "ci95": [
+     0.8837971533780922,
+     0.9317629830194244
+    ],
+    "leakage_masked_auroc": 0.5660583333333333,
+    "val_threshold": -1.099696987509887,
+    "test_sensitivity_at_val_threshold": 0.92,
+    "false_alarm_by_class": {
+     "crutch": 0.49,
+     "laptop": 0.59,
+     "none": 0.18,
+     "tripod": 0.41,
+     "umbrella": 0.38,
+     "water_bottle": 0.37
+    },
+    "mean_benign_false_alarm": 0.4033333333333333,
+    "max_benign_false_alarm": 0.59,
+    "detectable": false,
+    "band": "physically_promising",
+    "by_mode": {
+     "front_vertical": {
+      "n": 272,
+      "auroc": 0.9545126874279123,
+      "sensitivity": 0.9705882352941176,
+      "false_alarm_by_class": {
+       "crutch": 0.4117647058823529,
+       "laptop": 0.5588235294117647,
+       "none": 0.14705882352941177,
+       "tripod": 0.35294117647058826,
+       "umbrella": 0.4117647058823529,
+       "water_bottle": 0.3235294117647059
+      }
+     },
+     "front_diagonal": {
+      "n": 264,
+      "auroc": 0.9514080195898378,
+      "sensitivity": 0.9545454545454546,
+      "false_alarm_by_class": {
+       "crutch": 0.42424242424242425,
+       "laptop": 0.6363636363636364,
+       "none": 0.21212121212121213,
+       "tripod": 0.45454545454545453,
+       "umbrella": 0.42424242424242425,
+       "water_bottle": 0.45454545454545453
+      }
+     },
+     "side_leg": {
+      "n": 264,
+      "auroc": 0.8171104989286807,
+      "sensitivity": 0.8333333333333334,
+      "false_alarm_by_class": {
+       "crutch": 0.6363636363636364,
+       "laptop": 0.5757575757575758,
+       "none": 0.18181818181818182,
+       "tripod": 0.42424242424242425,
+       "umbrella": 0.30303030303030304,
+       "water_bottle": 0.3333333333333333
+      }
+     }
+    },
+    "pairwise_auroc_rifle_vs": {
+     "umbrella": 0.8988,
+     "crutch": 0.8217,
+     "tripod": 0.8699
+    },
+    "learner": "image_L1",
+    "val_auroc_L1": 0.8841203703703704,
+    "val_auroc_L2": 0.7902777777777777
+   },
+   "T0": {
+    "val_auroc": 0.7995238095238095,
+    "auroc": 0.8275285714285714,
+    "ci95": [
+     0.7938868838232735,
+     0.8559836246824009
+    ],
+    "leakage_masked_auroc": 0.5199714285714285,
+    "val_threshold": -0.7799312538241016,
+    "test_sensitivity_at_val_threshold": 0.8814285714285715,
+    "false_alarm_by_class": {
+     "none": 0.55
+    },
+    "mean_benign_false_alarm": 0.55,
+    "max_benign_false_alarm": 0.55,
+    "detectable": false,
+    "band": "uncertain",
+    "by_mode": {
+     "front_vertical": {
+      "n": 272,
+      "auroc": 0.7710084033613446,
+      "sensitivity": 0.8571428571428571,
+      "false_alarm_by_class": {
+       "none": 0.5588235294117647
+      }
+     },
+     "front_diagonal": {
+      "n": 264,
+      "auroc": 0.8962350780532599,
+      "sensitivity": 0.9264069264069265,
+      "false_alarm_by_class": {
+       "none": 0.5151515151515151
+      }
+     },
+     "side_leg": {
+      "n": 264,
+      "auroc": 0.8134592680047226,
+      "sensitivity": 0.8614718614718615,
+      "false_alarm_by_class": {
+       "none": 0.5757575757575758
+      }
+     }
+    },
+    "learner": "image_L1",
+    "val_auroc_L1": 0.7995238095238095,
+    "val_auroc_L2": 0.7367460317460317
+   }
+  },
+  "15": {
+   "T1": {
+    "val_auroc": 0.973587962962963,
+    "auroc": 0.9505583333333333,
+    "ci95": [
+     0.9345224304519283,
+     0.9664876899924547
+    ],
+    "leakage_masked_auroc": 0.4353916666666667,
+    "val_threshold": 0.005700763407882446,
+    "test_sensitivity_at_val_threshold": 0.83,
+    "false_alarm_by_class": {
+     "crutch": 0.1,
+     "laptop": 0.2,
+     "none": 0.0,
+     "tripod": 0.05,
+     "umbrella": 0.05,
+     "water_bottle": 0.05
+    },
+    "mean_benign_false_alarm": 0.075,
+    "max_benign_false_alarm": 0.2,
+    "detectable": false,
+    "band": "physically_promising",
+    "by_mode": {
+     "front_vertical": {
+      "n": 272,
+      "auroc": 0.9960351787773933,
+      "sensitivity": 0.9852941176470589,
+      "false_alarm_by_class": {
+       "crutch": 0.08823529411764706,
+       "laptop": 0.058823529411764705,
+       "none": 0.0,
+       "tripod": 0.058823529411764705,
+       "umbrella": 0.029411764705882353,
+       "water_bottle": 0.029411764705882353
+      }
+     },
+     "front_diagonal": {
+      "n": 264,
+      "auroc": 0.9817110498928681,
+      "sensitivity": 0.9393939393939394,
+      "false_alarm_by_class": {
+       "crutch": 0.06060606060606061,
+       "laptop": 0.36363636363636365,
+       "none": 0.0,
+       "tripod": 0.030303030303030304,
+       "umbrella": 0.06060606060606061,
+       "water_bottle": 0.06060606060606061
+      }
+     },
+     "side_leg": {
+      "n": 264,
+      "auroc": 0.8620293847566575,
+      "sensitivity": 0.5606060606060606,
+      "false_alarm_by_class": {
+       "crutch": 0.15151515151515152,
+       "laptop": 0.18181818181818182,
+       "none": 0.0,
+       "tripod": 0.06060606060606061,
+       "umbrella": 0.06060606060606061,
+       "water_bottle": 0.06060606060606061
+      }
+     }
+    },
+    "pairwise_auroc_rifle_vs": {
+     "umbrella": 0.9456,
+     "crutch": 0.9115,
+     "tripod": 0.9342
+    },
+    "learner": "image_L1",
+    "val_auroc_L1": 0.973587962962963,
+    "val_auroc_L2": 0.850925925925926
+   },
+   "T0": {
+    "val_auroc": 0.8631349206349206,
+    "auroc": 0.8719285714285714,
+    "ci95": [
+     0.8431073732221306,
+     0.8981516021164223
+    ],
+    "leakage_masked_auroc": 0.8081285714285714,
+    "val_threshold": -0.9927198787025473,
+    "test_sensitivity_at_val_threshold": 0.9114285714285715,
+    "false_alarm_by_class": {
+     "none": 0.58
+    },
+    "mean_benign_false_alarm": 0.58,
+    "max_benign_false_alarm": 0.58,
+    "detectable": false,
+    "band": "FLAGGED_LEAKAGE",
+    "by_mode": {
+     "front_vertical": {
+      "n": 272,
+      "auroc": 0.8189569945625309,
+      "sensitivity": 0.865546218487395,
+      "false_alarm_by_class": {
+       "none": 0.5588235294117647
+      }
+     },
+     "front_diagonal": {
+      "n": 264,
+      "auroc": 0.9602518693427784,
+      "sensitivity": 0.974025974025974,
+      "false_alarm_by_class": {
+       "none": 0.6666666666666666
+      }
+     },
+     "side_leg": {
+      "n": 264,
+      "auroc": 0.8559622195985832,
+      "sensitivity": 0.8961038961038961,
+      "false_alarm_by_class": {
+       "none": 0.5151515151515151
+      }
+     }
+    },
+    "learner": "image_L1",
+    "val_auroc_L1": 0.8631349206349206,
+    "val_auroc_L2": 0.7458730158730159
+   }
+  },
+  "8": {
+   "T1": {
+    "val_auroc": 0.9787268518518518,
+    "auroc": 0.966125,
+    "ci95": [
+     0.9536117731087708,
+     0.9780951980769882
+    ],
+    "leakage_masked_auroc": 0.5526083333333334,
+    "val_threshold": -0.1361224614655786,
+    "test_sensitivity_at_val_threshold": 0.855,
+    "false_alarm_by_class": {
+     "crutch": 0.15,
+     "laptop": 0.15,
+     "none": 0.0,
+     "tripod": 0.09,
+     "umbrella": 0.03,
+     "water_bottle": 0.05
+    },
+    "mean_benign_false_alarm": 0.07833333333333334,
+    "max_benign_false_alarm": 0.15,
+    "detectable": true,
+    "band": "physically_promising",
+    "by_mode": {
+     "front_vertical": {
+      "n": 272,
+      "auroc": 0.9932237600922722,
+      "sensitivity": 0.9264705882352942,
+      "false_alarm_by_class": {
+       "crutch": 0.058823529411764705,
+       "laptop": 0.029411764705882353,
+       "none": 0.0,
+       "tripod": 0.0,
+       "umbrella": 0.0,
+       "water_bottle": 0.058823529411764705
+      }
+     },
+     "front_diagonal": {
+      "n": 264,
+      "auroc": 0.9816345270890725,
+      "sensitivity": 0.9242424242424242,
+      "false_alarm_by_class": {
+       "crutch": 0.18181818181818182,
+       "laptop": 0.15151515151515152,
+       "none": 0.0,
+       "tripod": 0.06060606060606061,
+       "umbrella": 0.030303030303030304,
+       "water_bottle": 0.06060606060606061
+      }
+     },
+     "side_leg": {
+      "n": 264,
+      "auroc": 0.8959289868380778,
+      "sensitivity": 0.7121212121212122,
+      "false_alarm_by_class": {
+       "crutch": 0.21212121212121213,
+       "laptop": 0.2727272727272727,
+       "none": 0.0,
+       "tripod": 0.21212121212121213,
+       "umbrella": 0.06060606060606061,
+       "water_bottle": 0.030303030303030304
+      }
+     }
+    },
+    "pairwise_auroc_rifle_vs": {
+     "umbrella": 0.9612,
+     "crutch": 0.9089,
+     "tripod": 0.9337
+    },
+    "learner": "image_L1",
+    "val_auroc_L1": 0.9787268518518518,
+    "val_auroc_L2": 0.8162731481481481
+   },
+   "T0": {
+    "val_auroc": 0.9135714285714286,
+    "auroc": 0.9077571428571428,
+    "ci95": [
+     0.88519056318445,
+     0.9280017952665515
+    ],
+    "leakage_masked_auroc": 0.8704285714285714,
+    "val_threshold": -0.9171747778803356,
+    "test_sensitivity_at_val_threshold": 0.9057142857142857,
+    "false_alarm_by_class": {
+     "none": 0.39
+    },
+    "mean_benign_false_alarm": 0.39,
+    "max_benign_false_alarm": 0.39,
+    "detectable": false,
+    "band": "FLAGGED_LEAKAGE",
+    "by_mode": {
+     "front_vertical": {
+      "n": 272,
+      "auroc": 0.8439199209095403,
+      "sensitivity": 0.8403361344537815,
+      "false_alarm_by_class": {
+       "none": 0.4117647058823529
+      }
+     },
+     "front_diagonal": {
+      "n": 264,
+      "auroc": 0.9853076216712581,
+      "sensitivity": 0.987012987012987,
+      "false_alarm_by_class": {
+       "none": 0.3333333333333333
+      }
+     },
+     "side_leg": {
+      "n": 264,
+      "auroc": 0.8890200708382526,
+      "sensitivity": 0.8917748917748918,
+      "false_alarm_by_class": {
+       "none": 0.42424242424242425
+      }
+     }
+    },
+    "learner": "image_L1",
+    "val_auroc_L1": 0.9135714285714286,
+    "val_auroc_L2": 0.8273412698412699
+   }
+  }
+ },
+ "cumulative": {
+  "25": {
+   "T1": {
+    "val_auroc": 0.8841203703703704,
+    "auroc": 0.9078166666666667,
+    "ci95": [
+     0.8837971533780922,
+     0.9317629830194244
+    ],
+    "leakage_masked_auroc": 0.5660583333333333,
+    "val_threshold": -1.099696987509887,
+    "test_sensitivity_at_val_threshold": 0.92,
+    "false_alarm_by_class": {
+     "crutch": 0.49,
+     "laptop": 0.59,
+     "none": 0.18,
+     "tripod": 0.41,
+     "umbrella": 0.38,
+     "water_bottle": 0.37
+    },
+    "mean_benign_false_alarm": 0.4033333333333333,
+    "max_benign_false_alarm": 0.59,
+    "detectable": false,
+    "band": "physically_promising",
+    "by_mode": {
+     "front_vertical": {
+      "n": 272,
+      "auroc": 0.9545126874279123,
+      "sensitivity": 0.9705882352941176,
+      "false_alarm_by_class": {
+       "crutch": 0.4117647058823529,
+       "laptop": 0.5588235294117647,
+       "none": 0.14705882352941177,
+       "tripod": 0.35294117647058826,
+       "umbrella": 0.4117647058823529,
+       "water_bottle": 0.3235294117647059
+      }
+     },
+     "front_diagonal": {
+      "n": 264,
+      "auroc": 0.9514080195898378,
+      "sensitivity": 0.9545454545454546,
+      "false_alarm_by_class": {
+       "crutch": 0.42424242424242425,
+       "laptop": 0.6363636363636364,
+       "none": 0.21212121212121213,
+       "tripod": 0.45454545454545453,
+       "umbrella": 0.42424242424242425,
+       "water_bottle": 0.45454545454545453
+      }
+     },
+     "side_leg": {
+      "n": 264,
+      "auroc": 0.8171104989286807,
+      "sensitivity": 0.8333333333333334,
+      "false_alarm_by_class": {
+       "crutch": 0.6363636363636364,
+       "laptop": 0.5757575757575758,
+       "none": 0.18181818181818182,
+       "tripod": 0.42424242424242425,
+       "umbrella": 0.30303030303030304,
+       "water_bottle": 0.3333333333333333
+      }
+     }
+    },
+    "pairwise_auroc_rifle_vs": {
+     "umbrella": 0.8988,
+     "crutch": 0.8217,
+     "tripod": 0.8699
+    }
+   },
+   "T0": {
+    "val_auroc": 0.7995238095238095,
+    "auroc": 0.8275285714285714,
+    "ci95": [
+     0.7938868838232735,
+     0.8559836246824009
+    ],
+    "leakage_masked_auroc": 0.5199714285714285,
+    "val_threshold": -0.7799312538241016,
+    "test_sensitivity_at_val_threshold": 0.8814285714285715,
+    "false_alarm_by_class": {
+     "none": 0.55
+    },
+    "mean_benign_false_alarm": 0.55,
+    "max_benign_false_alarm": 0.55,
+    "detectable": false,
+    "band": "uncertain",
+    "by_mode": {
+     "front_vertical": {
+      "n": 272,
+      "auroc": 0.7710084033613446,
+      "sensitivity": 0.8571428571428571,
+      "false_alarm_by_class": {
+       "none": 0.5588235294117647
+      }
+     },
+     "front_diagonal": {
+      "n": 264,
+      "auroc": 0.8962350780532599,
+      "sensitivity": 0.9264069264069265,
+      "false_alarm_by_class": {
+       "none": 0.5151515151515151
+      }
+     },
+     "side_leg": {
+      "n": 264,
+      "auroc": 0.8134592680047226,
+      "sensitivity": 0.8614718614718615,
+      "false_alarm_by_class": {
+       "none": 0.5757575757575758
+      }
+     }
+    }
+   }
+  },
+  "25+15": {
+   "T1": {
+    "val_auroc": 0.9618981481481481,
+    "auroc": 0.9509,
+    "ci95": [
+     0.9339470311305553,
+     0.9662835770759097
+    ],
+    "leakage_masked_auroc": 0.45761666666666667,
+    "val_threshold": -0.3582124185827997,
+    "test_sensitivity_at_val_threshold": 0.86,
+    "false_alarm_by_class": {
+     "crutch": 0.22,
+     "laptop": 0.31,
+     "none": 0.01,
+     "tripod": 0.12,
+     "umbrella": 0.08,
+     "water_bottle": 0.06
+    },
+    "mean_benign_false_alarm": 0.13333333333333333,
+    "max_benign_false_alarm": 0.31,
+    "detectable": false,
+    "band": "physically_promising",
+    "by_mode": {
+     "front_vertical": {
+      "n": 272,
+      "auroc": 0.9940888119953863,
+      "sensitivity": 0.9705882352941176,
+      "false_alarm_by_class": {
+       "crutch": 0.20588235294117646,
+       "laptop": 0.3235294117647059,
+       "none": 0.0,
+       "tripod": 0.11764705882352941,
+       "umbrella": 0.029411764705882353,
+       "water_bottle": 0.08823529411764706
+      }
+     },
+     "front_diagonal": {
+      "n": 264,
+      "auroc": 0.9801040710131619,
+      "sensitivity": 0.9545454545454546,
+      "false_alarm_by_class": {
+       "crutch": 0.18181818181818182,
+       "laptop": 0.42424242424242425,
+       "none": 0.0,
+       "tripod": 0.09090909090909091,
+       "umbrella": 0.15151515151515152,
+       "water_bottle": 0.030303030303030304
+      }
+     },
+     "side_leg": {
+      "n": 264,
+      "auroc": 0.8702173247627794,
+      "sensitivity": 0.6515151515151515,
+      "false_alarm_by_class": {
+       "crutch": 0.2727272727272727,
+       "laptop": 0.18181818181818182,
+       "none": 0.030303030303030304,
+       "tripod": 0.15151515151515152,
+       "umbrella": 0.06060606060606061,
+       "water_bottle": 0.06060606060606061
+      }
+     }
+    },
+    "pairwise_auroc_rifle_vs": {
+     "umbrella": 0.9503,
+     "crutch": 0.9013,
+     "tripod": 0.9338
+    }
+   },
+   "T0": {
+    "val_auroc": 0.8628968253968254,
+    "auroc": 0.8737428571428572,
+    "ci95": [
+     0.8468761261271109,
+     0.8982435910776135
+    ],
+    "leakage_masked_auroc": 0.7882142857142858,
+    "val_threshold": -0.8030528708351113,
+    "test_sensitivity_at_val_threshold": 0.9071428571428571,
+    "false_alarm_by_class": {
+     "none": 0.52
+    },
+    "mean_benign_false_alarm": 0.52,
+    "max_benign_false_alarm": 0.52,
+    "detectable": false,
+    "band": "FLAGGED_LEAKAGE",
+    "by_mode": {
+     "front_vertical": {
+      "n": 272,
+      "auroc": 0.8161146811665843,
+      "sensitivity": 0.865546218487395,
+      "false_alarm_by_class": {
+       "none": 0.5
+      }
+     },
+     "front_diagonal": {
+      "n": 264,
+      "auroc": 0.9567099567099567,
+      "sensitivity": 0.9696969696969697,
+      "false_alarm_by_class": {
+       "none": 0.5757575757575758
+      }
+     },
+     "side_leg": {
+      "n": 264,
+      "auroc": 0.8539944903581267,
+      "sensitivity": 0.8874458874458875,
+      "false_alarm_by_class": {
+       "none": 0.48484848484848486
+      }
+     }
+    }
+   }
+  },
+  "25+15+8": {
+   "T1": {
+    "val_auroc": 0.9812037037037037,
+    "auroc": 0.9688916666666667,
+    "ci95": [
+     0.9566123534565192,
+     0.9799584406571539
+    ],
+    "leakage_masked_auroc": 0.5163166666666666,
+    "val_threshold": -0.18244114678333348,
+    "test_sensitivity_at_val_threshold": 0.87,
+    "false_alarm_by_class": {
+     "crutch": 0.11,
+     "laptop": 0.13,
+     "none": 0.0,
+     "tripod": 0.07,
+     "umbrella": 0.04,
+     "water_bottle": 0.02
+    },
+    "mean_benign_false_alarm": 0.06166666666666667,
+    "max_benign_false_alarm": 0.13,
+    "detectable": true,
+    "band": "physically_promising",
+    "by_mode": {
+     "front_vertical": {
+      "n": 272,
+      "auroc": 0.9984140715109573,
+      "sensitivity": 0.9852941176470589,
+      "false_alarm_by_class": {
+       "crutch": 0.058823529411764705,
+       "laptop": 0.08823529411764706,
+       "none": 0.0,
+       "tripod": 0.0,
+       "umbrella": 0.029411764705882353,
+       "water_bottle": 0.0
+      }
+     },
+     "front_diagonal": {
+      "n": 264,
+      "auroc": 0.9899755127027854,
+      "sensitivity": 0.9545454545454546,
+      "false_alarm_by_class": {
+       "crutch": 0.12121212121212122,
+       "laptop": 0.18181818181818182,
+       "none": 0.0,
+       "tripod": 0.09090909090909091,
+       "umbrella": 0.030303030303030304,
+       "water_bottle": 0.0
+      }
+     },
+     "side_leg": {
+      "n": 264,
+      "auroc": 0.9004438322620141,
+      "sensitivity": 0.6666666666666666,
+      "false_alarm_by_class": {
+       "crutch": 0.15151515151515152,
+       "laptop": 0.12121212121212122,
+       "none": 0.0,
+       "tripod": 0.12121212121212122,
+       "umbrella": 0.06060606060606061,
+       "water_bottle": 0.06060606060606061
+      }
+     }
+    },
+    "pairwise_auroc_rifle_vs": {
+     "umbrella": 0.9685,
+     "crutch": 0.9268,
+     "tripod": 0.9513
+    }
+   },
+   "T0": {
+    "val_auroc": 0.9046031746031746,
+    "auroc": 0.9061428571428571,
+    "ci95": [
+     0.8839203312158633,
+     0.9260409798307759
+    ],
+    "leakage_masked_auroc": 0.8551285714285715,
+    "val_threshold": -0.7892028399946441,
+    "test_sensitivity_at_val_threshold": 0.8985714285714286,
+    "false_alarm_by_class": {
+     "none": 0.45
+    },
+    "mean_benign_false_alarm": 0.45,
+    "max_benign_false_alarm": 0.45,
+    "detectable": false,
+    "band": "FLAGGED_LEAKAGE",
+    "by_mode": {
+     "front_vertical": {
+      "n": 272,
+      "auroc": 0.8508403361344538,
+      "sensitivity": 0.8445378151260504,
+      "false_alarm_by_class": {
+       "none": 0.5
+      }
+     },
+     "front_diagonal": {
+      "n": 264,
+      "auroc": 0.977436704709432,
+      "sensitivity": 0.9783549783549783,
+      "false_alarm_by_class": {
+       "none": 0.42424242424242425
+      }
+     },
+     "side_leg": {
+      "n": 264,
+      "auroc": 0.8896759805850715,
+      "sensitivity": 0.8744588744588745,
+      "false_alarm_by_class": {
+       "none": 0.42424242424242425
+      }
+     }
+    }
+   }
+  }
+ },
+ "answer": {
+  "single_look": {
+   "farthest_detectable_stage": "8",
+   "detectable_stages": [
+    "8"
+   ],
+   "weakest_link_at_farthest_detectable": {
+    "class": "crutch",
+    "false_alarm": 0.15,
+    "stage": "8"
+   },
+   "descriptive_max_FA_class_at_last_stage": {
+    "stage": "8",
+    "class": "crutch",
+    "false_alarm": 0.15
+   }
+  },
+  "cumulative": {
+   "farthest_detectable_stage": "25+15+8",
+   "detectable_stages": [
+    "25+15+8"
+   ],
+   "weakest_link_at_farthest_detectable": {
+    "class": "laptop",
+    "false_alarm": 0.13,
+    "stage": "25+15+8"
+   },
+   "descriptive_max_FA_class_at_last_stage": {
+    "stage": "25+15+8",
+    "class": "laptop",
+    "false_alarm": 0.13
+   }
+  }
+ }
+}

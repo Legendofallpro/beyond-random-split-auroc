@@ -1,0 +1,243 @@
+{
+ "meta": {
+  "version": "S9-1",
+  "preregistration": "physics/PREREGISTRATION_STUDY9.md"
+ },
+ "partA_summary": {
+  "levels_checked": [
+   0.5,
+   0.7,
+   0.9
+  ],
+  "sets": {
+   "ge15_literal": {
+    "detectable_stages_by_a_coat": {
+     "0.5": [
+      "single_look:15",
+      "cumulative:25+15"
+     ],
+     "0.7": [
+      "single_look:15",
+      "cumulative:25+15"
+     ],
+     "0.9": [
+      "single_look:15",
+      "cumulative:25+15"
+     ]
+    },
+    "lowest_a_coat_passing": 0.5
+   },
+   "ge15_incl_25": {
+    "detectable_stages_by_a_coat": {
+     "0.5": [
+      "single_look:15",
+      "cumulative:25+15"
+     ],
+     "0.7": [
+      "single_look:15",
+      "cumulative:25+15"
+     ],
+     "0.9": [
+      "single_look:15",
+      "cumulative:25+15",
+      "single_look:25"
+     ]
+    },
+    "lowest_a_coat_passing": 0.5
+   },
+   "ge8_any_stage": {
+    "detectable_stages_by_a_coat": {
+     "0.5": [
+      "single_look:15",
+      "single_look:8",
+      "cumulative:25+15",
+      "cumulative:25+15+8"
+     ],
+     "0.7": [
+      "single_look:15",
+      "single_look:8",
+      "cumulative:25+15",
+      "cumulative:25+15+8"
+     ],
+     "0.9": [
+      "single_look:25",
+      "single_look:15",
+      "single_look:8",
+      "cumulative:25+15",
+      "cumulative:25+15+8"
+     ]
+    },
+    "lowest_a_coat_passing": 0.5
+   }
+  },
+  "supported_at_a_coat_0.9": true
+ },
+ "partB_8class_summary": {
+  "levels_checked": [
+   0.5,
+   0.7,
+   0.9
+  ],
+  "sets": {
+   "ge15_literal": {
+    "detectable_stages_by_a_coat": {
+     "0.5": [],
+     "0.7": [
+      "single_look:15"
+     ],
+     "0.9": [
+      "single_look:15",
+      "cumulative:25+15"
+     ]
+    },
+    "lowest_a_coat_passing": 0.7
+   },
+   "ge15_incl_25": {
+    "detectable_stages_by_a_coat": {
+     "0.5": [],
+     "0.7": [
+      "single_look:15"
+     ],
+     "0.9": [
+      "single_look:15",
+      "cumulative:25+15"
+     ]
+    },
+    "lowest_a_coat_passing": 0.7
+   },
+   "ge8_any_stage": {
+    "detectable_stages_by_a_coat": {
+     "0.5": [
+      "single_look:8",
+      "cumulative:25+15+8"
+     ],
+     "0.7": [
+      "single_look:15",
+      "single_look:8",
+      "cumulative:25+15+8"
+     ],
+     "0.9": [
+      "single_look:15",
+      "single_look:8",
+      "cumulative:25+15",
+      "cumulative:25+15+8"
+     ]
+    },
+    "lowest_a_coat_passing": 0.5
+   }
+  },
+  "supported_at_a_coat_0.9": true
+ },
+ "partB_10class_summary": {
+  "levels_checked": [
+   0.5,
+   0.7,
+   0.9
+  ],
+  "sets": {
+   "ge15_literal": {
+    "detectable_stages_by_a_coat": {
+     "0.5": [],
+     "0.7": [],
+     "0.9": [
+      "single_look:15",
+      "cumulative:25+15"
+     ]
+    },
+    "lowest_a_coat_passing": 0.9
+   },
+   "ge15_incl_25": {
+    "detectable_stages_by_a_coat": {
+     "0.5": [],
+     "0.7": [],
+     "0.9": [
+      "single_look:15",
+      "cumulative:25+15"
+     ]
+    },
+    "lowest_a_coat_passing": 0.9
+   },
+   "ge8_any_stage": {
+    "detectable_stages_by_a_coat": {
+     "0.5": [],
+     "0.7": [
+      "single_look:8"
+     ],
+     "0.9": [
+      "single_look:15",
+      "single_look:8",
+      "cumulative:25+15",
+      "cumulative:25+15+8"
+     ]
+    },
+    "lowest_a_coat_passing": 0.7
+   }
+  },
+  "supported_at_a_coat_0.9": true
+ },
+ "partC_decomposition": {
+  "L1_legacy": {
+   "auroc": {
+    "C00": 0.9841583333333334,
+    "C10": 0.9506,
+    "C01": 0.965725,
+    "C11": 0.8737583333333333
+   },
+   "max_FA": {
+    "C00": 0.07,
+    "C10": 0.31,
+    "C01": 0.23,
+    "C11": 0.48
+   },
+   "effect_2path_given_objOnly_auroc": -0.03355833333333336,
+   "effect_coatOnSkin_given_1path_auroc": -0.018433333333333413,
+   "effect_2path_given_coatOnSkin_auroc": -0.09196666666666664,
+   "effect_coatOnSkin_given_2path_auroc": -0.0768416666666667,
+   "interaction_auroc": -0.058408333333333284,
+   "total_drop_auroc": -0.11040000000000005,
+   "total_change_max_FA": 0.41
+  },
+  "L1_signed": {
+   "auroc": {
+    "C00": 0.98745,
+    "C10": 0.9538333333333333,
+    "C01": 0.9735833333333334,
+    "C11": 0.8908666666666667
+   },
+   "max_FA": {
+    "C00": 0.09,
+    "C10": 0.34,
+    "C01": 0.28,
+    "C11": 0.43
+   },
+   "effect_2path_given_objOnly_auroc": -0.03361666666666674,
+   "effect_coatOnSkin_given_1path_auroc": -0.013866666666666694,
+   "effect_2path_given_coatOnSkin_auroc": -0.08271666666666666,
+   "effect_coatOnSkin_given_2path_auroc": -0.06296666666666662,
+   "interaction_auroc": -0.04909999999999992,
+   "total_drop_auroc": -0.09658333333333335,
+   "total_change_max_FA": 0.33999999999999997
+  },
+  "L2_deep": {
+   "auroc": {
+    "C00": 0.9999166666666667,
+    "C10": 0.9980416666666667,
+    "C01": 0.99965,
+    "C11": 0.9954583333333333
+   },
+   "max_FA": {
+    "C00": 0.0,
+    "C10": 0.04,
+    "C01": 0.01,
+    "C11": 0.03
+   },
+   "effect_2path_given_objOnly_auroc": -0.00187499999999996,
+   "effect_coatOnSkin_given_1path_auroc": -0.0002666666666666373,
+   "effect_2path_given_coatOnSkin_auroc": -0.004191666666666705,
+   "effect_coatOnSkin_given_2path_auroc": -0.002583333333333382,
+   "interaction_auroc": -0.0023166666666667446,
+   "total_drop_auroc": -0.004458333333333342,
+   "total_change_max_FA": 0.03
+  }
+ }
+}

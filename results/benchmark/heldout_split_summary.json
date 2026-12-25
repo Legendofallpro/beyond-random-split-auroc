@@ -1,0 +1,20 @@
+{
+ "seed": 2026,
+ "pairs_merged": 9,
+ "counts": {
+  "train": {
+   "0": 20,
+   "1": 23
+  },
+  "val": {
+   "0": 4,
+   "1": 5
+  },
+  "test": {
+   "0": 4,
+   "1": 4
+  }
+ },
+ "split_sha256": "a85e153cbaba1b72fde0ef2b637d15f9aedb6f9d2e7ed635e4fffac9ecb6b71c",
+ "manifest_sha256": "4fc584fb82c4b5ba7dd4a0868ea1d26ff4bd49cd258ee5f49aae667e31455103"
+}

@@ -1,0 +1,370 @@
+[
+ {
+  "run": "A1@0.5m",
+  "status": "POST_HOC",
+  "a_anomaly:range_profile": {
+   "auroc": 0.5679,
+   "ci95": [
+    0.5079024056366969,
+    0.629555175115877
+   ]
+  },
+  "b_weapon_vs_benign:range_profile": {
+   "auroc": 0.6471333333333333,
+   "ci95": [
+    0.5875483520775466,
+    0.7097755712937515
+   ]
+  },
+  "a_anomaly:range_profile+angle": {
+   "auroc": 0.6427666666666667,
+   "ci95": [
+    0.5845964507273523,
+    0.7014877870868698
+   ]
+  },
+  "b_weapon_vs_benign:range_profile+angle": {
+   "auroc": 0.7071666666666667,
+   "ci95": [
+    0.6499842585830873,
+    0.7669331981170394
+   ]
+  },
+  "a_anomaly:range_profile+angle+absolute_power": {
+   "auroc": 0.6813666666666667,
+   "ci95": [
+    0.6296562282972792,
+    0.7324313115737088
+   ]
+  },
+  "b_weapon_vs_benign:range_profile+angle+absolute_power": {
+   "auroc": 0.7796333333333333,
+   "ci95": [
+    0.726324814524556,
+    0.8318804696107829
+   ]
+  }
+ },
+ {
+  "run": "A1@1m",
+  "status": "POST_HOC",
+  "a_anomaly:range_profile": {
+   "auroc": 0.5763333333333334,
+   "ci95": [
+    0.5103757049046618,
+    0.6356428779926825
+   ]
+  },
+  "b_weapon_vs_benign:range_profile": {
+   "auroc": 0.5969666666666666,
+   "ci95": [
+    0.5347516991842491,
+    0.6650376175548589
+   ]
+  },
+  "a_anomaly:range_profile+angle": {
+   "auroc": 0.6085666666666667,
+   "ci95": [
+    0.5460537168858757,
+    0.6674711226677069
+   ]
+  },
+  "b_weapon_vs_benign:range_profile+angle": {
+   "auroc": 0.609,
+   "ci95": [
+    0.5429854738697006,
+    0.6776658971140783
+   ]
+  },
+  "a_anomaly:range_profile+angle+absolute_power": {
+   "auroc": 0.6544333333333333,
+   "ci95": [
+    0.5975564601043651,
+    0.7106986403751697
+   ]
+  },
+  "b_weapon_vs_benign:range_profile+angle+absolute_power": {
+   "auroc": 0.6362666666666666,
+   "ci95": [
+    0.5734248968951651,
+    0.7039061753494038
+   ]
+  }
+ },
+ {
+  "run": "A1@2m",
+  "status": "POST_HOC",
+  "a_anomaly:range_profile": {
+   "auroc": 0.5935666666666667,
+   "ci95": [
+    0.5356565498539841,
+    0.652079769975787
+   ]
+  },
+  "b_weapon_vs_benign:range_profile": {
+   "auroc": 0.6035333333333334,
+   "ci95": [
+    0.5358948355263158,
+    0.6712190537406874
+   ]
+  },
+  "a_anomaly:range_profile+angle": {
+   "auroc": 0.6038333333333333,
+   "ci95": [
+    0.5479254161285694,
+    0.6639757794017613
+   ]
+  },
+  "b_weapon_vs_benign:range_profile+angle": {
+   "auroc": 0.6184333333333333,
+   "ci95": [
+    0.5519874875066288,
+    0.6888267091419784
+   ]
+  },
+  "a_anomaly:range_profile+angle+absolute_power": {
+   "auroc": 0.6210333333333333,
+   "ci95": [
+    0.5662193289089811,
+    0.6777533409280334
+   ]
+  },
+  "b_weapon_vs_benign:range_profile+angle+absolute_power": {
+   "auroc": 0.6355,
+   "ci95": [
+    0.5630998921198712,
+    0.7025965743537682
+   ]
+  }
+ },
+ {
+  "run": "A1@3m",
+  "status": "POST_HOC",
+  "a_anomaly:range_profile": {
+   "auroc": 0.6493,
+   "ci95": [
+    0.5883248332360345,
+    0.703667742983368
+   ]
+  },
+  "b_weapon_vs_benign:range_profile": {
+   "auroc": 0.6216666666666667,
+   "ci95": [
+    0.5491296720061022,
+    0.6851147682085105
+   ]
+  },
+  "a_anomaly:range_profile+angle": {
+   "auroc": 0.6589333333333334,
+   "ci95": [
+    0.5990924019835389,
+    0.7144373162083288
+   ]
+  },
+  "b_weapon_vs_benign:range_profile+angle": {
+   "auroc": 0.6077666666666667,
+   "ci95": [
+    0.5375777516003392,
+    0.6721376910194133
+   ]
+  },
+  "a_anomaly:range_profile+angle+absolute_power": {
+   "auroc": 0.6684333333333333,
+   "ci95": [
+    0.6064909264155719,
+    0.7261511080749155
+   ]
+  },
+  "b_weapon_vs_benign:range_profile+angle+absolute_power": {
+   "auroc": 0.6207666666666667,
+   "ci95": [
+    0.5541746932132376,
+    0.6890286257688081
+   ]
+  }
+ },
+ {
+  "run": "A2@0.5m",
+  "status": "POST_HOC",
+  "a_anomaly:range_profile": {
+   "auroc": 0.6279,
+   "ci95": [
+    0.5703139026687181,
+    0.6818168260405164
+   ]
+  },
+  "b_weapon_vs_benign:range_profile": {
+   "auroc": 0.7731333333333333,
+   "ci95": [
+    0.7124119885566627,
+    0.8293416052364657
+   ]
+  },
+  "a_anomaly:range_profile+angle": {
+   "auroc": 0.6971333333333334,
+   "ci95": [
+    0.6411809082884076,
+    0.7482331958831031
+   ]
+  },
+  "b_weapon_vs_benign:range_profile+angle": {
+   "auroc": 0.7709,
+   "ci95": [
+    0.7097062792655051,
+    0.8287496759705811
+   ]
+  },
+  "a_anomaly:range_profile+angle+absolute_power": {
+   "auroc": 0.7471333333333333,
+   "ci95": [
+    0.6978463098938877,
+    0.7924279975916505
+   ]
+  },
+  "b_weapon_vs_benign:range_profile+angle+absolute_power": {
+   "auroc": 0.7911,
+   "ci95": [
+    0.7331285032978183,
+    0.8437237685962412
+   ]
+  }
+ },
+ {
+  "run": "A2@1m",
+  "status": "POST_HOC",
+  "a_anomaly:range_profile": {
+   "auroc": 0.5304333333333333,
+   "ci95": [
+    0.4736179706163649,
+    0.5910833817594834
+   ]
+  },
+  "b_weapon_vs_benign:range_profile": {
+   "auroc": 0.6837,
+   "ci95": [
+    0.6218198620138813,
+    0.7407561980779707
+   ]
+  },
+  "a_anomaly:range_profile+angle": {
+   "auroc": 0.6314666666666666,
+   "ci95": [
+    0.5727856570266241,
+    0.6923882421875
+   ]
+  },
+  "b_weapon_vs_benign:range_profile+angle": {
+   "auroc": 0.7642,
+   "ci95": [
+    0.7103627221241542,
+    0.8174111894026931
+   ]
+  },
+  "a_anomaly:range_profile+angle+absolute_power": {
+   "auroc": 0.6694666666666667,
+   "ci95": [
+    0.6126612364691577,
+    0.7286581270561916
+   ]
+  },
+  "b_weapon_vs_benign:range_profile+angle+absolute_power": {
+   "auroc": 0.7966,
+   "ci95": [
+    0.7406867947969723,
+    0.8481940978805166
+   ]
+  }
+ },
+ {
+  "run": "A2@2m",
+  "status": "POST_HOC",
+  "a_anomaly:range_profile": {
+   "auroc": 0.6124333333333334,
+   "ci95": [
+    0.5558665170756206,
+    0.6746642306290064
+   ]
+  },
+  "b_weapon_vs_benign:range_profile": {
+   "auroc": 0.6806333333333333,
+   "ci95": [
+    0.6169735451357842,
+    0.7445631881642188
+   ]
+  },
+  "a_anomaly:range_profile+angle": {
+   "auroc": 0.6543333333333333,
+   "ci95": [
+    0.5964841811308281,
+    0.7134761467500907
+   ]
+  },
+  "b_weapon_vs_benign:range_profile+angle": {
+   "auroc": 0.6897,
+   "ci95": [
+    0.6271139681887009,
+    0.7581271839411079
+   ]
+  },
+  "a_anomaly:range_profile+angle+absolute_power": {
+   "auroc": 0.7003666666666667,
+   "ci95": [
+    0.6482424490982218,
+    0.7580076470743929
+   ]
+  },
+  "b_weapon_vs_benign:range_profile+angle+absolute_power": {
+   "auroc": 0.7018,
+   "ci95": [
+    0.6356225615214038,
+    0.7650394856563791
+   ]
+  }
+ },
+ {
+  "run": "A2@3m",
+  "status": "POST_HOC",
+  "a_anomaly:range_profile": {
+   "auroc": 0.6238666666666667,
+   "ci95": [
+    0.5645011122816559,
+    0.6845417379469906
+   ]
+  },
+  "b_weapon_vs_benign:range_profile": {
+   "auroc": 0.6109333333333333,
+   "ci95": [
+    0.5450021288787648,
+    0.6787842394580746
+   ]
+  },
+  "a_anomaly:range_profile+angle": {
+   "auroc": 0.6523333333333333,
+   "ci95": [
+    0.5891373001951011,
+    0.7114357419651546
+   ]
+  },
+  "b_weapon_vs_benign:range_profile+angle": {
+   "auroc": 0.6686,
+   "ci95": [
+    0.6013761569182983,
+    0.7257575271348311
+   ]
+  },
+  "a_anomaly:range_profile+angle+absolute_power": {
+   "auroc": 0.6564666666666666,
+   "ci95": [
+    0.6020942125843018,
+    0.7115191073147039
+   ]
+  },
+  "b_weapon_vs_benign:range_profile+angle+absolute_power": {
+   "auroc": 0.6711,
+   "ci95": [
+    0.603229675787202,
+    0.7345933007964974
+   ]
+  }
+ }
+]

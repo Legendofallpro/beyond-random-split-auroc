@@ -1,0 +1,103 @@
+EEEEEFFFEEE.
+======================================================================
+ERROR: test_gao_geometry_refused_until_verified (tests.test_engineering_gate.AntennaGeometry.test_gao_geometry_refused_until_verified)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/tmp/claude-501/-Users-shripadhharish-Coding-practice-Projects-Concealed-weapons-detection/b94bbb0a-9e2d-4ec4-ae8b-e7558d522604/scratchpad/before.VkNd/tests/test_engineering_gate.py", line 71, in test_gao_geometry_refused_until_verified
+    g.virtual_positions(g.GAO_TIDEP_01012)
+    ^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'tools.gao_radar' has no attribute 'virtual_positions'
+
+======================================================================
+ERROR: test_idealized_geometry_is_labelled (tests.test_engineering_gate.AntennaGeometry.test_idealized_geometry_is_labelled)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/tmp/claude-501/-Users-shripadhharish-Coding-practice-Projects-Concealed-weapons-detection/b94bbb0a-9e2d-4ec4-ae8b-e7558d522604/scratchpad/before.VkNd/tests/test_engineering_gate.py", line 74, in test_idealized_geometry_is_labelled
+    pos = g.virtual_positions(g.IDEALIZED_ULA)
+          ^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'tools.gao_radar' has no attribute 'virtual_positions'
+
+======================================================================
+ERROR: test_range_angle_requires_declared_geometry (tests.test_engineering_gate.AntennaGeometry.test_range_angle_requires_declared_geometry)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/tmp/claude-501/-Users-shripadhharish-Coding-practice-Projects-Concealed-weapons-detection/b94bbb0a-9e2d-4ec4-ae8b-e7558d522604/scratchpad/before.VkNd/tests/test_engineering_gate.py", line 67, in test_range_angle_requires_declared_geometry
+    g.range_angle(cube, list(range(16)), [0] * 16, mode=g.CLUTTER_SUPPRESSED)
+                                                        ^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'tools.gao_radar' has no attribute 'CLUTTER_SUPPRESSED'
+
+======================================================================
+ERROR: test_validate_cube (tests.test_engineering_gate.MatValidation.test_validate_cube)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/tmp/claude-501/-Users-shripadhharish-Coding-practice-Projects-Concealed-weapons-detection/b94bbb0a-9e2d-4ec4-ae8b-e7558d522604/scratchpad/before.VkNd/tests/test_engineering_gate.py", line 101, in test_validate_cube
+    rep = g.validate_cube(good, ("chirps", "samples", "tx", "rx"))
+          ^^^^^^^^^^^^^^^
+AttributeError: module 'tools.gao_radar' has no attribute 'validate_cube'
+
+======================================================================
+ERROR: test_explicit_opt_out_for_one_class_methods (tests.test_engineering_gate.OneClassPartitions.test_explicit_opt_out_for_one_class_methods)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/tmp/claude-501/-Users-shripadhharish-Coding-practice-Projects-Concealed-weapons-detection/b94bbb0a-9e2d-4ec4-ae8b-e7558d522604/scratchpad/before.VkNd/tests/test_engineering_gate.py", line 42, in test_explicit_opt_out_for_one_class_methods
+    assign, summ = split(rows(spec), heldout_location="lobby", allow_one_class=("train", "val"))
+                   ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: split() got an unexpected keyword argument 'allow_one_class'
+
+======================================================================
+ERROR: test_static_preserved_vs_suppressed (tests.test_engineering_gate.StaticVersusClutter.test_static_preserved_vs_suppressed)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/tmp/claude-501/-Users-shripadhharish-Coding-practice-Projects-Concealed-weapons-detection/b94bbb0a-9e2d-4ec4-ae8b-e7558d522604/scratchpad/before.VkNd/tests/test_engineering_gate.py", line 56, in test_static_preserved_vs_suppressed
+    keep = g.range_doppler(cube, mode=g.STATIC_PRESERVING)
+                                      ^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'tools.gao_radar' has no attribute 'STATIC_PRESERVING'
+
+======================================================================
+ERROR: test_tdm_phase_ramp_and_compensation (tests.test_engineering_gate.TdmMotion.test_tdm_phase_ramp_and_compensation)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/tmp/claude-501/-Users-shripadhharish-Coding-practice-Projects-Concealed-weapons-detection/b94bbb0a-9e2d-4ec4-ae8b-e7558d522604/scratchpad/before.VkNd/tests/test_engineering_gate.py", line 91, in test_tdm_phase_ramp_and_compensation
+    moving = g.synthetic_cube(2.0, velocity_mps=v, azimuth_deg=0.0, tdm=True)
+TypeError: synthetic_cube() got an unexpected keyword argument 'tdm'
+
+======================================================================
+ERROR: test_orphans_boxes_classes_unknown (tests.test_engineering_gate.ThzAuditExtended.test_orphans_boxes_classes_unknown)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/tmp/claude-501/-Users-shripadhharish-Coding-practice-Projects-Concealed-weapons-detection/b94bbb0a-9e2d-4ec4-ae8b-e7558d522604/scratchpad/before.VkNd/tests/test_engineering_gate.py", line 133, in test_orphans_boxes_classes_unknown
+    self.assertEqual(s["orphan_images"], ["S_P_M4_GA_F_S_front_0906154137"])
+                     ~^^^^^^^^^^^^^^^^^
+KeyError: 'orphan_images'
+
+======================================================================
+FAIL: test_train_one_class_refused (tests.test_engineering_gate.OneClassPartitions.test_train_one_class_refused)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/tmp/claude-501/-Users-shripadhharish-Coding-practice-Projects-Concealed-weapons-detection/b94bbb0a-9e2d-4ec4-ae8b-e7558d522604/scratchpad/before.VkNd/tests/test_engineering_gate.py", line 25, in test_train_one_class_refused
+    with self.assertRaisesRegex(ValueError, "train"):
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_val_one_class_refused (tests.test_engineering_gate.OneClassPartitions.test_val_one_class_refused)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/tmp/claude-501/-Users-shripadhharish-Coding-practice-Projects-Concealed-weapons-detection/b94bbb0a-9e2d-4ec4-ae8b-e7558d522604/scratchpad/before.VkNd/tests/test_engineering_gate.py", line 37, in test_val_one_class_refused
+    self.assertEqual(len(summ[part]["labels"]), 2, (seed, part))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 1 != 2 : (0, 'val')
+
+======================================================================
+FAIL: test_mode_is_explicit (tests.test_engineering_gate.StaticVersusClutter.test_mode_is_explicit)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/tmp/claude-501/-Users-shripadhharish-Coding-practice-Projects-Concealed-weapons-detection/b94bbb0a-9e2d-4ec4-ae8b-e7558d522604/scratchpad/before.VkNd/tests/test_engineering_gate.py", line 49, in test_mode_is_explicit
+    with self.assertRaises(TypeError):
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+AssertionError: TypeError not raised
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.079s
+
+FAILED (failures=3, errors=8)

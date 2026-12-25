@@ -1,0 +1,741 @@
+{
+ "run": "B1@0.5m",
+ "snr_db": 60.0,
+ "md_geometry": "portal",
+ "aperture_m": [
+  0.4,
+  0.4
+ ],
+ "n_elements": 17424,
+ "res_cross_m": [
+  0.002402183157051282,
+  0.002402183157051282
+ ],
+ "T0_any_object": {
+  "image_L1": {
+   "auroc": 0.9535,
+   "ci95": [
+    0.9398773706104384,
+    0.9662214497116408
+   ],
+   "leakage_masked_auroc": 0.532125,
+   "test_sensitivity_at_train_threshold": 0.88625,
+   "false_alarm_by_class": {
+    "none": 0.11
+   },
+   "pairwise": {
+    "belt_buckle_vs_none": 0.9138,
+    "keys_vs_none": 0.9685,
+    "knife_ceramic_vs_none": 0.9118,
+    "knife_metal_vs_none": 0.9472,
+    "phone_case_vs_none": 0.976,
+    "pistol3d_vs_none": 0.9949,
+    "powerbank_box_vs_none": 0.9572,
+    "wallet_coins_vs_none": 0.9586
+   },
+   "screening_ready": true
+  },
+  "image_L2": {
+   "auroc": 0.9725125,
+   "ci95": [
+    0.961761734759709,
+    0.9810016987720864
+   ],
+   "leakage_masked_auroc": 0.4809875,
+   "test_sensitivity_at_train_threshold": 0.89375,
+   "false_alarm_by_class": {
+    "none": 0.04
+   },
+   "pairwise": {
+    "belt_buckle_vs_none": 0.9231,
+    "keys_vs_none": 0.9575,
+    "knife_ceramic_vs_none": 0.9473,
+    "knife_metal_vs_none": 0.9752,
+    "phone_case_vs_none": 0.9998,
+    "pistol3d_vs_none": 1.0,
+    "powerbank_box_vs_none": 0.9995,
+    "wallet_coins_vs_none": 0.9777
+   },
+   "screening_ready": true
+  },
+  "metal_detector": {
+   "auroc": 0.937075,
+   "ci95": [
+    0.9211329698754946,
+    0.9524464691895108
+   ],
+   "leakage_masked_auroc": null,
+   "test_sensitivity_at_train_threshold": 0.89625,
+   "false_alarm_by_class": {
+    "none": 0.13
+   },
+   "pairwise": {
+    "belt_buckle_vs_none": 1.0,
+    "keys_vs_none": 1.0,
+    "knife_ceramic_vs_none": 0.4966,
+    "knife_metal_vs_none": 1.0,
+    "phone_case_vs_none": 1.0,
+    "pistol3d_vs_none": 1.0,
+    "powerbank_box_vs_none": 1.0,
+    "wallet_coins_vs_none": 1.0
+   },
+   "screening_ready": true
+  },
+  "fusion_early": {
+   "auroc": 0.98415,
+   "ci95": [
+    0.9764174657412139,
+    0.9905956397504443
+   ],
+   "leakage_masked_auroc": 0.9354375,
+   "test_sensitivity_at_train_threshold": 0.895,
+   "false_alarm_by_class": {
+    "none": 0.0
+   },
+   "pairwise": {
+    "belt_buckle_vs_none": 1.0,
+    "keys_vs_none": 0.9999,
+    "knife_ceramic_vs_none": 0.8737,
+    "knife_metal_vs_none": 1.0,
+    "phone_case_vs_none": 0.9999,
+    "pistol3d_vs_none": 1.0,
+    "powerbank_box_vs_none": 1.0,
+    "wallet_coins_vs_none": 0.9997
+   },
+   "screening_ready": true
+  },
+  "fusion_late": {
+   "auroc": 0.9929375,
+   "ci95": [
+    0.9884383045248002,
+    0.996610285077412
+   ],
+   "leakage_masked_auroc": 0.9320875,
+   "test_sensitivity_at_train_threshold": 0.9,
+   "false_alarm_by_class": {
+    "none": 0.0
+   },
+   "pairwise": {
+    "belt_buckle_vs_none": 0.9997,
+    "keys_vs_none": 0.9998,
+    "knife_ceramic_vs_none": 0.9443,
+    "knife_metal_vs_none": 0.9999,
+    "phone_case_vs_none": 1.0,
+    "pistol3d_vs_none": 1.0,
+    "powerbank_box_vs_none": 1.0,
+    "wallet_coins_vs_none": 0.9998
+   },
+   "screening_ready": true
+  },
+  "image_bound": {
+   "learner": "image_L2",
+   "auroc": 0.9725125,
+   "ci95": [
+    0.961761734759709,
+    0.9810016987720864
+   ],
+   "leakage_masked_auroc": 0.4809875,
+   "decision": "physically_promising",
+   "screening_ready": true
+  },
+  "fusion_bound": {
+   "learner": "fusion_late",
+   "auroc": 0.9929375,
+   "ci95": [
+    0.9884383045248002,
+    0.996610285077412
+   ],
+   "leakage_masked_auroc": 0.9320875,
+   "decision": "FLAGGED_LEAKAGE",
+   "screening_ready": true
+  },
+  "md_bound": {
+   "auroc": 0.937075,
+   "ci95": [
+    0.9211329698754946,
+    0.9524464691895108
+   ],
+   "decision": "physically_promising",
+   "screening_ready": true
+  }
+ },
+ "T1_weapon_vs_nonweapon": {
+  "image_L1": {
+   "auroc": 0.8719944444444444,
+   "ci95": [
+    0.8459246010161775,
+    0.8967820820348525
+   ],
+   "leakage_masked_auroc": 0.49416666666666664,
+   "test_sensitivity_at_train_threshold": 0.8733333333333333,
+   "false_alarm_by_class": {
+    "belt_buckle": 0.27,
+    "keys": 0.32,
+    "none": 0.29,
+    "phone_case": 0.32,
+    "powerbank_box": 0.47,
+    "wallet_coins": 0.26
+   },
+   "pairwise": {
+    "knife_ceramic_vs_belt_buckle": 0.8129,
+    "knife_ceramic_vs_keys": 0.7967,
+    "knife_ceramic_vs_none": 0.8272,
+    "knife_ceramic_vs_phone_case": 0.796,
+    "knife_ceramic_vs_powerbank_box": 0.7112,
+    "knife_ceramic_vs_wallet_coins": 0.8314,
+    "knife_metal_vs_belt_buckle": 0.8613,
+    "knife_metal_vs_keys": 0.8438,
+    "knife_metal_vs_none": 0.8703,
+    "knife_metal_vs_phone_case": 0.8425,
+    "knife_metal_vs_powerbank_box": 0.7708,
+    "knife_metal_vs_wallet_coins": 0.8751,
+    "pistol3d_vs_belt_buckle": 0.9824,
+    "pistol3d_vs_keys": 0.9749,
+    "pistol3d_vs_none": 0.9871,
+    "pistol3d_vs_phone_case": 0.9728,
+    "pistol3d_vs_powerbank_box": 0.9537,
+    "pistol3d_vs_wallet_coins": 0.9858
+   },
+   "screening_ready": false
+  },
+  "image_L2": {
+   "auroc": 0.9521833333333334,
+   "ci95": [
+    0.9366373032801608,
+    0.9667532842905636
+   ],
+   "leakage_masked_auroc": 0.5137888888888889,
+   "test_sensitivity_at_train_threshold": 0.8766666666666667,
+   "false_alarm_by_class": {
+    "belt_buckle": 0.1,
+    "keys": 0.22,
+    "none": 0.01,
+    "phone_case": 0.02,
+    "powerbank_box": 0.1,
+    "wallet_coins": 0.2
+   },
+   "pairwise": {
+    "knife_ceramic_vs_belt_buckle": 0.9419,
+    "knife_ceramic_vs_keys": 0.8939,
+    "knife_ceramic_vs_none": 0.942,
+    "knife_ceramic_vs_phone_case": 0.9893,
+    "knife_ceramic_vs_powerbank_box": 0.9558,
+    "knife_ceramic_vs_wallet_coins": 0.9176,
+    "knife_metal_vs_belt_buckle": 0.9656,
+    "knife_metal_vs_keys": 0.9362,
+    "knife_metal_vs_none": 0.9666,
+    "knife_metal_vs_phone_case": 0.9936,
+    "knife_metal_vs_powerbank_box": 0.9739,
+    "knife_metal_vs_wallet_coins": 0.9521,
+    "pistol3d_vs_belt_buckle": 0.9469,
+    "pistol3d_vs_keys": 0.9228,
+    "pistol3d_vs_none": 0.945,
+    "pistol3d_vs_phone_case": 0.9867,
+    "pistol3d_vs_powerbank_box": 0.9704,
+    "pistol3d_vs_wallet_coins": 0.939
+   },
+   "screening_ready": false
+  },
+  "metal_detector": {
+   "auroc": 0.6557944444444445,
+   "ci95": [
+    0.6158091235514201,
+    0.6937158732465994
+   ],
+   "leakage_masked_auroc": null,
+   "test_sensitivity_at_train_threshold": 0.8733333333333333,
+   "false_alarm_by_class": {
+    "belt_buckle": 1.0,
+    "keys": 0.64,
+    "none": 0.88,
+    "phone_case": 0.48,
+    "powerbank_box": 0.67,
+    "wallet_coins": 0.7
+   },
+   "pairwise": {
+    "knife_ceramic_vs_belt_buckle": 0.414,
+    "knife_ceramic_vs_keys": 0.7405,
+    "knife_ceramic_vs_none": 0.4655,
+    "knife_ceramic_vs_phone_case": 0.8204,
+    "knife_ceramic_vs_powerbank_box": 0.7486,
+    "knife_ceramic_vs_wallet_coins": 0.7307,
+    "knife_metal_vs_belt_buckle": 0.1095,
+    "knife_metal_vs_keys": 0.7721,
+    "knife_metal_vs_none": 0.3256,
+    "knife_metal_vs_phone_case": 0.8667,
+    "knife_metal_vs_powerbank_box": 0.7769,
+    "knife_metal_vs_wallet_coins": 0.763,
+    "pistol3d_vs_belt_buckle": 0.2865,
+    "pistol3d_vs_keys": 0.8709,
+    "pistol3d_vs_none": 0.4459,
+    "pistol3d_vs_phone_case": 0.9332,
+    "pistol3d_vs_powerbank_box": 0.8724,
+    "pistol3d_vs_wallet_coins": 0.8619
+   },
+   "screening_ready": false
+  },
+  "fusion_early": {
+   "auroc": 0.8995444444444445,
+   "ci95": [
+    0.8761347698148453,
+    0.9213295615878867
+   ],
+   "leakage_masked_auroc": 0.5461666666666667,
+   "test_sensitivity_at_train_threshold": 0.8833333333333333,
+   "false_alarm_by_class": {
+    "belt_buckle": 0.27,
+    "keys": 0.22,
+    "none": 0.47,
+    "phone_case": 0.24,
+    "powerbank_box": 0.37,
+    "wallet_coins": 0.2
+   },
+   "pairwise": {
+    "knife_ceramic_vs_belt_buckle": 0.902,
+    "knife_ceramic_vs_keys": 0.9094,
+    "knife_ceramic_vs_none": 0.8401,
+    "knife_ceramic_vs_phone_case": 0.9065,
+    "knife_ceramic_vs_powerbank_box": 0.8674,
+    "knife_ceramic_vs_wallet_coins": 0.9177,
+    "knife_metal_vs_belt_buckle": 0.8478,
+    "knife_metal_vs_keys": 0.8581,
+    "knife_metal_vs_none": 0.7644,
+    "knife_metal_vs_phone_case": 0.8587,
+    "knife_metal_vs_powerbank_box": 0.7997,
+    "knife_metal_vs_wallet_coins": 0.8714,
+    "pistol3d_vs_belt_buckle": 0.9808,
+    "pistol3d_vs_keys": 0.978,
+    "pistol3d_vs_none": 0.957,
+    "pistol3d_vs_phone_case": 0.9802,
+    "pistol3d_vs_powerbank_box": 0.9672,
+    "pistol3d_vs_wallet_coins": 0.9854
+   },
+   "screening_ready": false
+  },
+  "fusion_late": {
+   "auroc": 0.9476111111111111,
+   "ci95": [
+    0.930973388353064,
+    0.9622690984290424
+   ],
+   "leakage_masked_auroc": 0.6325888888888889,
+   "test_sensitivity_at_train_threshold": 0.88,
+   "false_alarm_by_class": {
+    "belt_buckle": 0.24,
+    "keys": 0.12,
+    "none": 0.31,
+    "phone_case": 0.02,
+    "powerbank_box": 0.05,
+    "wallet_coins": 0.1
+   },
+   "pairwise": {
+    "knife_ceramic_vs_belt_buckle": 0.8581,
+    "knife_ceramic_vs_keys": 0.9091,
+    "knife_ceramic_vs_none": 0.8697,
+    "knife_ceramic_vs_phone_case": 0.9917,
+    "knife_ceramic_vs_powerbank_box": 0.967,
+    "knife_ceramic_vs_wallet_coins": 0.9258,
+    "knife_metal_vs_belt_buckle": 0.9128,
+    "knife_metal_vs_keys": 0.9489,
+    "knife_metal_vs_none": 0.9212,
+    "knife_metal_vs_phone_case": 0.9949,
+    "knife_metal_vs_powerbank_box": 0.981,
+    "knife_metal_vs_wallet_coins": 0.962,
+    "pistol3d_vs_belt_buckle": 0.942,
+    "pistol3d_vs_keys": 0.9637,
+    "pistol3d_vs_none": 0.9485,
+    "pistol3d_vs_phone_case": 0.9977,
+    "pistol3d_vs_powerbank_box": 0.9886,
+    "pistol3d_vs_wallet_coins": 0.9743
+   },
+   "screening_ready": false
+  },
+  "image_bound": {
+   "learner": "image_L2",
+   "auroc": 0.9521833333333334,
+   "ci95": [
+    0.9366373032801608,
+    0.9667532842905636
+   ],
+   "leakage_masked_auroc": 0.5137888888888889,
+   "decision": "physically_promising",
+   "screening_ready": false
+  },
+  "fusion_bound": {
+   "learner": "fusion_late",
+   "auroc": 0.9476111111111111,
+   "ci95": [
+    0.930973388353064,
+    0.9622690984290424
+   ],
+   "leakage_masked_auroc": 0.6325888888888889,
+   "decision": "FLAGGED_LEAKAGE",
+   "screening_ready": false
+  },
+  "md_bound": {
+   "auroc": 0.6557944444444445,
+   "ci95": [
+    0.6158091235514201,
+    0.6937158732465994
+   ],
+   "decision": "not_supported",
+   "screening_ready": false
+  }
+ },
+ "T2_pistol_vs_nonweapon": {
+  "image_L1": {
+   "auroc": 0.9849666666666667,
+   "ci95": [
+    0.9760752391609273,
+    0.992474550369439
+   ],
+   "leakage_masked_auroc": 0.49393333333333334,
+   "test_sensitivity_at_train_threshold": 0.92,
+   "false_alarm_by_class": {
+    "belt_buckle": 0.01,
+    "keys": 0.04,
+    "none": 0.0,
+    "phone_case": 0.06,
+    "powerbank_box": 0.16,
+    "wallet_coins": 0.03
+   },
+   "pairwise": {
+    "pistol3d_vs_belt_buckle": 0.9962,
+    "pistol3d_vs_keys": 0.9896,
+    "pistol3d_vs_none": 0.9967,
+    "pistol3d_vs_phone_case": 0.9832,
+    "pistol3d_vs_powerbank_box": 0.9492,
+    "pistol3d_vs_wallet_coins": 0.9949
+   },
+   "screening_ready": true
+  },
+  "image_L2": {
+   "auroc": 0.9792666666666666,
+   "ci95": [
+    0.9697388367636982,
+    0.9874055701143367
+   ],
+   "leakage_masked_auroc": 0.4644,
+   "test_sensitivity_at_train_threshold": 0.9,
+   "false_alarm_by_class": {
+    "belt_buckle": 0.0,
+    "keys": 0.07,
+    "none": 0.0,
+    "phone_case": 0.0,
+    "powerbank_box": 0.24,
+    "wallet_coins": 0.02
+   },
+   "pairwise": {
+    "pistol3d_vs_belt_buckle": 0.9992,
+    "pistol3d_vs_keys": 0.9842,
+    "pistol3d_vs_none": 1.0,
+    "pistol3d_vs_phone_case": 0.9854,
+    "pistol3d_vs_powerbank_box": 0.9153,
+    "pistol3d_vs_wallet_coins": 0.9915
+   },
+   "screening_ready": false
+  },
+  "metal_detector": {
+   "auroc": 0.9266166666666666,
+   "ci95": [
+    0.9056201390568459,
+    0.9456723068161149
+   ],
+   "leakage_masked_auroc": null,
+   "test_sensitivity_at_train_threshold": 0.91,
+   "false_alarm_by_class": {
+    "belt_buckle": 1.0,
+    "keys": 0.0,
+    "none": 0.0,
+    "phone_case": 0.0,
+    "powerbank_box": 0.12,
+    "wallet_coins": 0.0
+   },
+   "pairwise": {
+    "pistol3d_vs_belt_buckle": 0.5883,
+    "pistol3d_vs_keys": 1.0,
+    "pistol3d_vs_none": 1.0,
+    "pistol3d_vs_phone_case": 0.9995,
+    "pistol3d_vs_powerbank_box": 0.9719,
+    "pistol3d_vs_wallet_coins": 1.0
+   },
+   "screening_ready": false
+  },
+  "fusion_early": {
+   "auroc": 0.9987,
+   "ci95": [
+    0.9971678897111158,
+    0.9996844145281645
+   ],
+   "leakage_masked_auroc": 0.8682,
+   "test_sensitivity_at_train_threshold": 0.9,
+   "false_alarm_by_class": {
+    "belt_buckle": 0.0,
+    "keys": 0.0,
+    "none": 0.0,
+    "phone_case": 0.0,
+    "powerbank_box": 0.0,
+    "wallet_coins": 0.0
+   },
+   "pairwise": {
+    "pistol3d_vs_belt_buckle": 0.9959,
+    "pistol3d_vs_keys": 1.0,
+    "pistol3d_vs_none": 1.0,
+    "pistol3d_vs_phone_case": 1.0,
+    "pistol3d_vs_powerbank_box": 0.9963,
+    "pistol3d_vs_wallet_coins": 1.0
+   },
+   "screening_ready": true
+  },
+  "fusion_late": {
+   "auroc": 0.9923333333333333,
+   "ci95": [
+    0.9843277167206196,
+    0.9983762225501487
+   ],
+   "leakage_masked_auroc": 0.9249666666666667,
+   "test_sensitivity_at_train_threshold": 0.9,
+   "false_alarm_by_class": {
+    "belt_buckle": 0.0,
+    "keys": 0.0,
+    "none": 0.0,
+    "phone_case": 0.0,
+    "powerbank_box": 0.05,
+    "wallet_coins": 0.0
+   },
+   "pairwise": {
+    "pistol3d_vs_belt_buckle": 0.979,
+    "pistol3d_vs_keys": 0.9989,
+    "pistol3d_vs_none": 1.0,
+    "pistol3d_vs_phone_case": 0.9992,
+    "pistol3d_vs_powerbank_box": 0.9773,
+    "pistol3d_vs_wallet_coins": 0.9996
+   },
+   "screening_ready": true
+  },
+  "image_bound": {
+   "learner": "image_L1",
+   "auroc": 0.9849666666666667,
+   "ci95": [
+    0.9760752391609273,
+    0.992474550369439
+   ],
+   "leakage_masked_auroc": 0.49393333333333334,
+   "decision": "physically_promising",
+   "screening_ready": true
+  },
+  "fusion_bound": {
+   "learner": "fusion_early",
+   "auroc": 0.9987,
+   "ci95": [
+    0.9971678897111158,
+    0.9996844145281645
+   ],
+   "leakage_masked_auroc": 0.8682,
+   "decision": "FLAGGED_LEAKAGE",
+   "screening_ready": true
+  },
+  "md_bound": {
+   "auroc": 0.9266166666666666,
+   "ci95": [
+    0.9056201390568459,
+    0.9456723068161149
+   ],
+   "decision": "physically_promising",
+   "screening_ready": false
+  }
+ },
+ "T3_knives_vs_nonweapon": {
+  "image_L1": {
+   "auroc": 0.8361166666666666,
+   "ci95": [
+    0.8032453860348315,
+    0.8670753158213823
+   ],
+   "leakage_masked_auroc": 0.49595,
+   "test_sensitivity_at_train_threshold": 0.84,
+   "false_alarm_by_class": {
+    "belt_buckle": 0.36,
+    "keys": 0.35,
+    "none": 0.34,
+    "phone_case": 0.29,
+    "powerbank_box": 0.37,
+    "wallet_coins": 0.31
+   },
+   "pairwise": {
+    "knife_ceramic_vs_belt_buckle": 0.809,
+    "knife_ceramic_vs_keys": 0.7941,
+    "knife_ceramic_vs_none": 0.8255,
+    "knife_ceramic_vs_phone_case": 0.8166,
+    "knife_ceramic_vs_powerbank_box": 0.782,
+    "knife_ceramic_vs_wallet_coins": 0.8256,
+    "knife_metal_vs_belt_buckle": 0.867,
+    "knife_metal_vs_keys": 0.8523,
+    "knife_metal_vs_none": 0.8784,
+    "knife_metal_vs_phone_case": 0.8676,
+    "knife_metal_vs_powerbank_box": 0.8391,
+    "knife_metal_vs_wallet_coins": 0.8762
+   },
+   "screening_ready": false
+  },
+  "image_L2": {
+   "auroc": 0.9514916666666666,
+   "ci95": [
+    0.934549580169902,
+    0.9662948658135608
+   ],
+   "leakage_masked_auroc": 0.49225833333333335,
+   "test_sensitivity_at_train_threshold": 0.87,
+   "false_alarm_by_class": {
+    "belt_buckle": 0.09,
+    "keys": 0.18,
+    "none": 0.07,
+    "phone_case": 0.02,
+    "powerbank_box": 0.07,
+    "wallet_coins": 0.18
+   },
+   "pairwise": {
+    "knife_ceramic_vs_belt_buckle": 0.9392,
+    "knife_ceramic_vs_keys": 0.8997,
+    "knife_ceramic_vs_none": 0.9096,
+    "knife_ceramic_vs_phone_case": 0.9839,
+    "knife_ceramic_vs_powerbank_box": 0.964,
+    "knife_ceramic_vs_wallet_coins": 0.9128,
+    "knife_metal_vs_belt_buckle": 0.9723,
+    "knife_metal_vs_keys": 0.9451,
+    "knife_metal_vs_none": 0.9617,
+    "knife_metal_vs_phone_case": 0.9927,
+    "knife_metal_vs_powerbank_box": 0.9811,
+    "knife_metal_vs_wallet_coins": 0.9558
+   },
+   "screening_ready": true
+  },
+  "metal_detector": {
+   "auroc": 0.7046083333333333,
+   "ci95": [
+    0.6653577453774133,
+    0.7486196575894356
+   ],
+   "leakage_masked_auroc": null,
+   "test_sensitivity_at_train_threshold": 0.92,
+   "false_alarm_by_class": {
+    "belt_buckle": 0.71,
+    "keys": 0.88,
+    "none": 1.0,
+    "phone_case": 0.55,
+    "powerbank_box": 0.55,
+    "wallet_coins": 0.97
+   },
+   "pairwise": {
+    "knife_ceramic_vs_belt_buckle": 1.0,
+    "knife_ceramic_vs_keys": 1.0,
+    "knife_ceramic_vs_none": 0.4804,
+    "knife_ceramic_vs_phone_case": 1.0,
+    "knife_ceramic_vs_powerbank_box": 1.0,
+    "knife_ceramic_vs_wallet_coins": 1.0,
+    "knife_metal_vs_belt_buckle": 0.6398,
+    "knife_metal_vs_keys": 0.4545,
+    "knife_metal_vs_none": 0.0,
+    "knife_metal_vs_phone_case": 0.7886,
+    "knife_metal_vs_powerbank_box": 0.8105,
+    "knife_metal_vs_wallet_coins": 0.2815
+   },
+   "screening_ready": false
+  },
+  "fusion_early": {
+   "auroc": 0.884525,
+   "ci95": [
+    0.8544853927705656,
+    0.910367966001182
+   ],
+   "leakage_masked_auroc": 0.627725,
+   "test_sensitivity_at_train_threshold": 0.865,
+   "false_alarm_by_class": {
+    "belt_buckle": 0.19,
+    "keys": 0.29,
+    "none": 0.65,
+    "phone_case": 0.27,
+    "powerbank_box": 0.25,
+    "wallet_coins": 0.34
+   },
+   "pairwise": {
+    "knife_ceramic_vs_belt_buckle": 0.9652,
+    "knife_ceramic_vs_keys": 0.9376,
+    "knife_ceramic_vs_none": 0.8571,
+    "knife_ceramic_vs_phone_case": 0.9497,
+    "knife_ceramic_vs_powerbank_box": 0.9545,
+    "knife_ceramic_vs_wallet_coins": 0.9366,
+    "knife_metal_vs_belt_buckle": 0.8921,
+    "knife_metal_vs_keys": 0.8484,
+    "knife_metal_vs_none": 0.6956,
+    "knife_metal_vs_phone_case": 0.8669,
+    "knife_metal_vs_powerbank_box": 0.8787,
+    "knife_metal_vs_wallet_coins": 0.8319
+   },
+   "screening_ready": false
+  },
+  "fusion_late": {
+   "auroc": 0.9591333333333333,
+   "ci95": [
+    0.9446875929624058,
+    0.972353090708891
+   ],
+   "leakage_masked_auroc": 0.6682916666666666,
+   "test_sensitivity_at_train_threshold": 0.89,
+   "false_alarm_by_class": {
+    "belt_buckle": 0.04,
+    "keys": 0.13,
+    "none": 0.45,
+    "phone_case": 0.01,
+    "powerbank_box": 0.02,
+    "wallet_coins": 0.14
+   },
+   "pairwise": {
+    "knife_ceramic_vs_belt_buckle": 0.9924,
+    "knife_ceramic_vs_keys": 0.9674,
+    "knife_ceramic_vs_none": 0.9076,
+    "knife_ceramic_vs_phone_case": 0.9976,
+    "knife_ceramic_vs_powerbank_box": 0.9946,
+    "knife_ceramic_vs_wallet_coins": 0.9671,
+    "knife_metal_vs_belt_buckle": 0.9695,
+    "knife_metal_vs_keys": 0.9292,
+    "knife_metal_vs_none": 0.8716,
+    "knife_metal_vs_phone_case": 0.9922,
+    "knife_metal_vs_powerbank_box": 0.9866,
+    "knife_metal_vs_wallet_coins": 0.9338
+   },
+   "screening_ready": false
+  },
+  "image_bound": {
+   "learner": "image_L2",
+   "auroc": 0.9514916666666666,
+   "ci95": [
+    0.934549580169902,
+    0.9662948658135608
+   ],
+   "leakage_masked_auroc": 0.49225833333333335,
+   "decision": "physically_promising",
+   "screening_ready": true
+  },
+  "fusion_bound": {
+   "learner": "fusion_late",
+   "auroc": 0.9591333333333333,
+   "ci95": [
+    0.9446875929624058,
+    0.972353090708891
+   ],
+   "leakage_masked_auroc": 0.6682916666666666,
+   "decision": "FLAGGED_LEAKAGE",
+   "screening_ready": false
+  },
+  "md_bound": {
+   "auroc": 0.7046083333333333,
+   "ci95": [
+    0.6653577453774133,
+    0.7486196575894356
+   ],
+   "decision": "uncertain",
+   "screening_ready": false
+  }
+ }
+}

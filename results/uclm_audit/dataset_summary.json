@@ -1,0 +1,72 @@
+{
+  "status": "real_dataset_audited",
+  "archive": "data/UCLM_Thermal_Imaging_Dataset.zip",
+  "archive_bytes": 59165201,
+  "archive_sha256": "ea0261c1f07156cf236ac20ff2e1d58e751ee287aeb4f6edde8b8f711734a96d",
+  "recordings": 60,
+  "recording_class_counts": {
+    "1": 32,
+    "0": 28
+  },
+  "decoded_frames": 7045,
+  "annotation_frames": 7045,
+  "annotated_instances": 12182,
+  "class_instance_counts": {
+    "Handgun": 3396,
+    "Person": 6263,
+    "Smartphone": 2132,
+    "Keys": 391
+  },
+  "handgun_annotated_frames": 3396,
+  "empty_annotation_frames": 782,
+  "quality_issue_counts": {},
+  "video_metadata_variants": [
+    {
+      "width": 750,
+      "height": 1000,
+      "codec": "h264",
+      "pixel_format": "yuv420p"
+    },
+    {
+      "width": 750,
+      "height": 1000,
+      "codec": "mpeg4",
+      "pixel_format": "yuv420p"
+    }
+  ],
+  "frame_alignment_status": {
+    "count_matching_recordings": 60,
+    "max_timestamp_difference_s": 0.16000000000000014,
+    "association": "JSON video order matched to decode order; equal counts and plausible overlays do not prove annotation temporal accuracy",
+    "timestamp_offset_recordings": [
+      {
+        "recording_id": "UCLM_Thermal_Imaging_Dataset/Handgun/L1_I1_M_NC_BDP_T0_V0_PC_1",
+        "max_abs_difference_s": 0.16000000000000014
+      },
+      {
+        "recording_id": "UCLM_Thermal_Imaging_Dataset/No_Gun/L1_I1_M_NC_O_V0_PC_1",
+        "max_abs_difference_s": 0.16000000000000014
+      }
+    ]
+  },
+  "subject_ids": "not supplied; not inferred from filename I1 token",
+  "sessions": "unknown; date_captured values are annotation-export-like timestamps, not verified acquisition sessions",
+  "coordinate_contract": "publisher xywh; stored values checked on exported video; MATLAB 1-based versus 0-based origin not explicitly defined, potential one-pixel convention uncertainty",
+  "data_type": "colorized encoded thermal video; no radiometric temperature calibration established",
+  "task_semantics": "publisher object-region and Person annotations; visual overlay checks needed; does not establish concealed weapon identity under arbitrary clothing",
+  "audit_seconds": 16.816352125024423,
+  "software": {
+    "av": "16.0.1",
+    "numpy": "2.3.3"
+  },
+  "duplicate_screen": {
+    "all_decoded_frame_hash_count": 7045,
+    "within_recording_repeated_rgb_hashes": 0,
+    "cross_recording_exact_rgb_groups": 0,
+    "near_duplicate_sample_count": 720,
+    "sampling": "12 evenly spaced decode indices per video (or all if fewer)",
+    "candidate_definition": "64bit dHash hamming <=4 AND mean absolute 32x32 grayscale difference <=3/255",
+    "near_duplicate_cross_recording_candidates": 71,
+    "limitations": "Screening heuristic; similar thermal subjects/background can match. Candidate absence does not establish independent subjects/sessions or eliminate unsampled near duplicates."
+  }
+}

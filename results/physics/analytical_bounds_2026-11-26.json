@@ -1,0 +1,548 @@
+{
+ "magnetic_inductive": {
+  "ref_0.45m": [
+   {
+    "range_m": 1.0,
+    "radius_ratio": 2.2222222222222223,
+    "passive_field_atten": 10.973936899862828,
+    "passive_field_drop_db": -20.80724917347938,
+    "passive_grad_atten": 24.386526444139616,
+    "passive_grad_drop_db": -27.742998897972505,
+    "active_emi_voltage_atten": 120.42729108217095,
+    "active_emi_voltage_drop_db": -41.61449834695876,
+    "required_tx_power_multiplier": 14502.732437389932
+   },
+   {
+    "range_m": 2.0,
+    "radius_ratio": 4.444444444444445,
+    "passive_field_atten": 87.79149519890262,
+    "passive_field_drop_db": -38.86904891331825,
+    "passive_grad_atten": 390.18442310623385,
+    "passive_grad_drop_db": -51.825398551091,
+    "active_emi_voltage_atten": 7707.346629258941,
+    "active_emi_voltage_drop_db": -77.7380978266365,
+    "required_tx_power_multiplier": 59403192.06354916
+   },
+   {
+    "range_m": 8.0,
+    "radius_ratio": 17.77777777777778,
+    "passive_field_atten": 5618.655692729768,
+    "passive_field_drop_db": -74.992648392996,
+    "passive_grad_atten": 99887.21231519587,
+    "passive_grad_drop_db": -99.99019785732798,
+    "active_emi_voltage_atten": 31569291.793444622,
+    "active_emi_voltage_drop_db": -149.985296785992,
+    "required_tx_power_multiplier": 996620184339650.0
+   },
+   {
+    "range_m": 15.0,
+    "radius_ratio": 33.333333333333336,
+    "passive_field_atten": 37037.037037037044,
+    "passive_field_drop_db": -91.37272471682026,
+    "passive_grad_atten": 1234567.9012345683,
+    "passive_grad_drop_db": -121.830299622427,
+    "active_emi_voltage_atten": 1371742112.482854,
+    "active_emi_voltage_drop_db": -182.74544943364052,
+    "required_tx_power_multiplier": 1.8816764231589225e+18
+   },
+   {
+    "range_m": 25.0,
+    "radius_ratio": 55.55555555555556,
+    "passive_field_atten": 171467.76406035665,
+    "passive_field_drop_db": -104.68364969380163,
+    "passive_grad_atten": 9525986.892242037,
+    "passive_grad_drop_db": -139.5781995917355,
+    "active_emi_voltage_atten": 29401194111.858143,
+    "active_emi_voltage_drop_db": -209.36729938760325,
+    "required_tx_power_multiplier": 8.644302152031619e+20
+   }
+  ],
+  "ref_1m": [
+   {
+    "range_m": 1.0,
+    "radius_ratio": 1.0,
+    "passive_field_atten": 1.0,
+    "passive_field_drop_db": -0.0,
+    "passive_grad_atten": 1.0,
+    "passive_grad_drop_db": -0.0,
+    "active_emi_voltage_atten": 1.0,
+    "active_emi_voltage_drop_db": -0.0,
+    "required_tx_power_multiplier": 1.0
+   },
+   {
+    "range_m": 2.0,
+    "radius_ratio": 2.0,
+    "passive_field_atten": 8.0,
+    "passive_field_drop_db": -18.06179973983887,
+    "passive_grad_atten": 16.0,
+    "passive_grad_drop_db": -24.082399653118497,
+    "active_emi_voltage_atten": 64.0,
+    "active_emi_voltage_drop_db": -36.12359947967774,
+    "required_tx_power_multiplier": 4096.0
+   },
+   {
+    "range_m": 8.0,
+    "radius_ratio": 8.0,
+    "passive_field_atten": 512.0,
+    "passive_field_drop_db": -54.18539921951662,
+    "passive_grad_atten": 4096.0,
+    "passive_grad_drop_db": -72.24719895935549,
+    "active_emi_voltage_atten": 262144.0,
+    "active_emi_voltage_drop_db": -108.37079843903324,
+    "required_tx_power_multiplier": 68719476736.0
+   },
+   {
+    "range_m": 15.0,
+    "radius_ratio": 15.0,
+    "passive_field_atten": 3375.0,
+    "passive_field_drop_db": -70.56547554334087,
+    "passive_grad_atten": 50625.0,
+    "passive_grad_drop_db": -94.08730072445451,
+    "active_emi_voltage_atten": 11390625.0,
+    "active_emi_voltage_drop_db": -141.13095108668173,
+    "required_tx_power_multiplier": 129746337890625.0
+   },
+   {
+    "range_m": 25.0,
+    "radius_ratio": 25.0,
+    "passive_field_atten": 15625.0,
+    "passive_field_drop_db": -83.87640052032225,
+    "passive_grad_atten": 390625.0,
+    "passive_grad_drop_db": -111.83520069376301,
+    "active_emi_voltage_atten": 244140625.0,
+    "active_emi_voltage_drop_db": -167.7528010406445,
+    "required_tx_power_multiplier": 5.960464477539062e+16
+   }
+  ]
+ },
+ "interferometric_pmmw": {
+  "35GHz": {
+   "aperture_m": 1.0,
+   "wavelength_mm": 8.5654988,
+   "nyquist_receivers": 54519.85274662731,
+   "diffraction_spot_m": {
+    "8m": 0.0685239904,
+    "15m": 0.128482482,
+    "25m": 0.21413747
+   },
+   "thinning_sweep": [
+    {
+     "n_receivers": 100,
+     "fill_factor": 0.001834194242320036,
+     "fill_factor_pct": 0.18341942423200358,
+     "netd_penalty_factor": 545.198527466273,
+     "effective_netd_if_filled_0p1K": 54.51985274662731
+    },
+    {
+     "n_receivers": 500,
+     "fill_factor": 0.009170971211600178,
+     "fill_factor_pct": 0.9170971211600178,
+     "netd_penalty_factor": 109.03970549325462,
+     "effective_netd_if_filled_0p1K": 10.903970549325463
+    },
+    {
+     "n_receivers": 1000,
+     "fill_factor": 0.018341942423200357,
+     "fill_factor_pct": 1.8341942423200357,
+     "netd_penalty_factor": 54.51985274662731,
+     "effective_netd_if_filled_0p1K": 5.451985274662731
+    }
+   ]
+  },
+  "94GHz": {
+   "aperture_m": 1.0,
+   "wavelength_mm": 3.189281468085106,
+   "nyquist_receivers": 393255.03581159096,
+   "diffraction_spot_m": {
+    "8m": 0.02551425174468085,
+    "15m": 0.04783922202127659,
+    "25m": 0.07973203670212765
+   },
+   "thinning_sweep": [
+    {
+     "n_receivers": 100,
+     "fill_factor": 0.0002542879070667772,
+     "fill_factor_pct": 0.025428790706677723,
+     "netd_penalty_factor": 3932.5503581159096,
+     "effective_netd_if_filled_0p1K": 393.255035811591
+    },
+    {
+     "n_receivers": 500,
+     "fill_factor": 0.0012714395353338862,
+     "fill_factor_pct": 0.12714395353338862,
+     "netd_penalty_factor": 786.510071623182,
+     "effective_netd_if_filled_0p1K": 78.6510071623182
+    },
+    {
+     "n_receivers": 1000,
+     "fill_factor": 0.0025428790706677725,
+     "fill_factor_pct": 0.25428790706677723,
+     "netd_penalty_factor": 393.255035811591,
+     "effective_netd_if_filled_0p1K": 39.3255035811591
+    }
+   ]
+  }
+ },
+ "screening_operations": {
+  "scenario": {
+   "n_entrants": 600,
+   "window_min": 20.0,
+   "arrival_rate_pax_min": 30.0,
+   "mu1_pax_per_min": 30.0,
+   "s_fixed_secondary": 2
+  },
+  "queueing": {
+   "Tsec_30s": [
+    {
+     "far": 0.01,
+     "blocked_throughput_pax_min": 26.086956521739133,
+     "blocked_clear_time_min": 22.999999999999996,
+     "required_secondary_officers_exact": 0.15,
+     "required_secondary_officers_ceil": 1,
+     "decoupled_s2_throughput_pax_min": 30.0,
+     "decoupled_s2_cleared_20min": 600.0,
+     "decoupled_s2_queued_outside_after_20min": 0.0,
+     "max_viable_far_for_s2": 0.13333333333333333
+    },
+    {
+     "far": 0.05,
+     "blocked_throughput_pax_min": 17.142857142857142,
+     "blocked_clear_time_min": 35.0,
+     "required_secondary_officers_exact": 0.75,
+     "required_secondary_officers_ceil": 1,
+     "decoupled_s2_throughput_pax_min": 30.0,
+     "decoupled_s2_cleared_20min": 600.0,
+     "decoupled_s2_queued_outside_after_20min": 0.0,
+     "max_viable_far_for_s2": 0.13333333333333333
+    },
+    {
+     "far": 0.1,
+     "blocked_throughput_pax_min": 11.999999999999998,
+     "blocked_clear_time_min": 50.00000000000001,
+     "required_secondary_officers_exact": 1.5,
+     "required_secondary_officers_ceil": 2,
+     "decoupled_s2_throughput_pax_min": 30.0,
+     "decoupled_s2_cleared_20min": 600.0,
+     "decoupled_s2_queued_outside_after_20min": 0.0,
+     "max_viable_far_for_s2": 0.13333333333333333
+    },
+    {
+     "far": 0.2,
+     "blocked_throughput_pax_min": 7.5,
+     "blocked_clear_time_min": 80.0,
+     "required_secondary_officers_exact": 3.0,
+     "required_secondary_officers_ceil": 3,
+     "decoupled_s2_throughput_pax_min": 20.0,
+     "decoupled_s2_cleared_20min": 400.0,
+     "decoupled_s2_queued_outside_after_20min": 200.0,
+     "max_viable_far_for_s2": 0.13333333333333333
+    },
+    {
+     "far": 0.35,
+     "blocked_throughput_pax_min": 4.800000000000001,
+     "blocked_clear_time_min": 124.99999999999999,
+     "required_secondary_officers_exact": 5.25,
+     "required_secondary_officers_ceil": 6,
+     "decoupled_s2_throughput_pax_min": 11.428571428571429,
+     "decoupled_s2_cleared_20min": 228.57142857142858,
+     "decoupled_s2_queued_outside_after_20min": 371.42857142857144,
+     "max_viable_far_for_s2": 0.13333333333333333
+    },
+    {
+     "far": 0.5,
+     "blocked_throughput_pax_min": 3.5294117647058822,
+     "blocked_clear_time_min": 170.0,
+     "required_secondary_officers_exact": 7.5,
+     "required_secondary_officers_ceil": 8,
+     "decoupled_s2_throughput_pax_min": 8.0,
+     "decoupled_s2_cleared_20min": 160.0,
+     "decoupled_s2_queued_outside_after_20min": 440.0,
+     "max_viable_far_for_s2": 0.13333333333333333
+    },
+    {
+     "far": 0.75,
+     "blocked_throughput_pax_min": 2.4489795918367347,
+     "blocked_clear_time_min": 245.0,
+     "required_secondary_officers_exact": 11.25,
+     "required_secondary_officers_ceil": 12,
+     "decoupled_s2_throughput_pax_min": 5.333333333333333,
+     "decoupled_s2_cleared_20min": 106.66666666666666,
+     "decoupled_s2_queued_outside_after_20min": 493.33333333333337,
+     "max_viable_far_for_s2": 0.13333333333333333
+    }
+   ],
+   "Tsec_45s": [
+    {
+     "far": 0.01,
+     "blocked_throughput_pax_min": 24.489795918367346,
+     "blocked_clear_time_min": 24.5,
+     "required_secondary_officers_exact": 0.22499999999999998,
+     "required_secondary_officers_ceil": 1,
+     "decoupled_s2_throughput_pax_min": 30.0,
+     "decoupled_s2_cleared_20min": 600.0,
+     "decoupled_s2_queued_outside_after_20min": 0.0,
+     "max_viable_far_for_s2": 0.08888888888888889
+    },
+    {
+     "far": 0.05,
+     "blocked_throughput_pax_min": 14.117647058823529,
+     "blocked_clear_time_min": 42.5,
+     "required_secondary_officers_exact": 1.125,
+     "required_secondary_officers_ceil": 2,
+     "decoupled_s2_throughput_pax_min": 30.0,
+     "decoupled_s2_cleared_20min": 600.0,
+     "decoupled_s2_queued_outside_after_20min": 0.0,
+     "max_viable_far_for_s2": 0.08888888888888889
+    },
+    {
+     "far": 0.1,
+     "blocked_throughput_pax_min": 9.23076923076923,
+     "blocked_clear_time_min": 65.0,
+     "required_secondary_officers_exact": 2.25,
+     "required_secondary_officers_ceil": 3,
+     "decoupled_s2_throughput_pax_min": 26.666666666666664,
+     "decoupled_s2_cleared_20min": 533.3333333333333,
+     "decoupled_s2_queued_outside_after_20min": 66.66666666666674,
+     "max_viable_far_for_s2": 0.08888888888888889
+    },
+    {
+     "far": 0.2,
+     "blocked_throughput_pax_min": 5.454545454545454,
+     "blocked_clear_time_min": 110.00000000000001,
+     "required_secondary_officers_exact": 4.5,
+     "required_secondary_officers_ceil": 5,
+     "decoupled_s2_throughput_pax_min": 13.333333333333332,
+     "decoupled_s2_cleared_20min": 266.66666666666663,
+     "decoupled_s2_queued_outside_after_20min": 333.33333333333337,
+     "max_viable_far_for_s2": 0.08888888888888889
+    },
+    {
+     "far": 0.35,
+     "blocked_throughput_pax_min": 3.3802816901408455,
+     "blocked_clear_time_min": 177.49999999999997,
+     "required_secondary_officers_exact": 7.875,
+     "required_secondary_officers_ceil": 8,
+     "decoupled_s2_throughput_pax_min": 7.61904761904762,
+     "decoupled_s2_cleared_20min": 152.3809523809524,
+     "decoupled_s2_queued_outside_after_20min": 447.6190476190476,
+     "max_viable_far_for_s2": 0.08888888888888889
+    },
+    {
+     "far": 0.5,
+     "blocked_throughput_pax_min": 2.4489795918367347,
+     "blocked_clear_time_min": 245.0,
+     "required_secondary_officers_exact": 11.25,
+     "required_secondary_officers_ceil": 12,
+     "decoupled_s2_throughput_pax_min": 5.333333333333333,
+     "decoupled_s2_cleared_20min": 106.66666666666666,
+     "decoupled_s2_queued_outside_after_20min": 493.33333333333337,
+     "max_viable_far_for_s2": 0.08888888888888889
+    },
+    {
+     "far": 0.75,
+     "blocked_throughput_pax_min": 1.6783216783216783,
+     "blocked_clear_time_min": 357.5,
+     "required_secondary_officers_exact": 16.875,
+     "required_secondary_officers_ceil": 17,
+     "decoupled_s2_throughput_pax_min": 3.5555555555555554,
+     "decoupled_s2_cleared_20min": 71.11111111111111,
+     "decoupled_s2_queued_outside_after_20min": 528.8888888888889,
+     "max_viable_far_for_s2": 0.08888888888888889
+    }
+   ],
+   "Tsec_60s": [
+    {
+     "far": 0.01,
+     "blocked_throughput_pax_min": 23.076923076923077,
+     "blocked_clear_time_min": 26.0,
+     "required_secondary_officers_exact": 0.3,
+     "required_secondary_officers_ceil": 1,
+     "decoupled_s2_throughput_pax_min": 30.0,
+     "decoupled_s2_cleared_20min": 600.0,
+     "decoupled_s2_queued_outside_after_20min": 0.0,
+     "max_viable_far_for_s2": 0.06666666666666667
+    },
+    {
+     "far": 0.05,
+     "blocked_throughput_pax_min": 11.999999999999998,
+     "blocked_clear_time_min": 50.00000000000001,
+     "required_secondary_officers_exact": 1.5,
+     "required_secondary_officers_ceil": 2,
+     "decoupled_s2_throughput_pax_min": 30.0,
+     "decoupled_s2_cleared_20min": 600.0,
+     "decoupled_s2_queued_outside_after_20min": 0.0,
+     "max_viable_far_for_s2": 0.06666666666666667
+    },
+    {
+     "far": 0.1,
+     "blocked_throughput_pax_min": 7.5,
+     "blocked_clear_time_min": 80.0,
+     "required_secondary_officers_exact": 3.0,
+     "required_secondary_officers_ceil": 3,
+     "decoupled_s2_throughput_pax_min": 20.0,
+     "decoupled_s2_cleared_20min": 400.0,
+     "decoupled_s2_queued_outside_after_20min": 200.0,
+     "max_viable_far_for_s2": 0.06666666666666667
+    },
+    {
+     "far": 0.2,
+     "blocked_throughput_pax_min": 4.285714285714286,
+     "blocked_clear_time_min": 140.0,
+     "required_secondary_officers_exact": 6.0,
+     "required_secondary_officers_ceil": 6,
+     "decoupled_s2_throughput_pax_min": 10.0,
+     "decoupled_s2_cleared_20min": 200.0,
+     "decoupled_s2_queued_outside_after_20min": 400.0,
+     "max_viable_far_for_s2": 0.06666666666666667
+    },
+    {
+     "far": 0.35,
+     "blocked_throughput_pax_min": 2.608695652173913,
+     "blocked_clear_time_min": 230.0,
+     "required_secondary_officers_exact": 10.5,
+     "required_secondary_officers_ceil": 11,
+     "decoupled_s2_throughput_pax_min": 5.714285714285714,
+     "decoupled_s2_cleared_20min": 114.28571428571429,
+     "decoupled_s2_queued_outside_after_20min": 485.7142857142857,
+     "max_viable_far_for_s2": 0.06666666666666667
+    },
+    {
+     "far": 0.5,
+     "blocked_throughput_pax_min": 1.875,
+     "blocked_clear_time_min": 320.0,
+     "required_secondary_officers_exact": 15.0,
+     "required_secondary_officers_ceil": 15,
+     "decoupled_s2_throughput_pax_min": 4.0,
+     "decoupled_s2_cleared_20min": 80.0,
+     "decoupled_s2_queued_outside_after_20min": 520.0,
+     "max_viable_far_for_s2": 0.06666666666666667
+    },
+    {
+     "far": 0.75,
+     "blocked_throughput_pax_min": 1.2765957446808511,
+     "blocked_clear_time_min": 470.0,
+     "required_secondary_officers_exact": 22.5,
+     "required_secondary_officers_ceil": 23,
+     "decoupled_s2_throughput_pax_min": 2.6666666666666665,
+     "decoupled_s2_cleared_20min": 53.33333333333333,
+     "decoupled_s2_queued_outside_after_20min": 546.6666666666666,
+     "max_viable_far_for_s2": 0.06666666666666667
+    }
+   ]
+  },
+  "bayesian_ppv": [
+   {
+    "prevalence": 0.0001,
+    "tpr": 0.9,
+    "far": 0.01,
+    "ppv": 0.008920606601248885,
+    "ppv_pct": 0.8920606601248885,
+    "false_alarms_per_true_threat": 111.10000000000001
+   },
+   {
+    "prevalence": 0.0001,
+    "tpr": 0.9,
+    "far": 0.05,
+    "ppv": 0.0017969451931716081,
+    "ppv_pct": 0.17969451931716082,
+    "false_alarms_per_true_threat": 555.5
+   },
+   {
+    "prevalence": 0.0001,
+    "tpr": 0.9,
+    "far": 0.1,
+    "ppv": 0.0008992805755395683,
+    "ppv_pct": 0.08992805755395683,
+    "false_alarms_per_true_threat": 1111.0
+   },
+   {
+    "prevalence": 0.0001,
+    "tpr": 0.9,
+    "far": 0.2,
+    "ppv": 0.00044984255510571296,
+    "ppv_pct": 0.044984255510571294,
+    "false_alarms_per_true_threat": 2222.0
+   },
+   {
+    "prevalence": 0.0001,
+    "tpr": 0.9,
+    "far": 0.35,
+    "ppv": 0.00025710245532844844,
+    "ppv_pct": 0.025710245532844844,
+    "false_alarms_per_true_threat": 3888.4999999999995
+   },
+   {
+    "prevalence": 0.0001,
+    "tpr": 0.9,
+    "far": 0.5,
+    "ppv": 0.00017998560115190784,
+    "ppv_pct": 0.017998560115190784,
+    "false_alarms_per_true_threat": 5555.0
+   },
+   {
+    "prevalence": 0.0001,
+    "tpr": 0.9,
+    "far": 0.75,
+    "ppv": 0.00011999760004799905,
+    "ppv_pct": 0.011999760004799905,
+    "false_alarms_per_true_threat": 8332.499999999998
+   },
+   {
+    "prevalence": 0.001,
+    "tpr": 0.9,
+    "far": 0.01,
+    "ppv": 0.08264462809917356,
+    "ppv_pct": 8.264462809917356,
+    "false_alarms_per_true_threat": 11.1
+   },
+   {
+    "prevalence": 0.001,
+    "tpr": 0.9,
+    "far": 0.05,
+    "ppv": 0.01769911504424779,
+    "ppv_pct": 1.769911504424779,
+    "false_alarms_per_true_threat": 55.49999999999999
+   },
+   {
+    "prevalence": 0.001,
+    "tpr": 0.9,
+    "far": 0.1,
+    "ppv": 0.00892857142857143,
+    "ppv_pct": 0.892857142857143,
+    "false_alarms_per_true_threat": 110.99999999999999
+   },
+   {
+    "prevalence": 0.001,
+    "tpr": 0.9,
+    "far": 0.2,
+    "ppv": 0.004484304932735426,
+    "ppv_pct": 0.4484304932735426,
+    "false_alarms_per_true_threat": 221.99999999999997
+   },
+   {
+    "prevalence": 0.001,
+    "tpr": 0.9,
+    "far": 0.35,
+    "ppv": 0.0025673940949935818,
+    "ppv_pct": 0.2567394094993582,
+    "false_alarms_per_true_threat": 388.49999999999994
+   },
+   {
+    "prevalence": 0.001,
+    "tpr": 0.9,
+    "far": 0.5,
+    "ppv": 0.001798561151079137,
+    "ppv_pct": 0.1798561151079137,
+    "false_alarms_per_true_threat": 555.0
+   },
+   {
+    "prevalence": 0.001,
+    "tpr": 0.9,
+    "far": 0.75,
+    "ppv": 0.001199760047990402,
+    "ppv_pct": 0.1199760047990402,
+    "false_alarms_per_true_threat": 832.4999999999999
+   }
+  ]
+ }
+}

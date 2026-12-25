@@ -1,0 +1,143 @@
+{
+ "status": "DIAGNOSTIC_ONLY_GROUND_TRUTH_BOXES_AT_INFERENCE",
+ "threshold": 0.06815636157989502,
+ "test": {
+  "D0_auroc": 0.9509262830974353,
+  "D1_background_only": {
+   "auroc": 0.5213742421095319,
+   "sensitivity": 0.1691542288557214,
+   "fpr": 0.33399602385685884
+  },
+  "D2_person_only": {
+   "auroc": 0.9581812606945392,
+   "sensitivity": 0.36318407960199006,
+   "fpr": 0.0
+  },
+  "D3_gun_masking": {
+   "gun_frames_used": 328,
+   "gun_frames_skipped_no_control": 74,
+   "sensitivity_unmasked": 0.8841463414634146,
+   "sensitivity_gun_masked": 0.8841463414634146,
+   "sensitivity_control_masked": 0.899390243902439,
+   "sensitivity_gun_only": 0.0,
+   "median_score_unmasked": 0.6070286631584167,
+   "median_score_gun_masked": 0.5458253622055054,
+   "median_score_control_masked": 0.6667277812957764,
+   "median_score_gun_only": 0.004653090611100197,
+   "excess_sensitivity_drop_pp": 1.5243902439024404
+  },
+  "D3_per_recording": {
+   "Handgun/L1_I1_M_NC_BDP_T0_V0_PL_1": {
+    "frames": 65,
+    "unmasked": 1.0,
+    "gun_masked": 1.0,
+    "control_masked": 1.0,
+    "gun_only": 0.0
+   },
+   "Handgun/L1_I1_NM_C_AP_TX_PC_3": {
+    "frames": 38,
+    "unmasked": 0.0,
+    "gun_masked": 0.0,
+    "control_masked": 0.13157894736842105,
+    "gun_only": 0.0
+   },
+   "Handgun/L1_I1_NM_C_DP_T0_PC_1": {
+    "frames": 113,
+    "unmasked": 1.0,
+    "gun_masked": 1.0,
+    "control_masked": 1.0,
+    "gun_only": 0.0
+   },
+   "Handgun/L1_I1_NM_NC_BDP_TX_PC_6": {
+    "frames": 112,
+    "unmasked": 1.0,
+    "gun_masked": 1.0,
+    "control_masked": 1.0,
+    "gun_only": 0.0
+   }
+  },
+  "D5_frame_position_auroc": 0.47116801677497205,
+  "D6_colour_stats_logreg_auroc": 0.6346547580190499,
+  "D7_person_geometry_logreg_auroc": 0.6733924809352838,
+  "D8_within_recording_person_present": {
+   "Handgun/L1_I1_M_NC_BDP_T0_V0_PL_1": {
+    "person_frames": 94,
+    "no_gun_person_frames": 29,
+    "auroc": 0.9952254641909815,
+    "fp_at_threshold": 25
+   }
+  }
+ },
+ "val": {
+  "D0_auroc": 1.0,
+  "D1_background_only": {
+   "auroc": 0.82210433244916,
+   "sensitivity": 0.6879310344827586,
+   "fpr": 0.289044289044289
+  },
+  "D2_person_only": {
+   "auroc": 0.988871473354232,
+   "sensitivity": 0.743103448275862,
+   "fpr": 0.0
+  },
+  "D3_gun_masking": {
+   "gun_frames_used": 580,
+   "gun_frames_skipped_no_control": 0,
+   "sensitivity_unmasked": 1.0,
+   "sensitivity_gun_masked": 1.0,
+   "sensitivity_control_masked": 1.0,
+   "sensitivity_gun_only": 0.0,
+   "median_score_unmasked": 0.7671818137168884,
+   "median_score_gun_masked": 0.7618914246559143,
+   "median_score_control_masked": 0.7808849811553955,
+   "median_score_gun_only": 0.0033969669602811337,
+   "excess_sensitivity_drop_pp": 0.0
+  },
+  "D3_per_recording": {
+   "Handgun/L1_I1_NM_C_DP_T0_PC_3": {
+    "frames": 96,
+    "unmasked": 1.0,
+    "gun_masked": 1.0,
+    "control_masked": 1.0,
+    "gun_only": 0.0
+   },
+   "Handgun/L1_I1_NM_NC_BDP_T0_PC_3": {
+    "frames": 96,
+    "unmasked": 1.0,
+    "gun_masked": 1.0,
+    "control_masked": 1.0,
+    "gun_only": 0.0
+   },
+   "Handgun/L1_I1_NM_NC_BDP_T0_PL_1": {
+    "frames": 157,
+    "unmasked": 1.0,
+    "gun_masked": 1.0,
+    "control_masked": 1.0,
+    "gun_only": 0.0
+   },
+   "Handgun/L1_I1_NM_NC_BDP_TX_PC_2": {
+    "frames": 148,
+    "unmasked": 1.0,
+    "gun_masked": 1.0,
+    "control_masked": 1.0,
+    "gun_only": 0.0
+   },
+   "Handgun/L1_I1_NM_NC_BDP_TX_PL_4": {
+    "frames": 83,
+    "unmasked": 1.0,
+    "gun_masked": 1.0,
+    "control_masked": 1.0,
+    "gun_only": 0.0
+   }
+  },
+  "D5_frame_position_auroc": 0.5,
+  "D6_colour_stats_logreg_auroc": 0.8577646491439594,
+  "D7_person_geometry_logreg_auroc": 0.8402419419660799,
+  "D8_within_recording_person_present": {}
+ },
+ "decision_rules_test": {
+  "object_linked_signal_supported": false,
+  "shortcut_suspected": false,
+  "within_handgun_auroc_supports_object": false
+ }
+}

@@ -1,0 +1,162 @@
+{
+  "archive": "data/radiocd/RadIOCD.zip",
+  "primary_tree": "dataset",
+  "duplicate_tree_comparison": {
+    "RadIOCD": {
+      "files": 5776,
+      "identical_crc_size_to_dataset": 339,
+      "only_in_this_tree": 0,
+      "only_in_primary": 0
+    }
+  },
+  "presence_column_counts_by_tree": {
+    "dataset": {
+      "0": 2703051,
+      "1": 388395,
+      "<file_without_presence_column>": 339
+    },
+    "RadIOCD": {
+      "0": 1598794,
+      "1": 1492652,
+      "<file_without_presence_column>": 339
+    }
+  },
+  "header_variants_by_tree": {
+    "dataset": {
+      "Frame #,# Obj,X,Y,Z,Doppler,Intensity,y,m,d,h,m,s,Presence": 5437,
+      "Frame #,# Obj,X,Y,Z,Doppler,Intensity,y,m,d,h,m,s": 339
+    },
+    "RadIOCD": {
+      "Frame #,# Obj,X,Y,Z,Doppler,Intensity,y,m,d,h,m,s,Presence": 5437,
+      "Frame #,# Obj,X,Y,Z,Doppler,Intensity,y,m,d,h,m,s": 339
+    }
+  },
+  "archive_checks": {
+    "member_count": 11934,
+    "file_count": 11552,
+    "directory_count": 382,
+    "total_uncompressed_bytes": 542586424,
+    "total_compressed_bytes": 83422744,
+    "max_member_uncompressed_bytes": 93178,
+    "max_expansion_ratio": 7.274553958080721
+  },
+  "recording_files": 5776,
+  "unparsed_files": [],
+  "n_unparsed": 0,
+  "subjects": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "environments": {
+    "env_1": 2511,
+    "env_2": 2760,
+    "new_objects": 505
+  },
+  "objects": {
+    "backpack": 1153,
+    "chair": 1152,
+    "desk": 1163,
+    "human": 1156,
+    "wall": 1152
+  },
+  "motions": {
+    "moving": 5776
+  },
+  "files_per_subject": {
+    "1": 800,
+    "2": 554,
+    "3": 550,
+    "4": 556,
+    "5": 550,
+    "6": 563,
+    "7": 550,
+    "8": 552,
+    "9": 551,
+    "10": 550
+  },
+  "subject_env_object_cells": 150,
+  "min_files_per_cell": 10,
+  "smoke_test": [
+    {
+      "member": "dataset/subject_1/env_1/backpack/moving_1681145414.2005134.csv",
+      "header": [
+        "Frame #",
+        "# Obj",
+        "X",
+        "Y",
+        "Z",
+        "Doppler",
+        "Intensity",
+        "y,m,d,h,m,s",
+        "Presence"
+      ],
+      "rows": 516,
+      "row_widths": {
+        "9": 516
+      },
+      "non_numeric_or_nonfinite_cells": 0
+    },
+    {
+      "member": "dataset/subject_1/env_1/backpack/moving_1681145431.9544868.csv",
+      "header": [
+        "Frame #",
+        "# Obj",
+        "X",
+        "Y",
+        "Z",
+        "Doppler",
+        "Intensity",
+        "y,m,d,h,m,s"
+      ],
+      "rows": 348,
+      "row_widths": {
+        "8": 348
+      },
+      "non_numeric_or_nonfinite_cells": 0
+    },
+    {
+      "member": "dataset/subject_1/env_1/backpack/moving_1681145446.7735527.csv",
+      "header": [
+        "Frame #",
+        "# Obj",
+        "X",
+        "Y",
+        "Z",
+        "Doppler",
+        "Intensity",
+        "y,m,d,h,m,s",
+        "Presence"
+      ],
+      "rows": 370,
+      "row_widths": {
+        "9": 370
+      },
+      "non_numeric_or_nonfinite_cells": 0
+    }
+  ],
+  "annotation_csv": {
+    "rows": 430264,
+    "referenced_files": 5776,
+    "referenced_missing_from_zip": 0,
+    "zip_files_not_referenced": 0,
+    "Label_column_values": {
+      "0.0": 430264
+    },
+    "Object_column_counts": {
+      "chair": 84912,
+      "human": 82533,
+      "wall": 88924,
+      "desk": 85822,
+      "backpack": 88073
+    }
+  },
+  "subject_holdout_feasible": true
+}

@@ -1,0 +1,13 @@
+{
+  "python": "3.13.7",
+  "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+  "scope": "128x128 float32 matrix multiplication correctness; no model or training",
+  "torch_version": "2.9.0",
+  "mps_is_built": true,
+  "mps_is_available": true,
+  "cuda_is_available": false,
+  "device": "mps",
+  "max_abs_error": 0.0,
+  "correctness_pass": true,
+  "allocated_mps_bytes": 65536
+}

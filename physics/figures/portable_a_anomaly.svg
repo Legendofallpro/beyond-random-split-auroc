@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" font-family="system-ui,sans-serif">
+<rect width="640" height="360" fill="#fcfcfb"/>
+<text x="56" y="24" font-size="15" font-weight="600" fill="#0b0b0b">Portable front ends — Any metal object vs none</text>
+<text x="56" y="42" font-size="12" fill="#52514e">Idealized physical-optics simulation, single static snapshot; bars = 95% CI</text>
+<line x1="56" x2="490" y1="270.7" y2="270.7" stroke="#e6e5e1" stroke-width="1"/>
+<text x="48" y="274.7" font-size="11" fill="#8a8984" text-anchor="end">0.5</text>
+<line x1="56" x2="490" y1="229.3" y2="229.3" stroke="#e6e5e1" stroke-width="1"/>
+<text x="48" y="233.3" font-size="11" fill="#8a8984" text-anchor="end">0.6</text>
+<line x1="56" x2="490" y1="188.0" y2="188.0" stroke="#e6e5e1" stroke-width="1"/>
+<text x="48" y="192.0" font-size="11" fill="#8a8984" text-anchor="end">0.7</text>
+<line x1="56" x2="490" y1="146.7" y2="146.7" stroke="#e6e5e1" stroke-width="1"/>
+<text x="48" y="150.7" font-size="11" fill="#8a8984" text-anchor="end">0.8</text>
+<line x1="56" x2="490" y1="105.3" y2="105.3" stroke="#e6e5e1" stroke-width="1"/>
+<text x="48" y="109.3" font-size="11" fill="#8a8984" text-anchor="end">0.9</text>
+<line x1="56" x2="490" y1="64.0" y2="64.0" stroke="#e6e5e1" stroke-width="1"/>
+<text x="48" y="68.0" font-size="11" fill="#8a8984" text-anchor="end">1.0</text>
+<line x1="56" x2="490" y1="105.3" y2="105.3" stroke="#52514e" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="60" y="101.3" font-size="10" fill="#52514e">promising ≥0.90</text>
+<line x1="56" x2="490" y1="188.0" y2="188.0" stroke="#52514e" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="60" y="184.0" font-size="10" fill="#52514e">not supported <0.70</text>
+<text x="56.0" y="330" font-size="11" fill="#8a8984" text-anchor="middle">0.5</text>
+<text x="200.7" y="330" font-size="11" fill="#8a8984" text-anchor="middle">1</text>
+<text x="345.3" y="330" font-size="11" fill="#8a8984" text-anchor="middle">2</text>
+<text x="490.0" y="330" font-size="11" fill="#8a8984" text-anchor="middle">3</text>
+<text x="273.0" y="352" font-size="11" fill="#52514e" text-anchor="middle">range (m)</text>
+<text x="14" y="188.0" font-size="11" fill="#52514e" transform="rotate(-90 14 188.0)" text-anchor="middle">test AUROC (bound)</text>
+<line x1="56.0" x2="56.0" y1="221.9" y2="280.3" stroke="#2a78d6" stroke-width="2" opacity="0.45"/>
+<line x1="200.7" x2="200.7" y1="194.4" y2="245.0" stroke="#2a78d6" stroke-width="2" opacity="0.45"/>
+<line x1="345.3" x2="345.3" y1="220.9" y2="271.2" stroke="#2a78d6" stroke-width="2" opacity="0.45"/>
+<line x1="490.0" x2="490.0" y1="216.2" y2="264.7" stroke="#2a78d6" stroke-width="2" opacity="0.45"/>
+<polyline fill="none" stroke="#2a78d6" stroke-width="2" points="56.0,251.4 200.7,219.5 345.3,244.4 490.0,241.3"/>
+<circle cx="56.0" cy="251.4" r="4.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"><title>A1 compact 1Tx/3Rx @ 0.5: 0.547</title></circle>
+<circle cx="200.7" cy="219.5" r="4.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"><title>A1 compact 1Tx/3Rx @ 1: 0.624</title></circle>
+<circle cx="345.3" cy="244.4" r="4.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"><title>A1 compact 1Tx/3Rx @ 2: 0.564</title></circle>
+<circle cx="490.0" cy="241.3" r="4.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"><title>A1 compact 1Tx/3Rx @ 3: 0.571</title></circle>
+<text x="500.0" y="245.3" font-size="11" fill="#0b0b0b">A1 compact 1Tx/3Rx</text>
+<line x1="56.0" x2="56.0" y1="178.9" y2="225.2" stroke="#eb6834" stroke-width="2" opacity="0.45"/>
+<line x1="200.7" x2="200.7" y1="208.6" y2="255.0" stroke="#eb6834" stroke-width="2" opacity="0.45"/>
+<line x1="345.3" x2="345.3" y1="215.7" y2="265.4" stroke="#eb6834" stroke-width="2" opacity="0.45"/>
+<line x1="490.0" x2="490.0" y1="206.1" y2="259.2" stroke="#eb6834" stroke-width="2" opacity="0.45"/>
+<polyline fill="none" stroke="#eb6834" stroke-width="2" points="56.0,201.8 200.7,229.9 345.3,240.0 490.0,231.8"/>
+<circle cx="56.0" cy="201.8" r="4.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"><title>A2 3Tx/4Rx @ 0.5: 0.667</title></circle>
+<circle cx="200.7" cy="229.9" r="4.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"><title>A2 3Tx/4Rx @ 1: 0.599</title></circle>
+<circle cx="345.3" cy="240.0" r="4.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"><title>A2 3Tx/4Rx @ 2: 0.574</title></circle>
+<circle cx="490.0" cy="231.8" r="4.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"><title>A2 3Tx/4Rx @ 3: 0.594</title></circle>
+<text x="500.0" y="235.8" font-size="11" fill="#0b0b0b">A2 3Tx/4Rx</text>
+<line x1="56.0" x2="56.0" y1="134.2" y2="170.3" stroke="#1baf7a" stroke-width="2" opacity="0.45"/>
+<line x1="200.7" x2="200.7" y1="159.8" y2="199.9" stroke="#1baf7a" stroke-width="2" opacity="0.45"/>
+<line x1="345.3" x2="345.3" y1="209.6" y2="258.7" stroke="#1baf7a" stroke-width="2" opacity="0.45"/>
+<line x1="490.0" x2="490.0" y1="213.8" y2="268.5" stroke="#1baf7a" stroke-width="2" opacity="0.45"/>
+<polyline fill="none" stroke="#1baf7a" stroke-width="2" points="56.0,151.9 200.7,178.5 345.3,233.6 490.0,240.9"/>
+<circle cx="56.0" cy="151.9" r="4.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"><title>A3 77 GHz cascade @ 0.5: 0.787</title></circle>
+<circle cx="200.7" cy="178.5" r="4.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"><title>A3 77 GHz cascade @ 1: 0.723</title></circle>
+<circle cx="345.3" cy="233.6" r="4.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"><title>A3 77 GHz cascade @ 2: 0.590</title></circle>
+<circle cx="490.0" cy="240.9" r="4.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"><title>A3 77 GHz cascade @ 3: 0.572</title></circle>
+<text x="500.0" y="244.9" font-size="11" fill="#0b0b0b">A3 77 GHz cascade</text>
+</svg>

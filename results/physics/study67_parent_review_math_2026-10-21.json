@@ -1,0 +1,53 @@
+{
+  "status": "Independent analytic limiting-case arithmetic, not simulator execution or a corrected Study 7 run",
+  "assumptions": {
+    "opaque_object": true,
+    "nonreflective_isothermal_cloth": true,
+    "incoming_and_outgoing_rays_both_cross_cloth": true,
+    "multiple_reflections_scattering_and_gaps": "omitted in this limiting case",
+    "tau_in": 0.5,
+    "tau_out": 0.5,
+    "fabric_K": 301.0,
+    "skin_K": 307.0,
+    "skin_reflectance": 0.615
+  },
+  "equations": {
+    "current": "tau_out*((1-R)*T+R*E)+(1-tau_out)*F",
+    "two_path_limit": "tau_out*((1-R)*T+R*(tau_in*E+(1-tau_in)*F))+(1-tau_out)*F",
+    "two_path_minus_current": "tau_out*R*(1-tau_in)*(F-E)"
+  },
+  "examples": [
+    {
+      "case": "cold_sky_example",
+      "external_brightness_K": 58.0,
+      "single_outgoing_path_metal_K": 179.5,
+      "two_path_metal_K": 240.25,
+      "metal_difference_K": 60.75,
+      "single_path_skin_minus_metal_K": 47.932500000000005,
+      "two_path_skin_minus_metal_K": 24.54374999999999
+    },
+    {
+      "case": "warm_horizon_example",
+      "external_brightness_K": 280.0,
+      "single_outgoing_path_metal_K": 290.5,
+      "two_path_metal_K": 295.75,
+      "metal_difference_K": 5.25,
+      "single_path_skin_minus_metal_K": 5.197499999999991,
+      "two_path_skin_minus_metal_K": 3.176249999999982
+    },
+    {
+      "case": "room_example",
+      "external_brightness_K": 295.0,
+      "single_outgoing_path_metal_K": 298.0,
+      "two_path_metal_K": 299.5,
+      "metal_difference_K": 1.5,
+      "single_path_skin_minus_metal_K": 2.3100000000000023,
+      "two_path_skin_minus_metal_K": 1.732500000000016
+    }
+  ],
+  "source_sha256": {
+    "tools/physics_study7.py": "205dab65e422262a771833ff256259312c794a2dd51a790159c22da43b99e15d",
+    "physics/PREREGISTRATION_STUDY7.md": "85eeac376038f365eb34f79423aa97801dc42c23cdc2b6ad5361c123b451bf60"
+  },
+  "limits": "Demonstrates a missing incoming-path effect for the specified enclosing-cloth limit. Does not establish the correct general draped garment model or an AUROC/sensitivity change."
+}
